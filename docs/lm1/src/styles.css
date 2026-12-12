@@ -1,0 +1,130 @@
+@import 'defuss-shadcn/dist/components/core.css';
+@import 'defuss-shadcn/dist/components/button/button.css';
+@import 'defuss-shadcn/dist/components/select/select.css';
+@import 'defuss-shadcn/dist/components/synth-panel/synth-panel.css';
+@import 'defuss-shadcn/dist/components/lcd/lcd.css';
+@import 'defuss-shadcn/dist/components/led/led.css';
+@import 'defuss-shadcn/dist/components/haptic-button/haptic-button.css';
+@import 'defuss-shadcn/dist/components/fader/fader.css';
+@import 'defuss-shadcn/dist/components/lever/lever.css';
+@import 'defuss-shadcn/dist/components/keyboard/keyboard.css';
+
+/* The LM-1 look over the theme's synth parts: a matte black case, grey lettering, round keys with red lamps, a
+   yellow-green display in a black bezel and ivory keys. The colours are taken from front-panel.png by eye. */
+:root {
+  color-scheme: light;
+  --lm1-case: #1d1e20;
+  --lm1-case-hi: #2a2b2e;
+  --lm1-ink: #c9cbce;
+  --lm1-dim: #8d9095;
+  --lm1-red: #ff3d2e;
+  --lm1-blue: #6ea8ff;
+  --lm1-label: 600 0.56rem/1.15 ui-sans-serif, system-ui, sans-serif;
+  background: #e9e8e4;
+}
+body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; }
+#app { max-width: 1440px; margin: 0 auto; padding: 1.25rem; }
+
+.synth-panel.lm1 {
+  position: relative;
+  padding: 2.2rem 1.6rem 0;
+  border-radius: 0.6rem;
+  background: linear-gradient(180deg, var(--lm1-case-hi), var(--lm1-case) 30%, #18191b);
+  color: var(--lm1-ink);
+  box-shadow: 0 1px 0 #3a3b3f inset, 0 14px 30px rgb(0 0 0 / 0.28);
+  --synth-panel-label-size: 0.56rem;
+}
+/* The parts set their custom properties on themselves, so the look is set on them, not on the panel. */
+.lm1 .haptic-button {
+  --haptic-button-width: 1.5rem;
+  --haptic-button-height: 1.5rem;
+  --haptic-button-radius: 50%;
+  --haptic-button-bg: radial-gradient(circle at 42% 36%, #4a4c50, #1c1d1f 62%, #0f1011);
+  --haptic-button-bg-pressed: radial-gradient(circle at 42% 36%, #36383b, #141516 62%, #0b0b0c);
+  --haptic-button-border: #070708;
+  --haptic-button-edge: #000;
+}
+.lm1 .led { --led-color: var(--lm1-red); --led-off: #3a1612; --led-size: 0.55rem; }
+.lm1 .lm1-updown .haptic-button, .lm1 .lm1-page .haptic-button, .lm1 .lm1-cursor .haptic-button {
+  --haptic-button-radius: 2px;
+  --haptic-button-bg: linear-gradient(#2c2d30, #121314);
+  --haptic-button-bg-pressed: linear-gradient(#1d1e20, #0b0b0c);
+}
+.lm1 .lm1-updown .haptic-button, .lm1 .lm1-page .haptic-button { --haptic-button-width: 2rem; --haptic-button-height: 0.95rem; }
+/* Cursor keys narrow with the display instead of pushing it under the PAGE keys. */
+.lm1 .lm1-cursor .haptic-button { --haptic-button-width: min(2.3rem, 100%); --haptic-button-height: 0.85rem; }
+.lm1 .haptic-button-label, .lm1 .fader-label, .lm1-legend { font: var(--lm1-label); letter-spacing: 0.04em; color: var(--lm1-ink); text-transform: uppercase; }
+.lm1-key { display: inline-flex; flex-direction: column-reverse; align-items: center; gap: 0.25rem; }
+.lm1-key .led, .lm1-lamp-space { order: -1; }
+.lm1-lamp-space { display: block; height: 0.55rem; }
+/* The collection selector is drawn as the original's PROG/SEQ DATA card slot: a black recessed slit under its legend. */
+.lm1-center { display: grid; justify-items: center; justify-self: center; gap: 0.6rem; min-width: 0; }
+.lm1-slot { display: grid; justify-items: center; gap: 0.25rem; max-width: 100%; font: var(--lm1-label); letter-spacing: 0.04em; color: var(--lm1-dim); }
+.lm1-slot select {
+  appearance: none; width: 18rem; max-width: 100%; height: 1.3rem; padding: 0 1.6rem 0 0.7rem; border: 0; border-radius: 2px;
+  background: linear-gradient(45deg, transparent 50%, #8a8d92 50%) calc(100% - 0.85rem) 55% / 0.3rem 0.3rem no-repeat,
+    linear-gradient(135deg, #8a8d92 50%, transparent 50%) calc(100% - 0.55rem) 55% / 0.3rem 0.3rem no-repeat, #050505;
+  box-shadow: inset 0 1px 3px #000, 0 1px 0 #3d3e42; color: #c3c6ca; font: 600 0.62rem/1 ui-sans-serif, system-ui, sans-serif;
+  letter-spacing: 0.04em; text-overflow: ellipsis; cursor: pointer;
+}
+.lm1-slot select:focus-visible { outline: 2px solid var(--lm1-blue); outline-offset: 2px; }
+.lm1-slot option { background: #111214; color: #e1e3e6; }
+/* The instrument name sits beside the maker at every width; the wide-screen model block carries the stripe. */
+.lm1-brand { position: absolute; top: 0.9rem; right: 1.6rem; display: flex; align-items: baseline; gap: 0.55rem; font: 800 1.35rem/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.02em; color: #b9bbbe; }
+
+.lm1-controls { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; align-items: center; gap: 1.5rem 2.2rem; padding: 0.6rem 0 1.6rem; border-bottom: 3px groove #2f3033; }
+.lm1-volume .fader, .lm1-value .fader { --fader-length: 5.5rem; --fader-cap-width: 1.5rem; --fader-cap-height: 0.85rem; --fader-stripe: var(--lm1-blue); --fader-track-color: #050505; }
+.lm1-modes { display: grid; grid-template-columns: repeat(2, auto); gap: 0.45rem 1.1rem; }
+/* UP/DOWN and PAGE get equal columns, so their centred keys sit the same distance from the display. */
+.lm1-bezel { display: grid; grid-template-columns: auto 2.7rem minmax(18rem, 30rem) 2.7rem; align-items: center; gap: 0.9rem; padding: 0.8rem 1rem; border-radius: 0.3rem; background: #0b0b0c; box-shadow: 0 0 0 1px #3a3b3e, 0 2px 0 #000 inset; }
+.lm1-updown, .lm1-page { display: grid; gap: 0.7rem; }
+.lm1-screen { display: grid; gap: 0.55rem; min-width: 0; }
+.lm1-screen .lcd { --lcd-back: #2d2f0f; --lcd-dot: #d5dc5e; --lcd-ghost: #34371a; --lcd-frame: #050505; max-width: 30rem; box-sizing: border-box; }
+.lm1-cursor { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 0.2rem; justify-items: center; }
+.lm1-cursor .lm1-lamp-space { display: none; }
+.lm1-cursor .lm1-key { width: 100%; }
+.lm1-cursor .lm1-legend { grid-column: 1 / -1; color: var(--lm1-dim); }
+.lm1-keypad { display: grid; grid-template-columns: repeat(4, auto); gap: 0.45rem 0.9rem; align-items: end; }
+/* VERIFIED (Chromium): the last line's baseline meets the bottom of the START/STOP key. That key sits 0.8rem (lamp row
+   and gap) above the row's bottom; the label font's half-leading and descent put the baseline 0.225rem above this block's. */
+.lm1-model { display: grid; gap: 0.55rem; justify-items: end; text-align: right; align-self: end; margin-bottom: 0.575rem; }
+.lm1-stripe { padding: 0.25rem 2.4rem 0.25rem 0.7rem; background: linear-gradient(90deg, #8f949a, #b8bcc1 80%, var(--lm1-blue) 80%, var(--lm1-blue) 92%, #d6d9dc 92%); color: #e9ebee; font: 700 0.6rem/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.12em; }
+.lm1-name { font: inherit; letter-spacing: 0.04em; color: #e9ebee; }
+.lm1-model small { font: 600 0.48rem/1.5 ui-sans-serif, system-ui, sans-serif; letter-spacing: 0.06em; color: var(--lm1-ink); }
+
+.lm1-keybed { display: flex; align-items: stretch; gap: 0; margin: 0 -1.6rem; padding: 0.9rem 0 0; overflow-x: auto; }
+.lm1-joystick { flex: none; display: grid; place-items: center; width: 10.5rem; background: #141516; border-right: 2px solid #0a0a0a; }
+.lm1-joystick .lever { --lever-width: 6rem; --lever-height: 5rem; --lever-radius: 45%; --lever-well: radial-gradient(#26272a, #0d0d0e); --lever-handle: linear-gradient(#3a3b3e, #151617); }
+.lm1-keybed .keyboard {
+  flex: 1; min-width: 46rem; --keyboard-height: 9rem; --keyboard-bed: #0d0d0e;
+  --keyboard-white: linear-gradient(#efede4, #fbfaf4 40%, #f1efe6); --keyboard-black: linear-gradient(#2a2b2d, #0a0a0b 70%);
+  --keyboard-highlight: #d5dc5e;
+}
+
+.lm1-tools { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 0.9rem 1.2rem; margin-top: 1rem; }
+.lm1-tool-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+/* A status naming a URL (a failed download) wraps instead of widening the page. */
+.lm1-status > span { min-width: 0; overflow-wrap: anywhere; }
+.lm1-status > #voices { flex: none; white-space: nowrap; }
+.lm1-status { display: flex; justify-content: space-between; gap: 1rem; margin: 0; font: 0.75rem/1.4 ui-monospace, monospace; color: #4b4e52; }
+[hidden] { display: none !important; }
+
+@media (max-width: 1280px) {
+  .lm1-controls { grid-template-columns: auto auto minmax(0, 1fr) auto; }
+  .lm1-model { display: none; }
+}
+@media (max-width: 1040px) {
+  .lm1-controls { grid-template-columns: auto auto auto; justify-content: space-around; }
+  .lm1-center { grid-column: 1 / -1; grid-row: 1; }
+}
+@media (max-width: 760px) {
+  .lm1-controls { grid-template-columns: 1fr 1fr; }
+  #app { padding: 0.5rem; }
+  .synth-panel.lm1 { padding: 2.2rem 0.8rem 0; }
+  .lm1-bezel { grid-template-columns: auto 1fr auto; }
+  .lm1-value { display: none; }
+  .lm1-screen { grid-column: 1 / -1; grid-row: 1; }
+  .lm1-keybed { margin: 0 -0.8rem; }
+  .lm1-joystick { width: 7rem; }
+  .lm1-tools { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,1673 @@
+{
+ "instruments": 208,
+ "failed": [],
+ "maxError": 2.088158568280818e-08,
+ "regions": 1704,
+ "silent": 0,
+ "rows": [
+  {
+   "sound": "acoustic-piano-01",
+   "regions": 10,
+   "maxError": 2.0381283771797598e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-02",
+   "regions": 10,
+   "maxError": 1.9996491240625858e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-03",
+   "regions": 10,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-04",
+   "regions": 10,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-05",
+   "regions": 10,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-06",
+   "regions": 10,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-07",
+   "regions": 10,
+   "maxError": 2.0611191919872596e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "acoustic-piano-08",
+   "regions": 10,
+   "maxError": 2.0266885059072592e-08,
+   "silent": 0,
+   "pack": "acoustic-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-01",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-02",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-03",
+   "regions": 8,
+   "maxError": 2.0340798156937012e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-04",
+   "regions": 8,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-05",
+   "regions": 8,
+   "maxError": 2.0514993814835236e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-06",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-07",
+   "regions": 8,
+   "maxError": 2.038536817128289e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-08",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-09",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-10",
+   "regions": 8,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-11",
+   "regions": 8,
+   "maxError": 2.050385128349319e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-12",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-13",
+   "regions": 8,
+   "maxError": 2.0566621961037868e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-14",
+   "regions": 8,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-15",
+   "regions": 8,
+   "maxError": 2.0718532556252e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-16",
+   "regions": 8,
+   "maxError": 1.957418688247614e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-17",
+   "regions": 8,
+   "maxError": 2.0470423800489357e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bass-18",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "bass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-01",
+   "regions": 8,
+   "maxError": 2.0588906912699656e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-02",
+   "regions": 8,
+   "maxError": 2.0566621961037868e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-03",
+   "regions": 8,
+   "maxError": 2.0318513149764073e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-04",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-05",
+   "regions": 8,
+   "maxError": 2.048156627632025e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-06",
+   "regions": 8,
+   "maxError": 2.0018776247798797e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-07",
+   "regions": 8,
+   "maxError": 2.0718532556252e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-08",
+   "regions": 8,
+   "maxError": 2.0544336953864928e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-09",
+   "regions": 8,
+   "maxError": 2.0200030037553773e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-10",
+   "regions": 8,
+   "maxError": 2.0374225639940846e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "bells-11",
+   "regions": 8,
+   "maxError": 2.0137259415520248e-08,
+   "silent": 0,
+   "pack": "bell.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-01",
+   "regions": 8,
+   "maxError": 1.9851638777268477e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-02",
+   "regions": 8,
+   "maxError": 2.0211172513384668e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-03",
+   "regions": 8,
+   "maxError": 2.0403568778970538e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-04",
+   "regions": 8,
+   "maxError": 2.0211172513384668e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-05",
+   "regions": 8,
+   "maxError": 2.0588906912699656e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-06",
+   "regions": 8,
+   "maxError": 2.048156627632025e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-07",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-08",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-09",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-10",
+   "regions": 8,
+   "maxError": 2.0255742527730547e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-11",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-12",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-13",
+   "regions": 8,
+   "maxError": 2.06000494440417e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "brass-14",
+   "regions": 8,
+   "maxError": 2.0126116884178202e-08,
+   "silent": 0,
+   "pack": "brass.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-01",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-02",
+   "regions": 8,
+   "maxError": 2.0425853786143477e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-03",
+   "regions": 8,
+   "maxError": 1.0785099757715244e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-04",
+   "regions": 8,
+   "maxError": 5.333308308874685e-09,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-05",
+   "regions": 8,
+   "maxError": 2.0307370673933178e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-06",
+   "regions": 8,
+   "maxError": 1.1492469503826541e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-07",
+   "regions": 8,
+   "maxError": 2.69158595411767e-09,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-08",
+   "regions": 8,
+   "maxError": 2.0514993814835236e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-09",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-10",
+   "regions": 8,
+   "maxError": 1.9900293135588498e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-11",
+   "regions": 8,
+   "maxError": 2.0611191919872596e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-12",
+   "regions": 8,
+   "maxError": 2.050385128349319e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-13",
+   "regions": 8,
+   "maxError": 2.0244600051899653e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-14",
+   "regions": 8,
+   "maxError": 2.050385128349319e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-15",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-16",
+   "regions": 8,
+   "maxError": 1.96703849875135e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-17",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-cinematic-18",
+   "regions": 8,
+   "maxError": 2.02628006595873e-08,
+   "silent": 0,
+   "pack": "cinematic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-01",
+   "regions": 10,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-02",
+   "regions": 10,
+   "maxError": 2.0707390080421106e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-03",
+   "regions": 10,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-04",
+   "regions": 10,
+   "maxError": 2.0566621961037868e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-05",
+   "regions": 10,
+   "maxError": 1.9992406896651715e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-06",
+   "regions": 10,
+   "maxError": 2.0492708807662297e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-07",
+   "regions": 10,
+   "maxError": 2.0403568778970538e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-08",
+   "regions": 8,
+   "maxError": 2.0611191919872596e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-09",
+   "regions": 10,
+   "maxError": 2.0126116884178202e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-10",
+   "regions": 10,
+   "maxError": 2.0707390080421106e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-11",
+   "regions": 10,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-12",
+   "regions": 10,
+   "maxError": 2.0577764436868762e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "electric-piano-13",
+   "regions": 10,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "electric-piano.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-01",
+   "regions": 8,
+   "maxError": 1.74808654773706e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-02",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-03",
+   "regions": 8,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-04",
+   "regions": 8,
+   "maxError": 1.938179061689027e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-05",
+   "regions": 8,
+   "maxError": 1.997420628896407e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-06",
+   "regions": 8,
+   "maxError": 1.0229640662329231e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-07",
+   "regions": 8,
+   "maxError": 3.274296693153711e-10,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-08",
+   "regions": 8,
+   "maxError": 1.876300553815824e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-09",
+   "regions": 8,
+   "maxError": 2.0492708807662297e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-10",
+   "regions": 8,
+   "maxError": 1.964104184848381e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-11",
+   "regions": 8,
+   "maxError": 2.0588906912699656e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-12",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-13",
+   "regions": 8,
+   "maxError": 2.0381283771797598e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-14",
+   "regions": 8,
+   "maxError": 2.713870954351716e-09,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-enigmatic-15",
+   "regions": 8,
+   "maxError": 1.9370648085548225e-08,
+   "silent": 0,
+   "pack": "enigmatic-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-01",
+   "regions": 8,
+   "maxError": 2.0266885059072592e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-02",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-03",
+   "regions": 8,
+   "maxError": 2.038536817128289e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-04",
+   "regions": 8,
+   "maxError": 2.0403568778970538e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-05",
+   "regions": 8,
+   "maxError": 2.0707390080421106e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-06",
+   "regions": 8,
+   "maxError": 2.0363083164109952e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-07",
+   "regions": 8,
+   "maxError": 1.9985348764794963e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-08",
+   "regions": 8,
+   "maxError": 2.0555479429695822e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-09",
+   "regions": 8,
+   "maxError": 2.0514993814835236e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-10",
+   "regions": 8,
+   "maxError": 2.0177745030380834e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "organ-11",
+   "regions": 8,
+   "maxError": 1.9489131253269676e-08,
+   "silent": 0,
+   "pack": "organ.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-01",
+   "regions": 8,
+   "maxError": 2.0566621961037868e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-02",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-03",
+   "regions": 8,
+   "maxError": 2.050385128349319e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-04",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-05",
+   "regions": 8,
+   "maxError": 2.048156627632025e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-06",
+   "regions": 8,
+   "maxError": 2.0414711310312583e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-07",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-08",
+   "regions": 8,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-09",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-10",
+   "regions": 8,
+   "maxError": 2.0544336953864928e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-11",
+   "regions": 8,
+   "maxError": 2.0555479429695822e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-12",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "percussion-keys-13",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "percussion-key.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-01",
+   "regions": 8,
+   "maxError": 6.430551386521488e-10,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-02",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-03",
+   "regions": 8,
+   "maxError": 1.9122539329785582e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-04",
+   "regions": 8,
+   "maxError": 1.9900293135588498e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-05",
+   "regions": 8,
+   "maxError": 1.6902566069010305e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-06",
+   "regions": 8,
+   "maxError": 9.396174338593966e-09,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-07",
+   "regions": 8,
+   "maxError": 9.29997620580103e-09,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-08",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-09",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-10",
+   "regions": 8,
+   "maxError": 8.021365210941767e-09,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-11",
+   "regions": 8,
+   "maxError": 1.0170399078468506e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-12",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-13",
+   "regions": 8,
+   "maxError": 1.056280504729834e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-14",
+   "regions": 8,
+   "maxError": 1.9748382484863214e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-15",
+   "regions": 8,
+   "maxError": 2.005517751868524e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "sound-effect-16",
+   "regions": 8,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "sound-effect.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-01",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-02",
+   "regions": 8,
+   "maxError": 2.0588906912699656e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-03",
+   "regions": 8,
+   "maxError": 2.0414711310312583e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-04",
+   "regions": 8,
+   "maxError": 2.050385128349319e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-05",
+   "regions": 8,
+   "maxError": 2.0577764436868762e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-06",
+   "regions": 8,
+   "maxError": 2.0340798156937012e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-07",
+   "regions": 8,
+   "maxError": 2.0266885059072592e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-08",
+   "regions": 8,
+   "maxError": 2.0514993814835236e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-09",
+   "regions": 8,
+   "maxError": 1.9629899372652915e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-10",
+   "regions": 8,
+   "maxError": 2.0436996317485523e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-11",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-12",
+   "regions": 8,
+   "maxError": 2.0177745030380834e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-13",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-14",
+   "regions": 8,
+   "maxError": 1.0218498158742761e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "pad-string-15",
+   "regions": 8,
+   "maxError": 1.9703812470517335e-08,
+   "silent": 0,
+   "pack": "string-pad.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-01",
+   "regions": 8,
+   "maxError": 5.605466618652244e-09,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-02",
+   "regions": 8,
+   "maxError": 1.0688901624922309e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-03",
+   "regions": 8,
+   "maxError": 2.0459281324658463e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-04",
+   "regions": 8,
+   "maxError": 2.0251658183756405e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-05",
+   "regions": 8,
+   "maxError": 2.0351940688279058e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-06",
+   "regions": 8,
+   "maxError": 2.0414711310312583e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-07",
+   "regions": 8,
+   "maxError": 1.084787037974877e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-08",
+   "regions": 8,
+   "maxError": 2.0611191919872596e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-09",
+   "regions": 8,
+   "maxError": 2.0544336953864928e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "strings-10",
+   "regions": 8,
+   "maxError": 2.021823064524142e-08,
+   "silent": 0,
+   "pack": "string.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-01",
+   "regions": 8,
+   "maxError": 2.0307370673933178e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-02",
+   "regions": 8,
+   "maxError": 2.0470423800489357e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-03",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-04",
+   "regions": 8,
+   "maxError": 2.074081756342494e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-05",
+   "regions": 8,
+   "maxError": 2.0363083164109952e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-06",
+   "regions": 8,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-07",
+   "regions": 8,
+   "maxError": 1.9607614365479975e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-08",
+   "regions": 8,
+   "maxError": 2.0036976910997595e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-09",
+   "regions": 8,
+   "maxError": 2.0492708807662297e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-10",
+   "regions": 8,
+   "maxError": 1.9518474336788216e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-11",
+   "regions": 8,
+   "maxError": 2.0351940688279058e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-12",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-13",
+   "regions": 8,
+   "maxError": 2.0381283771797598e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-14",
+   "regions": 8,
+   "maxError": 1.940407556855206e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-15",
+   "regions": 8,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-16",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-17",
+   "regions": 8,
+   "maxError": 2.0707390080421106e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-18",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-19",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-20",
+   "regions": 8,
+   "maxError": 2.0544336953864928e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-21",
+   "regions": 8,
+   "maxError": 1.985572312124262e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-22",
+   "regions": 8,
+   "maxError": 2.0707390080421106e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-23",
+   "regions": 8,
+   "maxError": 2.038536817128289e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-24",
+   "regions": 8,
+   "maxError": 2.0588906912699656e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-25",
+   "regions": 8,
+   "maxError": 2.0492708807662297e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-26",
+   "regions": 8,
+   "maxError": 2.0751960094766986e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-27",
+   "regions": 8,
+   "maxError": 2.0633476927045535e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-28",
+   "regions": 8,
+   "maxError": 2.0514993814835236e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-29",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-30",
+   "regions": 8,
+   "maxError": 2.0577764436868762e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-31",
+   "regions": 8,
+   "maxError": 2.06000494440417e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "synth-32",
+   "regions": 8,
+   "maxError": 2.0244600051899653e-08,
+   "silent": 0,
+   "pack": "synthesizer.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-01",
+   "regions": 8,
+   "maxError": 2.062233445121464e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-02",
+   "regions": 8,
+   "maxError": 2.0729675087594046e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-03",
+   "regions": 8,
+   "maxError": 1.059623255805775e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-04",
+   "regions": 8,
+   "maxError": 9.674181539187643e-09,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-05",
+   "regions": 8,
+   "maxError": 1.998126442082082e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-06",
+   "regions": 8,
+   "maxError": 1.0418507861986726e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-07",
+   "regions": 8,
+   "maxError": 2.0351940688279058e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-08",
+   "regions": 8,
+   "maxError": 2.0470423800489357e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-09",
+   "regions": 8,
+   "maxError": 2.0244600051899653e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-10",
+   "regions": 8,
+   "maxError": 2.0188887506211728e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-11",
+   "regions": 8,
+   "maxError": 1.1273703859338013e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-12",
+   "regions": 8,
+   "maxError": 1.938179061689027e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-13",
+   "regions": 8,
+   "maxError": 2.076310257059788e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  },
+  {
+   "sound": "vocals-14",
+   "regions": 8,
+   "maxError": 2.088158568280818e-08,
+   "silent": 0,
+   "pack": "vocal.dmw",
+   "ok": true
+  }
+ ]
+}

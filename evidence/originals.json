@@ -1,0 +1,134 @@
+{
+  "originalFile": "lm1pianoEXS24.zip",
+  "identicalPcmFiles": 16,
+  "rows": [
+    {
+      "file": "LM1piano/LM1_Piano_C0.wav",
+      "root": 24,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "8e8f63e239b311ffdbad32f97c5909461e0123c471050ead94306319190ce16b",
+      "pcmBytes": 872766
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C1.wav",
+      "root": 36,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "66bc19422ce83d946c861e09befad523ded8248ef7fece9369d5917e435aeda9",
+      "pcmBytes": 808842
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C2.wav",
+      "root": 48,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "371fb1cb95e642d957eb2ab30460b58e92c7ca469606cedf065405828be79991",
+      "pcmBytes": 680912
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C3.wav",
+      "root": 60,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "3ec4dc6a932c7e045c38bcef6a63b404a022c8c6735cd33f6a789843ac9a594d",
+      "pcmBytes": 744900
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C4.wav",
+      "root": 72,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "f35da8b310c1f91bd8a95f5b023d6ed9c6374874798c24b9acd6a0a292cfd01a",
+      "pcmBytes": 507818
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C5.wav",
+      "root": 84,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "7a86f27efb314527e199a38a43cb70946ccc724696792e37bf3782c1db12a15c",
+      "pcmBytes": 207700
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C6.wav",
+      "root": 96,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "3f29db049f57754b6540374f9d7c76c3d2483f4c1488dbe1bfe1337a0ef18d0c",
+      "pcmBytes": 161114
+    },
+    {
+      "file": "LM1piano/LM1_Piano_C7.wav",
+      "root": 108,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "a16e7625a230582ff2ec47de30afc939c08c3c29d665999791918f6c6611b2ef",
+      "pcmBytes": 98736
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#0.wav",
+      "root": 30,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "a31c6260bb4a5f953e9f5353dbe7679b179edc7f5d5cc85e0b68d42a9d3ee2d8",
+      "pcmBytes": 803178
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#1.wav",
+      "root": 42,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "c2a46ea5bd4b36ba839df371309265a113b73ef050ccc7177a29ae6faa8a3ae3",
+      "pcmBytes": 656440
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#2.wav",
+      "root": 54,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "6a317decd5a70ecc15a0c1f194d37207b09b9d45b8c2bf66ac2e52787170692c",
+      "pcmBytes": 632000
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#3.wav",
+      "root": 66,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "3946d07b1f2f9830bb5245986f9175e002bff77feff6154e2783d1915178a8e1",
+      "pcmBytes": 703510
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#4.wav",
+      "root": 78,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "67291d2504e5c11a739cf333a788036f4121abc1f16c7e21a84e9db7661f905e",
+      "pcmBytes": 355414
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#5.wav",
+      "root": 90,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "5871f4b590ca0da957b6d294052db22329bbdc9a2730de9925ab4e19419d0077",
+      "pcmBytes": 232914
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#6.wav",
+      "root": 102,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "245dadeebe85ad812961352659ff774a70dcdf531eaa3816d573c179046aacf5",
+      "pcmBytes": 137358
+    },
+    {
+      "file": "LM1piano/LM1_Piano_F#7.wav",
+      "root": 114,
+      "channels": 1,
+      "rate": 44100,
+      "sha256": "e05bf1f468453ceb5ac931de9ddb1f95d8d01df0bbe139547f7f18a80fb5ded7",
+      "pcmBytes": 13114
+    }
+  ]
+}

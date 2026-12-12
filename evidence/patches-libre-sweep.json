@@ -1,0 +1,1695 @@
+{
+  "rate": 32000,
+  "framesPerProbe": 4096,
+  "keys": [
+    36,
+    48,
+    60,
+    72,
+    84
+  ],
+  "additionalFramesIfNamedSilent": 96000,
+  "banks": [
+    {
+      "name": "Libre Studio",
+      "model": "lm1",
+      "programs": 11,
+      "combis": 1,
+      "audible": 12
+    },
+    {
+      "name": "I3_LM1_GM",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 44
+    },
+    {
+      "name": "I3_LM1_P",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 66
+    },
+    {
+      "name": "I3_LM1_P2",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 35
+    },
+    {
+      "name": "Plus+1 card",
+      "model": "lm1-card",
+      "programs": 100,
+      "combis": 100,
+      "audible": 200
+    },
+    {
+      "name": "LM1preld",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 100,
+      "audible": 200
+    },
+    {
+      "name": "2BASS_G",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 57
+    },
+    {
+      "name": "2BRS_RD",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 65
+    },
+    {
+      "name": "2ENS_ORG",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 66
+    },
+    {
+      "name": "2FXPAD",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 63
+    },
+    {
+      "name": "2LEAD",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 60
+    },
+    {
+      "name": "2PAD",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 61
+    },
+    {
+      "name": "2PERC",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 43
+    },
+    {
+      "name": "2PIANO",
+      "model": "i3",
+      "programs": 66,
+      "combis": 0,
+      "audible": 51
+    },
+    {
+      "name": "Gmmix_c",
+      "model": "lm1",
+      "programs": 0,
+      "combis": 100,
+      "audible": 100
+    },
+    {
+      "name": "Gm_all",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 100,
+      "audible": 200
+    },
+    {
+      "name": "GM_glo",
+      "model": "lm1",
+      "programs": 0,
+      "combis": 0,
+      "audible": 0
+    },
+    {
+      "name": "LM1_all",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 100,
+      "audible": 200
+    },
+    {
+      "name": "LM1_fac_c",
+      "model": "lm1",
+      "programs": 0,
+      "combis": 100,
+      "audible": 100
+    },
+    {
+      "name": "LM1_fac_p",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 100
+    },
+    {
+      "name": "LM1_gm1",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 100
+    },
+    {
+      "name": "LM1_gm2",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 100
+    },
+    {
+      "name": "LM1_gmmix",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 100
+    },
+    {
+      "name": "Bass_Guit",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 81
+    },
+    {
+      "name": "Bras_vox",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 93
+    },
+    {
+      "name": "Perc",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 86
+    },
+    {
+      "name": "Pianoorg",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 100
+    },
+    {
+      "name": "Strings",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 94
+    },
+    {
+      "name": "Synthi",
+      "model": "lm1",
+      "programs": 100,
+      "combis": 0,
+      "audible": 91
+    }
+  ],
+  "missing": [],
+  "silent": [
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 44,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 45,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 46,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 47,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 48,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 49,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 50,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 51,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 52,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 53,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 54,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 55,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 56,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 57,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 58,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 59,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_GM",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 35,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 36,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 37,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 38,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 39,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 40,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 41,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 42,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 43,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 44,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 45,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 46,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 47,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 48,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 49,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 50,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 51,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 52,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 53,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 54,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 55,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 56,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 57,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 58,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 59,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "I3_LM1_P2",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 57,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 58,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 59,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2BASS_G",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2BRS_RD",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2FXPAD",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2FXPAD",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2FXPAD",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2LEAD",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2PAD",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "2PAD",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "2PAD",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2PAD",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2PAD",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 43,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 44,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 45,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 46,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 47,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 48,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 49,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 50,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 51,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 52,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 53,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 54,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 55,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 56,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 57,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 58,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 59,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2PERC",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 51,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 52,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 53,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 54,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 55,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 56,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 57,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 58,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 59,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 60,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 61,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 62,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 63,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 64,
+      "name": ""
+    },
+    {
+      "bank": "2PIANO",
+      "kind": "program",
+      "slot": 65,
+      "name": ""
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 81,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 82,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 83,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 84,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 85,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 86,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 87,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 88,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 89,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 90,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 91,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 92,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 93,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 94,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 95,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 96,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 97,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 98,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bass_Guit",
+      "kind": "program",
+      "slot": 99,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 93,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 94,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 95,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 96,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 97,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 98,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Bras_vox",
+      "kind": "program",
+      "slot": 99,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 86,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 87,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 88,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 89,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 90,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 91,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 92,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 93,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 94,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 95,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 96,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 97,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 98,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Perc",
+      "kind": "program",
+      "slot": 99,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 94,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 95,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 96,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 97,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 98,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Strings",
+      "kind": "program",
+      "slot": 99,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 91,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 92,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 93,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 94,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 95,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 96,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 97,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 98,
+      "name": "Init Sound"
+    },
+    {
+      "bank": "Synthi",
+      "kind": "program",
+      "slot": 99,
+      "name": "Init Sound"
+    }
+  ],
+  "errors": [],
+  "songs": [
+    {
+      "bank": "LM1preld",
+      "slot": 0,
+      "name": "Oh Yes!1",
+      "events": 2281,
+      "lastFrame": 1901111
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 1,
+      "name": "Out There",
+      "events": 323,
+      "lastFrame": 1489143
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 2,
+      "name": "Harmony1",
+      "events": 940,
+      "lastFrame": 848485
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 3,
+      "name": "Harmony2",
+      "events": 1285,
+      "lastFrame": 1310612
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 4,
+      "name": "Ms. Muro",
+      "events": 1764,
+      "lastFrame": 1985500
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 5,
+      "name": "Oh Yes!2",
+      "events": 1202,
+      "lastFrame": 1411009
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 6,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 7,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 8,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1preld",
+      "slot": 9,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 0,
+      "name": "Oh Yes!1",
+      "events": 2281,
+      "lastFrame": 1901111
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 1,
+      "name": "Out There",
+      "events": 323,
+      "lastFrame": 1489143
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 2,
+      "name": "Harmony1",
+      "events": 940,
+      "lastFrame": 848485
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 3,
+      "name": "Harmony2",
+      "events": 1285,
+      "lastFrame": 1310612
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 4,
+      "name": "Ms. Muro",
+      "events": 1764,
+      "lastFrame": 1985500
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 5,
+      "name": "Oh Yes!2",
+      "events": 1202,
+      "lastFrame": 1411009
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 6,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 7,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 8,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "Gm_all",
+      "slot": 9,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 0,
+      "name": "Oh Yes!1",
+      "events": 2281,
+      "lastFrame": 1901111
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 1,
+      "name": "Out There",
+      "events": 323,
+      "lastFrame": 1489143
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 2,
+      "name": "Harmony1",
+      "events": 940,
+      "lastFrame": 848485
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 3,
+      "name": "Harmony2",
+      "events": 1285,
+      "lastFrame": 1310612
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 4,
+      "name": "Ms. Muro",
+      "events": 1764,
+      "lastFrame": 1985500
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 5,
+      "name": "Oh Yes!2",
+      "events": 1202,
+      "lastFrame": 1411009
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 6,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 7,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 8,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    },
+    {
+      "bank": "LM1_all",
+      "slot": 9,
+      "name": "New Song",
+      "events": 0,
+      "lastFrame": 0
+    }
+  ],
+  "foreignAuditions": [
+    {
+      "name": "12 String",
+      "object": "1f7feb203177edda385631d45679eedd452c445e92cc6f5aad4cd8ddbc8e217e",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 7
+      },
+      "peak": 0.10668937116861343
+    },
+    {
+      "name": "Choir",
+      "object": "6fd9045eb7c32aec372c5db476a87538dfb962c3b80d560b41b36403676a18f5",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 23
+      },
+      "peak": 0.05958506464958191
+    },
+    {
+      "name": "Choir Sweep",
+      "object": "ee21eeb0e0c55c85e57328c22a59b715b86a69aef30c39c6d7be9589d4860011",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 41
+      },
+      "peak": 0.05306272953748703
+    },
+    {
+      "name": "Digital Pad",
+      "object": "d92696c0a37dc1c1d393d33f34f353863a87131358e140044b51cfabe8d7c520",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 81
+      },
+      "peak": 0.027928393334150314
+    },
+    {
+      "name": "Dream Pad",
+      "object": "30a6ea8a2723eea7f7c0dac85e0b4d2c6ad8e753472f79f69c90e0a0de5c913b",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 20
+      },
+      "peak": 0.01909898966550827
+    },
+    {
+      "name": "Film Score",
+      "object": "7cd18225a76a0b5e2b4f24d07ee49da376a86c2e123ca386a51dc42eaf2b7d14",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 0
+      },
+      "peak": 0.09072784334421158
+    },
+    {
+      "name": "Film Score Split",
+      "object": "b001b4f220346af6e176d6e59facc6ca0091dba6373a0d91d78b224cb063868f",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 0
+      },
+      "peak": 0.08801333606243134
+    },
+    {
+      "name": "Organ",
+      "object": "afb2602f76dafe76be4f36e6b9f730ca9422210f017dccd217930c55d71b65fb",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 67
+      },
+      "peak": 0.03927264362573624
+    },
+    {
+      "name": "Pan Flute",
+      "object": "22fb30cb31e51f094b1b182fd684e9b59ca75c1292f06dcc20dbe6be8f88cc2a",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 8
+      },
+      "peak": 0.07695181667804718
+    },
+    {
+      "name": "Piano",
+      "object": "819cc80f3b7a5a2a2e77acbd829d47968f8465b913e8ba3c0f0f6047545ecc6a",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 1
+      },
+      "peak": 0.09572470933198929
+    },
+    {
+      "name": "Pick Muted",
+      "object": "99f74d093d4bafdd2e2a529367dcbd9620ce94a645f4c06c3fa3879f66bcfb01",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 74
+      },
+      "peak": 0.08069565892219543
+    },
+    {
+      "name": "Slap Bass",
+      "object": "995037e4a9ce59bd719333453437f7b41e2aab972c269e81c86df0be402e60bc",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 46
+      },
+      "peak": 0.10036902129650116
+    },
+    {
+      "name": "Soundtrack",
+      "object": "7efdbeb782aff552feccdfd61136d094487810540ee28ac212f22495074c8ed0",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 0
+      },
+      "peak": 0.09134866297245026
+    },
+    {
+      "name": "Space Pad",
+      "object": "e8283416c9058c9e28a0dd8633f80d903e5b06f6102fa8da593cbff0b28e7255",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 89
+      },
+      "peak": 0.13866619765758514
+    },
+    {
+      "name": "Winter Sweep",
+      "object": "db32cf270913993c042f704c4018c34ad5ebfec132e99d6ad08c5883fc785c26",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 57
+      },
+      "peak": 0.09968701750040054
+    },
+    {
+      "name": "12-String",
+      "object": "38977836b915ebe90ce8cdc7fae6f9e0f5fcbd2ecb2ecdfb93973a9a94bb9a17",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 24
+      },
+      "peak": 0.07631687819957733
+    },
+    {
+      "name": "Aeroglide",
+      "object": "6e585242c3ab4a928b15306a2db6cbb1053695433cb6a00d6be6f24d461ed9ad",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 90
+      },
+      "peak": 0.05264823138713837
+    },
+    {
+      "name": "Ooh/Ahh",
+      "object": "2bd9be10028a6a1b8a987642d5c254001aee1fdbdb8758b0c629e3a7233e578f",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 3
+      },
+      "peak": 0.046969156712293625
+    },
+    {
+      "name": "12 String",
+      "object": "edeb62eed22958a708356d89f6eba2ceb884739d6532bfd5db611df359f83222",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 7
+      },
+      "peak": 0.10668937116861343
+    },
+    {
+      "name": "Bell and Piano",
+      "object": "c2f3e9981bc4e00cfb580f99025b8aec5476bc0c8bd5c296a48dbfea7301526a",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 21
+      },
+      "peak": 0.08242309093475342
+    },
+    {
+      "name": "Bell and Piano",
+      "object": "56c0c7b657342ae44030a3ffabb3f59e00eb01775d284daec32080a4258d516b",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 21
+      },
+      "peak": 0.08242309093475342
+    },
+    {
+      "name": "Choir and string",
+      "object": "224e97752948acce3a11b292576f4a19f632e5942ebdbc7ea03c5a5b47144700",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 41
+      },
+      "peak": 0.053005434572696686
+    },
+    {
+      "name": "Choir and String",
+      "object": "fd47d8be51cde88d39045a43751fc63eb5cbb0347c8f4a9ebbbc6426507d6fef",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "combi",
+        "slot": 41
+      },
+      "peak": 0.052720218896865845
+    },
+    {
+      "name": "Piano and Bell",
+      "object": "bbcd9bd7e94d9bfb5d922f7ab2e7975da4037fb881ae0d14fc35f0361221a65d",
+      "reference": {
+        "bank": "LM1preld",
+        "mode": "program",
+        "slot": 21
+      },
+      "peak": 0.08242309093475342
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "sounds": 235,
+  "waveforms": 653,
+  "pcmBytes": 31643904,
+  "banks": [
+    {
+      "id": "studio",
+      "label": "Libre Studio",
+      "model": "lm1",
+      "sources": [
+        "procedural"
+      ],
+      "programs": 11,
+      "combinations": 1,
+      "sequence": false
+    },
+    {
+      "id": "92305c60a72baead",
+      "label": "I3_LM1_GM",
+      "model": "i3",
+      "sources": [
+        "I3_LM1_GM.MID",
+        "I3_LM1_GM.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "a74d27d10e838063",
+      "label": "I3_LM1_P",
+      "model": "i3",
+      "sources": [
+        "I3_LM1_P.MID",
+        "I3_LM1_P.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "f5253b5616e066ba",
+      "label": "I3_LM1_P2",
+      "model": "i3",
+      "sources": [
+        "I3_LM1_P2.MID",
+        "I3_LM1_P2.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "plus1",
+      "label": "Plus+1 card",
+      "model": "lm1-card",
+      "sources": [
+        "LM1_Plus1.zip!plus+1_prog_card.bin"
+      ],
+      "programs": 100,
+      "combinations": 100,
+      "sequence": false
+    },
+    {
+      "id": "40e0264c054e61da",
+      "label": "LM1preld",
+      "model": "lm1",
+      "sources": [
+        "LM1_Preload.zip!LM1preld.syx",
+        "LM1_Preload.zip!LM1preld.mid"
+      ],
+      "programs": 100,
+      "combinations": 100,
+      "sequence": true
+    },
+    {
+      "id": "82ca70a099bdd3d1",
+      "label": "2BASS_G",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2BASS_G.MID",
+        "i3-classics.zip!i3-classics/BASS_G.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "e0fb4427311c1779",
+      "label": "2BRS_RD",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2BRS_RD.MID",
+        "i3-classics.zip!i3-classics/BRS_RD.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "93ad8058600c516a",
+      "label": "2ENS_ORG",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2ENS_ORG.MID",
+        "i3-classics.zip!i3-classics/ENS_ORG.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "0d5f934049697b21",
+      "label": "2FXPAD",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2FXPAD.MID",
+        "i3-classics.zip!i3-classics/FXPAD.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "3d104172a131d4f6",
+      "label": "2LEAD",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2LEAD.MID",
+        "i3-classics.zip!i3-classics/LEAD.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "89fbb26cc3bd6b64",
+      "label": "2PAD",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2PAD.MID",
+        "i3-classics.zip!i3-classics/PAD.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "a48709a082317f66",
+      "label": "2PERC",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2PERC.MID",
+        "i3-classics.zip!i3-classics/PERC.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "cf58227b23db91ec",
+      "label": "2PIANO",
+      "model": "i3",
+      "sources": [
+        "i3-classics.zip!i3-classics/2PIANO.MID",
+        "i3-classics.zip!i3-classics/PIANO.SYX"
+      ],
+      "programs": 66,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "056cc2969cfc42dc",
+      "label": "Gmmix_c",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/Gmmix_c.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/gmmix_c.syx"
+      ],
+      "programs": 0,
+      "combinations": 100,
+      "sequence": false
+    },
+    {
+      "id": "657639bca29611eb",
+      "label": "Gm_all",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/Gm_all.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/gm_all.syx"
+      ],
+      "programs": 100,
+      "combinations": 100,
+      "sequence": true
+    },
+    {
+      "id": "6b3b7c830c86a483",
+      "label": "GM_glo",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/GM_glo.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/gm_glo.syx"
+      ],
+      "programs": 0,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "3359a33172c83ee9",
+      "label": "LM1_all",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_all.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_all.syx"
+      ],
+      "programs": 100,
+      "combinations": 100,
+      "sequence": true
+    },
+    {
+      "id": "54d82369baee1aac",
+      "label": "LM1_fac_c",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_fac_c.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_fac_c.syx"
+      ],
+      "programs": 0,
+      "combinations": 100,
+      "sequence": false
+    },
+    {
+      "id": "31a8714db2c1b8f1",
+      "label": "LM1_fac_p",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_fac_p.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_fac_p.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "05903f6ec7e63626",
+      "label": "LM1_gm1",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_gm1.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_gm1.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "fc80350c833865d7",
+      "label": "LM1_gm2",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_gm2.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_gm2.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "1ed26ffd03e47e7c",
+      "label": "LM1_gmmix",
+      "model": "lm1",
+      "sources": [
+        "lm1gm.zip!Sensual sounds LM1_GM/LM1_gmmix.mid",
+        "lm1gm.zip!Sensual sounds LM1_GM/lm1_gmmix.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "88a7707b6cca6584",
+      "label": "Bass_Guit",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Bass_Guit.mid",
+        "pdcollection.zip!PD Collection/bass_guit.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "8b104cffa946bb7c",
+      "label": "Bras_vox",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Bras_vox.mid",
+        "pdcollection.zip!PD Collection/bras_vox.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "6a67068b16ebb602",
+      "label": "Perc",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Perc.mid",
+        "pdcollection.zip!PD Collection/percussion.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "5a13a350cdd45f62",
+      "label": "Pianoorg",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Pianoorg.mid",
+        "pdcollection.zip!PD Collection/piano_organ.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "f53128c95826c91b",
+      "label": "Strings",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Strings.mid",
+        "pdcollection.zip!PD Collection/strings.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    },
+    {
+      "id": "f10fad3c906cf8c1",
+      "label": "Synthi",
+      "model": "lm1",
+      "sources": [
+        "pdcollection.zip!PD Collection/Synthi.mid",
+        "pdcollection.zip!PD Collection/synthi.syx"
+      ],
+      "programs": 100,
+      "combinations": 0,
+      "sequence": false
+    }
+  ],
+  "foreign": [
+    {
+      "model": "modwave",
+      "source": "LM1.zip!LM1.mwbundle",
+      "objects": [
+        {
+          "kind": "Performance",
+          "name": "12 String",
+          "sha256": "1f7feb203177edda385631d45679eedd452c445e92cc6f5aad4cd8ddbc8e217e",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 7
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Choir",
+          "sha256": "6fd9045eb7c32aec372c5db476a87538dfb962c3b80d560b41b36403676a18f5",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 23
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Choir Sweep",
+          "sha256": "ee21eeb0e0c55c85e57328c22a59b715b86a69aef30c39c6d7be9589d4860011",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 41
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Digital Pad",
+          "sha256": "d92696c0a37dc1c1d393d33f34f353863a87131358e140044b51cfabe8d7c520",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 81
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Dream Pad",
+          "sha256": "30a6ea8a2723eea7f7c0dac85e0b4d2c6ad8e753472f79f69c90e0a0de5c913b",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 20
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Film Score",
+          "sha256": "7cd18225a76a0b5e2b4f24d07ee49da376a86c2e123ca386a51dc42eaf2b7d14",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 0
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Film Score Split",
+          "sha256": "b001b4f220346af6e176d6e59facc6ca0091dba6373a0d91d78b224cb063868f",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 0
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Organ",
+          "sha256": "afb2602f76dafe76be4f36e6b9f730ca9422210f017dccd217930c55d71b65fb",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 67
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Pan Flute",
+          "sha256": "22fb30cb31e51f094b1b182fd684e9b59ca75c1292f06dcc20dbe6be8f88cc2a",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 8
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Piano",
+          "sha256": "819cc80f3b7a5a2a2e77acbd829d47968f8465b913e8ba3c0f0f6047545ecc6a",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 1
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Pick Muted",
+          "sha256": "99f74d093d4bafdd2e2a529367dcbd9620ce94a645f4c06c3fa3879f66bcfb01",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 74
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Slap Bass",
+          "sha256": "995037e4a9ce59bd719333453437f7b41e2aab972c269e81c86df0be402e60bc",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 46
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Soundtrack",
+          "sha256": "7efdbeb782aff552feccdfd61136d094487810540ee28ac212f22495074c8ed0",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 0
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Space Pad",
+          "sha256": "e8283416c9058c9e28a0dd8633f80d903e5b06f6102fa8da593cbff0b28e7255",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 89
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Winter Sweep",
+          "sha256": "db32cf270913993c042f704c4018c34ad5ebfec132e99d6ad08c5883fc785c26",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 57
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "12-String",
+          "sha256": "38977836b915ebe90ce8cdc7fae6f9e0f5fcbd2ecb2ecdfb93973a9a94bb9a17",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 24
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Aeroglide",
+          "sha256": "6e585242c3ab4a928b15306a2db6cbb1053695433cb6a00d6be6f24d461ed9ad",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 90
+          }
+        },
+        {
+          "kind": "Performance",
+          "name": "Ooh/Ahh",
+          "sha256": "2bd9be10028a6a1b8a987642d5c254001aee1fdbdb8758b0c629e3a7233e578f",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 3
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "12 String",
+          "sha256": "edeb62eed22958a708356d89f6eba2ceb884739d6532bfd5db611df359f83222",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 7
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "Bell and Piano",
+          "sha256": "c2f3e9981bc4e00cfb580f99025b8aec5476bc0c8bd5c296a48dbfea7301526a",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 21
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "Bell and Piano",
+          "sha256": "56c0c7b657342ae44030a3ffabb3f59e00eb01775d284daec32080a4258d516b",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 21
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "Choir and string",
+          "sha256": "224e97752948acce3a11b292576f4a19f632e5942ebdbc7ea03c5a5b47144700",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 41
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "Choir and String",
+          "sha256": "fd47d8be51cde88d39045a43751fc63eb5cbb0347c8f4a9ebbbc6426507d6fef",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "combi",
+            "slot": 41
+          }
+        },
+        {
+          "kind": "Program",
+          "name": "Piano and Bell",
+          "sha256": "bbcd9bd7e94d9bfb5d922f7ab2e7975da4037fb881ae0d14fc35f0361221a65d",
+          "audition": {
+            "bank": "LM1preld",
+            "mode": "program",
+            "slot": 21
+          }
+        }
+      ],
+      "status": "original objects preserved; LM-1 factory audition links"
+    },
+    {
+      "model": "i3 sequencer",
+      "source": "i3-classics.zip!i3-classics/I3_CLASS.SQD",
+      "status": "preserved container"
+    },
+    {
+      "model": "i3 sequencer",
+      "source": "i3-classics.zip!i3-classics/I3_CLASS.SQL",
+      "status": "preserved container"
+    }
+  ],
+  "captureZones": []
+}

@@ -1,0 +1,24 @@
+.env
+var/*
+tmp/*
+output/*
+input/*
+.DS_Store
+dist/
+.vae/SWARM_STATUS.yaml
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage/
+.cache/
+private/
+evidence/piano-comparison.wav
+LM1_Sample_Library/
+# Third-party photo of the original hardware with its maker's logo: a local design reference only.
+/front-panel.png

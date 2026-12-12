@@ -1,0 +1,3821 @@
+{
+ "collection": "Community samples",
+ "rate": 32000,
+ "sources": {
+  "vcsl": {
+   "repo": "sgossner/VCSL",
+   "title": "Versilian Community Sample Library (VCSL)",
+   "author": "Versilian Studios LLC (Samuel Gossner) and the VCSL contributors",
+   "license": "CC0-1.0"
+  },
+  "fp-drawbar": {
+   "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+   "page": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "title": "FreePats Drawbar Organ Emulation",
+   "author": "Strix SoundFont Team, recorded from setBfree",
+   "license": "CC0-1.0"
+  },
+  "fp-percorgan": {
+   "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+   "page": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "title": "FreePats Percussive Organ Emulation",
+   "author": "Strix SoundFont Team, recorded from setBfree",
+   "license": "CC0-1.0"
+  },
+  "fp-rockorgan": {
+   "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+   "page": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+   "title": "FreePats Rock Organ Emulation",
+   "author": "Strix SoundFont Team, recorded from setBfree",
+   "license": "CC0-1.0"
+  },
+  "meta": {
+   "repo": "facebookincubator/Meta-open-sound",
+   "title": "Meta Open Sound instruments",
+   "author": "Meta Platforms, Inc.",
+   "license": "CC0-1.0"
+  },
+  "sitar": {
+   "repo": "sfzinstruments/Discord-SFZ-GM-Bank",
+   "title": "Sitar (Discord SFZ GM Bank)",
+   "author": "Dr. Narayan Bhagawan Raikar",
+   "license": "CC0-1.0"
+  },
+  "smolken": {
+   "repo": "sfzinstruments/dsmolken.double-bass",
+   "title": "Double Bass",
+   "author": "D. Smolken",
+   "license": "CC0-1.0"
+  },
+  "fp-pickbass": {
+   "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+   "page": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+   "title": "FreePats Bass Guitar YR (pick)",
+   "author": "Andrea Biasior",
+   "license": "CC0-1.0"
+  },
+  "fp-fingerbass": {
+   "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+   "page": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html",
+   "title": "FreePats Bass Guitar YR (finger)",
+   "author": "Andrea Biasior",
+   "license": "CC0-1.0"
+  },
+  "fp-synthbass": {
+   "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+   "page": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+   "title": "FreePats Synth Bass #1",
+   "author": "FreePats project, recorded from ZynAddSubFX/Yoshimi",
+   "license": "CC0-1.0"
+  },
+  "fp-latelybass": {
+   "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+   "page": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+   "title": "FreePats Lately Bass",
+   "author": "Yingchun Soul, made with Dexed",
+   "license": "CC0-1.0"
+  },
+  "vsco": {
+   "repo": "sgossner/VSCO-2-CE",
+   "title": "VSCO 2 Community Edition",
+   "author": "Versilian Studios LLC (Samuel Gossner)",
+   "license": "CC0-1.0"
+  },
+  "libre": {
+   "title": "Libre Studio PCM of this project",
+   "author": "defuss-music-workstation contributors",
+   "license": "MIT"
+  },
+  "akwf": {
+   "repo": "KristofferKarlAxelEkstrand/AKWF-FREE",
+   "title": "Adventure Kid Waveforms (AKWF)",
+   "author": "Kristoffer Ekstrand (Adventure Kid)",
+   "license": "CC0-1.0"
+  },
+  "brd": {
+   "repo": "sfzinstruments/karoryfer.big-rusty-drums",
+   "title": "Big Rusty Drums",
+   "author": "Karoryfer Samples",
+   "license": "CC0-1.0"
+  },
+  "fp-synthperc": {
+   "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+   "page": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+   "title": "FreePats synthesizer percussion",
+   "author": "Roberto (FreePats), made with Yoshimi and Geonkick",
+   "license": "CC0-1.0"
+  }
+ },
+ "slots": [
+  {
+   "slot": 0,
+   "name": "Grand piano",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%230_vl3_rr1.wav",
+     "sha256": "2e19425000a50cbdf4c693bc41c592940715c7707d7232c5dd0580c4eeff3547"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%231_vl3_rr1.wav",
+     "sha256": "79d5536322400b0b3d71b9806c8ae8b8cb5515e75448738d327f66e05664440f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_F%232_vl3_rr1.wav",
+     "sha256": "cdfbe2db6e68fa942024b8fda35e98b15e93ecec2fccf588179dd08a44594c76"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_E3_vl3_rr1.wav",
+     "sha256": "2b70fb0d25ecceb1310ec97d1b02e95662e5c3031cdf6e5a4ab8fbf505d30720"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D4_vl3_rr1.wav",
+     "sha256": "821742374023797282d0ca15dcb525d6c4cbb074dda18494a568e445e373d405"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_D5_vl3_rr1.wav",
+     "sha256": "8d94fdbf6a52fd010892b8855aeda8f6a2d605fa2b5d7b933725e768081a2f8f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_C6_vl3_rr1.wav",
+     "sha256": "6316e80fc8acb3b4f0b844da60d1ed07989e764b5ff3d30b073be0759abd5aa1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_A%236_vl3_rr1.wav",
+     "sha256": "016107e6c28ba40a8be6cd3c21aac6d48ee3a80c51c3a8823f9c6e93840469f4"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Grand%20Piano%2C%20Steinway%20B/NoSus/JHPiano_NoSus_Close_G%237_vl3_rr1.wav",
+     "sha256": "7a41d6613d4d4b3ded24f43617f343cc30d686a16098cc30e9a8abbfe12bc8ba"
+    }
+   ],
+   "zones": [
+    {
+     "root": 22,
+     "tune": -12.5
+    },
+    {
+     "root": 32,
+     "tune": -22.5
+    },
+    {
+     "root": 42,
+     "tune": -4.0
+    },
+    {
+     "root": 52,
+     "tune": -2.7
+    },
+    {
+     "root": 62,
+     "tune": -3.2
+    },
+    {
+     "root": 74,
+     "tune": -2.0
+    },
+    {
+     "root": 84,
+     "tune": -5.1
+    },
+    {
+     "root": 94,
+     "tune": -4.3
+    },
+    {
+     "root": 104,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 1,
+   "name": "FM electric piano",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C0_vl2.wav",
+     "sha256": "4e24c74c7bd4c65f4b7e59b9aa5a41b127526b1d6e2ae364244d466cb4da02da"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C1_vl2.wav",
+     "sha256": "85c2e6fefe86c214dcbca4fcc22466bd7bbcec39e2cfe31a116adacf9f52ceb8"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C2_vl2.wav",
+     "sha256": "1c22c1eca8ecc5474fd8ee254a0af1c69623c938ee0bc0076a11a4e7d1f2020a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C3_vl2.wav",
+     "sha256": "6f11eda294358ac5931225e3cf2400dadf0730a1fe092a75457f6e097148fdec"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C4_vl2.wav",
+     "sha256": "7578fbb7b8203d1cfdcff1f3cbb74f158e183d810faa52dfb3656114e33fa595"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C5_vl2.wav",
+     "sha256": "b5d604f62d61b427214a34bef34974a9cb0bc3ac216b16f1e7ebf6ab27969d40"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C6_vl2.wav",
+     "sha256": "ff41a17dde6baf761e9a0b9a8daa971c7a129d948ae1c15c84d3fa1692af2325"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/FM%20Piano/FMPiano_C7_vl2.wav",
+     "sha256": "61dd573937b63242b65595ba447a86a6725a9819b2c6b02828e5658756d159d5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 12,
+     "tune": 0.0
+    },
+    {
+     "root": 24,
+     "tune": -1.5
+    },
+    {
+     "root": 36,
+     "tune": -1.3
+    },
+    {
+     "root": 48,
+     "tune": -1.0
+    },
+    {
+     "root": 60,
+     "tune": -1.0
+    },
+    {
+     "root": 72,
+     "tune": -1.2
+    },
+    {
+     "root": 84,
+     "tune": 0.1
+    },
+    {
+     "root": 96,
+     "tune": -8.3
+    }
+   ]
+  },
+  {
+   "slot": 2,
+   "name": "FM piano",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C0_vl2.wav",
+     "sha256": "bad548b01e67e28892f3bf5e25e63ea23f44287ba9fbcd06912d8fe830980f07"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C1_vl2.wav",
+     "sha256": "f93b125f492d1d0def7d4df2d36b5a271639daa6a00a1fee38151f1ae3adf9d2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C2_vl2.wav",
+     "sha256": "325d5affe1b71b0173997f0c23d002cdfcd926ea7a162576a6fd4ee7cfd9e94a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C3_vl2.wav",
+     "sha256": "1da89b072a2530dad77040be261f8acd862fd049b3bd32fed2035995a54b6156"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C4_vl2.wav",
+     "sha256": "53bf3e8afb38e0523dba41c450766e5da3de1de9d49371ea686c79d4b33304b3"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C5_vl2.wav",
+     "sha256": "74cc7c070c6d1c81eff152f98219f6ba81ad2280cc7ce34908767cb0df025607"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C6_vl2.wav",
+     "sha256": "bd0403af524278d327c0aafa0584b5271c423d127904fe56d611bb479cc0d577"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Piano%201/Piano%201_C7_vl2.wav",
+     "sha256": "f59db8aececebeea3532110a992573c744cd236c12520256bb0682650d3b8372"
+    }
+   ],
+   "zones": [
+    {
+     "root": 24,
+     "tune": 1.6
+    },
+    {
+     "root": 36,
+     "tune": 0.6
+    },
+    {
+     "root": 48,
+     "tune": 0.5
+    },
+    {
+     "root": 60,
+     "tune": 0.4
+    },
+    {
+     "root": 72,
+     "tune": 0.2
+    },
+    {
+     "root": 84,
+     "tune": 0.2
+    },
+    {
+     "root": 96,
+     "tune": -3.7
+    },
+    {
+     "root": 108,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 3,
+   "name": "FM clavi",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C0_vl2.wav",
+     "sha256": "5cdadf6ee7a8bfe7a6dac8c191595965792ddd2ac2c04d70f5726aa4edf1113e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C1_vl2.wav",
+     "sha256": "3ae2689c3784ae037f3b16fd02fd5895f177c60837aedfb6864636f5eccec93e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C2_vl2.wav",
+     "sha256": "2a4b0166bf15cc6f29a964d1f96f681672fc81bd0def5eb660e8b9653caf12ab"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C3_vl2.wav",
+     "sha256": "eccc4d3c7cb08871c91b682272f7efc3b968516888e46c29246b90d96421b2a7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C4_vl2.wav",
+     "sha256": "ebd6b4553dbaae56e4baa62e2e1284d8bb7c8de258a036c96427e31ac227709f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C5_vl2.wav",
+     "sha256": "23dc35904f6aa1a285bfad207dee5c24a6f7869703c2eeacfa7b7385f803874a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Electrophones/TX81Z/Clavisynth/Clavisynth_C6_vl2.wav",
+     "sha256": "9591c11c06754a8c555d2822c905f0fae846ff8e1982a2ac3bc690d7b9b7b9a9"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": -8.4
+    },
+    {
+     "root": 48,
+     "tune": -4.9
+    },
+    {
+     "root": 60,
+     "tune": -4.4
+    },
+    {
+     "root": 72,
+     "tune": -2.3
+    },
+    {
+     "root": 84,
+     "tune": -1.5
+    },
+    {
+     "root": 96,
+     "tune": -6.7
+    },
+    {
+     "root": 108,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 4,
+   "name": "Harpsichord",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_A%230_rr1.wav",
+     "sha256": "03344a0a1e0e733606f63e74a9fab50dad394be82410d1031d8e1c0deec0e462"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_F%231_rr1.wav",
+     "sha256": "522d2ee698edccc351eadb3da8b577235004635787eb4c7479393e468331417e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_E2_rr1.wav",
+     "sha256": "195849bf5869bdaf3b39a34cf9500a18800686eb20593c4673e1746b56bf94f8"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_D3_rr1.wav",
+     "sha256": "b382dda36a18e3cb0fd498be97978288969e291ef3bef27e1fb904680ab14572"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_A%233_rr1.wav",
+     "sha256": "e1308a98058e786dbf8274871b62b281c1de63d341059efff6565709fb22dfce"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_F%234_rr1.wav",
+     "sha256": "d457367ebd4c2384ad54aec6fb4826f2b9b9cb5057da0bf9ed3c66d45b169b9c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Harpsichord%2C%20English/Sustains/Normal/ZuckermannKitHarpsi_Normal_Sus_E5_rr1.wav",
+     "sha256": "281f70c8c8092645813b2edff717d4fbe704425df9424fd2f376375212b7c038"
+    }
+   ],
+   "zones": [
+    {
+     "root": 34,
+     "tune": -7.9
+    },
+    {
+     "root": 42,
+     "tune": -6.1
+    },
+    {
+     "root": 52,
+     "tune": -11.2
+    },
+    {
+     "root": 62,
+     "tune": -9.4
+    },
+    {
+     "root": 70,
+     "tune": -4.7
+    },
+    {
+     "root": 78,
+     "tune": -1.3
+    },
+    {
+     "root": 88,
+     "tune": 2.3
+    }
+   ]
+  },
+  {
+   "slot": 5,
+   "name": "Drawbar organ",
+   "source": "fp-drawbar",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/C2.wav",
+     "sha256": "0998a5191fb38bc4064033ae8f8bd7c47175e1f06dde3c975fa10f31e9439021"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/G#2.wav",
+     "sha256": "e5525e00bed92342dd1233946264a94b6d5e253289aa9de3935aca2c390ade69"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/G#3.wav",
+     "sha256": "f0dd7a9040fe50e349d333f8039ff615ddbdde330ef1eddfa4fd6f594fb61189"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/G#4.wav",
+     "sha256": "ea827c88f1e89fcd68f181662304c3d3e72f3244c01996e3c64df2a47f9b3d0a"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/E5.wav",
+     "sha256": "4a2582b7826bc980f13344a1787ee09d2ebdbc641a19c8b3848fa67927188e5e"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/C6.wav",
+     "sha256": "82cc2e67d7e972f65fa46f0c98cf92b91816f5ca7bb4d95bf3520be330191bd5"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/DrawbarOrganEmulation/DrawbarOrganEmulation-SFZ-20190712.tar.xz",
+     "member": "DrawbarOrganEmulation-SFZ-20190712/samples/C7.wav",
+     "sha256": "40a2b25a37a17ad9545acee7406cc9bd25a1551d8b1ebe8ee48b9ae8d7d3153f"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": 0.4
+    },
+    {
+     "root": 44,
+     "tune": 1.9
+    },
+    {
+     "root": 56,
+     "tune": -0.2
+    },
+    {
+     "root": 68,
+     "tune": 1.5
+    },
+    {
+     "root": 76,
+     "tune": 0.1
+    },
+    {
+     "root": 84,
+     "tune": 1.8
+    },
+    {
+     "root": 96,
+     "tune": 0.2
+    }
+   ]
+  },
+  {
+   "slot": 6,
+   "name": "Percussive organ",
+   "source": "fp-percorgan",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/C2R.wav",
+     "sha256": "82b3425a570a3eeee22b2ae96c6a1772db929e0723bc0440b441bf1b8e977ef2"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/G#2R.wav",
+     "sha256": "b69cb83d3d955b3eeb0d0ba5c174dc043691614016665f5827cfb9fbaddefd08"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/G#3R.wav",
+     "sha256": "b4e049fdfffb6bc6ccf0e453775b0f965b4ccd90398a4b95a50bc0f671c0cb58"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/G#4R.wav",
+     "sha256": "6cb96251eacd23993299ad2dfcf881d13bd18a02953247b392f135d5fb2dbfe9"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/E5R.wav",
+     "sha256": "dacefc8436fbba4b646c15dd1e38ae1278e4aca3e00a455964d67272ebc54b20"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/C6R.wav",
+     "sha256": "3a0d2029f56e142d424518774c7b5d1a07827eecf730ce98822db47855b1cda6"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/PercussiveOrganEmulation/PercussiveOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "PercussiveOrganEmulation-SFZ-20190715/samples/C7R.wav",
+     "sha256": "0e86acef7a90b9d4c3585beab0bfc45ccc6fec2250dd32e4872bcfa37d286501"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": 0.8
+    },
+    {
+     "root": 44,
+     "tune": 1.2
+    },
+    {
+     "root": 56,
+     "tune": -1.9
+    },
+    {
+     "root": 68,
+     "tune": 3.0
+    },
+    {
+     "root": 76,
+     "tune": -0.9
+    },
+    {
+     "root": 84,
+     "tune": -0.1
+    },
+    {
+     "root": 96,
+     "tune": -0.6
+    }
+   ]
+  },
+  {
+   "slot": 7,
+   "name": "Rock organ",
+   "source": "fp-rockorgan",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/C2R.wav",
+     "sha256": "8cca7e43da0beee7f2c3eed8454faa4acb923f93b2fb0137c9992ae26aa0d559"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/G#2R.wav",
+     "sha256": "fe40d008e73f3bbd26b966cbcf7a2c48f7140a3fd9f1b979d7ae5114b737527e"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/G3R.wav",
+     "sha256": "1b923e778ad9b7d71ab98d4c9f2d5bc220d941561d9f0f6ccf13d949fc69eac3"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/G#4R.wav",
+     "sha256": "05043de6954de89a741db02b3840caae45bc53d887e9a562e0a67397306b9ebb"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/E5R.wav",
+     "sha256": "7ac6fbd8124c6dca5b57961bb525c24483d0dc3686e6ade88484a139013ab926"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/C6R.wav",
+     "sha256": "a227a666e1c8cc9a39d2929ab9be6a8d2c5b16ccbef2d8409f40058ed9221144"
+    },
+    {
+     "url": "https://freepats.zenvoid.org/Organ/RockOrganEmulation/RockOrganEmulation-SFZ-20190715.tar.xz",
+     "member": "RockOrganEmulation-SFZ-20190715/samples/C7R.wav",
+     "sha256": "1ddd474727bb96d75f9b12e5ada47a01488746942a8f4297afa96b076306e1e2"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": 16.7
+    },
+    {
+     "root": 44,
+     "tune": -23.7
+    },
+    {
+     "root": 55,
+     "tune": -10.4
+    },
+    {
+     "root": 68,
+     "tune": 22.1
+    },
+    {
+     "root": 76,
+     "tune": -15.5
+    },
+    {
+     "root": 84,
+     "tune": -16.3
+    },
+    {
+     "root": 96,
+     "tune": -6.8
+    }
+   ]
+  },
+  {
+   "slot": 8,
+   "name": "Nylon guitar",
+   "source": "meta",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringLowE_Vel02Pick_E2_01.ogg",
+     "sha256": "e09f5cc4f8dd171e467fcfdfab52a5439797f933b3187369657da83825471bc5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_As2_01.ogg",
+     "sha256": "625beb126f980801cb32e5f6979619903f057ed89a47bb29184cf815628a259e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_E3_01.ogg",
+     "sha256": "7b0e2810dd109bd3ccfbbbdd447fad4f21f718c39c8c3240fddba33198186006"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringA_Vel02Pick_As3_01.ogg",
+     "sha256": "8818b3baf441dc43a8f6fa231df316c6867efa0efcf76f7b07c5d98d25148e06"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_F4_01.ogg",
+     "sha256": "cef8a8cc3855455fa0334eb3e2d87249d1de41af220ab9f6c6482b4b17391bc5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_B4_01.ogg",
+     "sha256": "a3b1f4927c258cf31bc03be92ea5d7aa4e4e444b18e6965714be6a24d5c209ab"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringB_Vel02Pick_F5_01.ogg",
+     "sha256": "a78d8e42fbe78f46bc1afe8d92b74f554ae18f57a739e99127019331f83a739e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-nylon-guitar/ogg/INSGuitarNylon_StringHighE_Vel02Pick_B5_01.ogg",
+     "sha256": "353a57c288876202c134c297db3760d53be4f47050602086444dfa4d6799d960"
+    }
+   ],
+   "zones": [
+    {
+     "root": 40,
+     "tune": 2.3
+    },
+    {
+     "root": 46,
+     "tune": -2.7
+    },
+    {
+     "root": 52,
+     "tune": 4.3
+    },
+    {
+     "root": 58,
+     "tune": -4.3
+    },
+    {
+     "root": 65,
+     "tune": 15.5
+    },
+    {
+     "root": 71,
+     "tune": 20.2
+    },
+    {
+     "root": 77,
+     "tune": 16.4
+    },
+    {
+     "root": 83,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 9,
+   "name": "Steel guitar",
+   "source": "meta",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel02_E2_01.ogg",
+     "sha256": "07643f0430551e6cbba6c9884c0ca8a1ea2f7f23e3daa12fa141d9476d84fd6d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_As2_01.ogg",
+     "sha256": "3cbf3da04d0a04d157c5af3a37395bc43024112e133a4886530b9ebdeb50356e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_F3_01.ogg",
+     "sha256": "395a571412a552edeee16dcfdcafcf3f9fb4be92435e6e1de1c29aa9d6abac11"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_B3_01.ogg",
+     "sha256": "077c949a6b9da93f3809a39de31bdcc5330e404f4a2ac40cb014e7960e9a04a7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel02_F4_01.ogg",
+     "sha256": "b20ddf04450bcba4ee2bc671d0e1b3153bc4a967fdfd5f95a38d0ab922f44184"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_B4_01.ogg",
+     "sha256": "23090c9529a9f36c5f1b41d922a3aa23a31b6ec4621ecc1eda521b46fe337373"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel02_Fs5_01.ogg",
+     "sha256": "867334bce3520ae0041d9fe4efeb4b1012c6021d0da6c70ff7f74712271442dc"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel02_C6_01.ogg",
+     "sha256": "5a65e232fee42000b4d81a68ab5e2b871f597d6a3750c852e9c69caaefdaef9d"
+    }
+   ],
+   "zones": [
+    {
+     "root": 40,
+     "tune": -5.3
+    },
+    {
+     "root": 46,
+     "tune": -6.4
+    },
+    {
+     "root": 53,
+     "tune": 0.4
+    },
+    {
+     "root": 59,
+     "tune": -2.6
+    },
+    {
+     "root": 65,
+     "tune": 4.9
+    },
+    {
+     "root": 71,
+     "tune": -10.3
+    },
+    {
+     "root": 78,
+     "tune": 2.8
+    },
+    {
+     "root": 84,
+     "tune": 5.1
+    }
+   ]
+  },
+  {
+   "slot": 10,
+   "name": "Bright steel guitar",
+   "source": "meta",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringLowE_Vel03_E2_01.ogg",
+     "sha256": "96fde5b81e2d8e2d4bb69f509ba7f19d6b46f59de351552c21ea49a0c9711962"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_Cs3_01.ogg",
+     "sha256": "66ec9ef26eaa3bab02ca38ebdcf616d6676a4ff3bb004a5652cb62e136516528"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringA_Vel03_As3_01.ogg",
+     "sha256": "449d2bd91f8a33648562e5184c13a598762179eca175ad319a1127aa7aaebd2d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Fs4_01.ogg",
+     "sha256": "5cd9d03364a69429fef6380f212dbe73a96e6977ec543634002ef95ff738a5f5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringB_Vel03_Ds5_01.ogg",
+     "sha256": "9ecfdac5a4dc19b4f78f41f4f17d6b039a5a28ec071d931991c12b27c85aa594"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/facebookincubator/Meta-open-sound/main/systems/instruments/meta-steel-guitar/ogg/INSGuitarSteel_StringHighE_Vel03_C6_01.ogg",
+     "sha256": "3161f340e532c1a531dd2d8b0fbb16be1c82ec81ee7b6ca83677d69c6c6396af"
+    }
+   ],
+   "zones": [
+    {
+     "root": 40,
+     "tune": -17.3
+    },
+    {
+     "root": 49,
+     "tune": -13.3
+    },
+    {
+     "root": 58,
+     "tune": -14.0
+    },
+    {
+     "root": 66,
+     "tune": -23.6
+    },
+    {
+     "root": 75,
+     "tune": -18.3
+    },
+    {
+     "root": 84,
+     "tune": 3.2
+    }
+   ]
+  },
+  {
+   "slot": 11,
+   "name": "Sitar",
+   "source": "sitar",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str01.flac",
+     "sha256": "9155080ec88682de0033a588cecda98382d5a5b92c1d7f93c8b2f4278ef9f9c1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str06.flac",
+     "sha256": "7fe0b34829773ed271a37b80c8de366ce9b84f13d87f3239d1072825aaa1b60f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str11.flac",
+     "sha256": "e9c876d2b110d5a990b8a6c24f6de8f5d79257c76d00b2db04db3b0052569f9e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str16.flac",
+     "sha256": "5edc7199491b2dfa533f23dc3b01abb7f13cade9de5e59f647965d9be3480c4e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str21.flac",
+     "sha256": "f8ad2cf28073f5106e96d8224b84882d214ad75450273bb5ce6680b27d3e0a88"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Str26.flac",
+     "sha256": "9035ccd41ce891430ad0359c89474d73969d463a1024037b0b69f7fe139bc0dd"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": -19.1
+    },
+    {
+     "root": 45,
+     "tune": -13.6
+    },
+    {
+     "root": 53,
+     "tune": -14.3
+    },
+    {
+     "root": 62,
+     "tune": -10.5
+    },
+    {
+     "root": 71,
+     "tune": -12.4
+    },
+    {
+     "root": 79,
+     "tune": -12.1
+    }
+   ]
+  },
+  {
+   "slot": 12,
+   "name": "Sitar slide",
+   "source": "sitar",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Ssld01.flac",
+     "sha256": "7dc1d0e52c961290dd860428087d67d6d178341f76620222b8274b3b2d6e4c19"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Ssld07.flac",
+     "sha256": "b0e7071fcb4e61a57bcc5b34bb8baf7e8be7266c344b0c98d8c8d402e4adf213"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Ssld13.flac",
+     "sha256": "c85f907bada7a476a7f7506a41eb1f9f4fa67841b33f01b47c94235005f1d167"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/Discord-SFZ-GM-Bank/master/Discord%20GM/Melodic/105-Sitar/Ssld19.flac",
+     "sha256": "6aec6d669d9bfbb3ff97635b19d8eba9d78625043b411f8e4c49967b3c407238"
+    }
+   ],
+   "zones": [
+    {
+     "root": 48,
+     "tune": -2.1
+    },
+    {
+     "root": 59,
+     "tune": -0.0
+    },
+    {
+     "root": 69,
+     "tune": 2.1
+    },
+    {
+     "root": 79,
+     "tune": 2.5
+    }
+   ]
+  },
+  {
+   "slot": 13,
+   "name": "Double bass pizzicato",
+   "source": "smolken",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_c1_fa.wav",
+     "sha256": "14e6ed9c12d662d4b7c5d01449157cfaf67c92d49d75869a56b0e0b1e5b7b6da"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_g1_fa.wav",
+     "sha256": "d60635342017c8700f7ad731ae521190e363b350941431dc1a06e0443ddd20be"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_bb1_fa.wav",
+     "sha256": "c7d83d7d44ff7a73cbb4a5f446510428098dcb53ca44af197da9318e2ee15041"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_f2_fa.wav",
+     "sha256": "62836f03273799a6698a3cdd50fd36bfac2d618ee2153e911617244ea637dfbe"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_c3_fa.wav",
+     "sha256": "904f0ea1d0f1cb1650f03badac00013cbbc3003a6a0a7adb920742a81eb67566"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_e3_fa.wav",
+     "sha256": "79020f59136a991a5d092d5161f9e493fa416735834a4d565a26a7cba525948b"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/pizz/pizz_a3_fa.wav",
+     "sha256": "ea484259c8b4fbb1fe35e5c2883dbbeb49e7261720029220eec165f1c5bb1ec7"
+    }
+   ],
+   "zones": [
+    {
+     "root": 24,
+     "tune": 7.1
+    },
+    {
+     "root": 31,
+     "tune": -26.5
+    },
+    {
+     "root": 34,
+     "tune": -6.9
+    },
+    {
+     "root": 41,
+     "tune": -12.1
+    },
+    {
+     "root": 48,
+     "tune": -8.9
+    },
+    {
+     "root": 52,
+     "tune": -9.1
+    },
+    {
+     "root": 57,
+     "tune": -8.6
+    }
+   ]
+  },
+  {
+   "slot": 14,
+   "name": "Picked bass",
+   "source": "fp-pickbass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/E.flac",
+     "sha256": "64759164edef31bafe90920831ee40bb2d1c4ca3e5196ad6efa917ddcd5b5ed1"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/F#.flac",
+     "sha256": "cbf8ed46549ab215c3348d9ada87405df8b343b20973b04bf93e801bd31e518e"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/G#.flac",
+     "sha256": "52a6c5963e0bd9b368a2ff1081809f792766d8e949ab7c73506dc627479f1b82"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/A#.flac",
+     "sha256": "73687cb604b3f689f2556700b818f30f88008439c4183dd320229b99c411eedc"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/C.flac",
+     "sha256": "82401893346e48108ae217deead6cd228da1e305e74227ade91c1e7c2e0c0d95"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/D.flac",
+     "sha256": "2778406fe171395f4d44095dff80ed7a3cc2e85f4c8c6181e665cc4810d8ff18"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/E2.flac",
+     "sha256": "7fc53bd65409dad7c18e8c6141a37f77f2cff744516d42e51768e3fafee59ae5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 28,
+     "tune": -20.3
+    },
+    {
+     "root": 30,
+     "tune": -28.0
+    },
+    {
+     "root": 32,
+     "tune": -24.5
+    },
+    {
+     "root": 34,
+     "tune": -14.1
+    },
+    {
+     "root": 36,
+     "tune": -11.5
+    },
+    {
+     "root": 38,
+     "tune": -10.6
+    },
+    {
+     "root": 40,
+     "tune": -5.8
+    }
+   ]
+  },
+  {
+   "slot": 15,
+   "name": "Finger bass",
+   "source": "fp-fingerbass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/E.flac",
+     "sha256": "1e6ccfc378443626e2d581ea8ff7c8c455e55467fccdb85d8321344a43e26d46"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/F#.flac",
+     "sha256": "a314889f2f58f87c5db479b88fb19448d83fab6aa7023094d8ddfeb0a4dc3b36"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/G#.flac",
+     "sha256": "0e3093804ce12bfeff996aa3dd5a304aa18e29e22bfd3dfa1b7b7edc4874910d"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/A#.flac",
+     "sha256": "561c1c7dacf11e30ad0170cf8dd2027deb81d90b8043fc7fa8935f6be371f0b8"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/B.flac",
+     "sha256": "a06bf84c78e0e001280c540561ff973756753eed2fc82edb8cf2f29efc69f286"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/C#.flac",
+     "sha256": "be3b898339dea26b5e7627e87dd353401d66273827599a0e7404017ff6b057fc"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/D#.flac",
+     "sha256": "f0ed805d30d9db76b59152162ea8d33cf43866b41b270ee9049243b501dcbc22"
+    }
+   ],
+   "zones": [
+    {
+     "root": 28,
+     "tune": -2.6
+    },
+    {
+     "root": 30,
+     "tune": -25.4
+    },
+    {
+     "root": 32,
+     "tune": -9.4
+    },
+    {
+     "root": 34,
+     "tune": -16.0
+    },
+    {
+     "root": 35,
+     "tune": -9.8
+    },
+    {
+     "root": 37,
+     "tune": -0.4
+    },
+    {
+     "root": 39,
+     "tune": 1.2
+    }
+   ]
+  },
+  {
+   "slot": 16,
+   "name": "Round finger bass",
+   "source": "fp-fingerbass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/E.flac",
+     "sha256": "1e6ccfc378443626e2d581ea8ff7c8c455e55467fccdb85d8321344a43e26d46"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/G.flac",
+     "sha256": "48c14de530c005366b51a534fd7d3179a8765a4fa3c12dd3194c0eab4f87bb51"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/A#.flac",
+     "sha256": "561c1c7dacf11e30ad0170cf8dd2027deb81d90b8043fc7fa8935f6be371f0b8"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/C.flac",
+     "sha256": "e612eaeec3e502fa6a90382c698b2c4fa41d9ca5ed8f775a9a207beb9609a6f9"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/FingerBassYR-SFZ+FLAC-20190930.7z",
+     "member": "FingerBassYR SFZ+FLAC-20190930/samples/finger/D#.flac",
+     "sha256": "f0ed805d30d9db76b59152162ea8d33cf43866b41b270ee9049243b501dcbc22"
+    }
+   ],
+   "zones": [
+    {
+     "root": 28,
+     "tune": -2.6
+    },
+    {
+     "root": 31,
+     "tune": -10.1
+    },
+    {
+     "root": 34,
+     "tune": -16.0
+    },
+    {
+     "root": 36,
+     "tune": -3.5
+    },
+    {
+     "root": 39,
+     "tune": 1.2
+    }
+   ]
+  },
+  {
+   "slot": 17,
+   "name": "Synth bass",
+   "source": "fp-synthbass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/E1.flac",
+     "sha256": "97e275030e9aa833fde257f4579f31f8f71adbe4b940783ffe779ca3570a7e93"
+    },
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/E2.flac",
+     "sha256": "878c8533a73c9311c937d9b3e37c89f24a004174db6cf87f79fde937775a514a"
+    },
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/E3.flac",
+     "sha256": "982094887f562a1925e8059b11e526f7dd82534a6ddf5d3323eacea531b0313a"
+    },
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/C4.flac",
+     "sha256": "bae29184043bcc46c24520217ea7fa32cb0ced707a9800016f5945b01c263817"
+    },
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/C5.flac",
+     "sha256": "1374722ff95954a19a73a464c5d77fe41fdde6d519149a0672d740b99eee5ef9"
+    },
+    {
+     "url": "https://github.com/freepats/synth-bass-1/releases/download/2019-07-23/SynthBass1-SFZ+FLAC-20190723.7z",
+     "member": "SynthBass1 SFZ+FLAC-20190723/samples/C6.flac",
+     "sha256": "a7bcc6e901dbef3e2e46e35aafe1d4a7608af3d97e3eb97caa1efec44a21d317"
+    }
+   ],
+   "zones": [
+    {
+     "root": 28,
+     "tune": 4.9
+    },
+    {
+     "root": 40,
+     "tune": 4.3
+    },
+    {
+     "root": 52,
+     "tune": 2.4
+    },
+    {
+     "root": 60,
+     "tune": 2.7
+    },
+    {
+     "root": 72,
+     "tune": 1.2
+    },
+    {
+     "root": 84,
+     "tune": 1.5
+    }
+   ]
+  },
+  {
+   "slot": 18,
+   "name": "FM bass",
+   "source": "fp-latelybass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C1.flac",
+     "sha256": "5d971d6ee8ef33ef40101bdbbe9fe039215a722db0398d226b0a063fe7ee523e"
+    },
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C2.flac",
+     "sha256": "d3a07a5a51e03dafd1503854645e8c72f86061c4873e67c878d63ffe61790705"
+    },
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C3.flac",
+     "sha256": "fc15083f3253656c313f05b9194175af606f9ced26ceb555ef74c32f68c55712"
+    },
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C4.flac",
+     "sha256": "1737dc7e4eda5936bf35c2debe5b5f6057833cc918e95bea7c7664ab08f19fd3"
+    },
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C5.flac",
+     "sha256": "1459eb7a5d33b400dd2386413be58e804b2ebfacefba41aeabe6a7fd368a9bc0"
+    },
+    {
+     "url": "https://github.com/freepats/lately-bass/releases/download/2024-04-09/LatelyBass-SFZ+FLAC-20240409.7z",
+     "member": "LatelyBass SFZ+FLAC-20240409/samples/C6.flac",
+     "sha256": "161df1cdb27a5013e6edad30aa2e0443eee35ae4f6f11c85d488231d7057ace0"
+    }
+   ],
+   "zones": [
+    {
+     "root": 24,
+     "tune": -6.1
+    },
+    {
+     "root": 36,
+     "tune": 0.0
+    },
+    {
+     "root": 48,
+     "tune": -10.4
+    },
+    {
+     "root": 60,
+     "tune": -4.9
+    },
+    {
+     "root": 72,
+     "tune": -4.5
+    },
+    {
+     "root": 84,
+     "tune": -5.7
+    }
+   ]
+  },
+  {
+   "slot": 19,
+   "name": "Vibraphone",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_F2_v2_rr1_Main.wav",
+     "sha256": "5b58cb88a7989ec67428943473e5e9053b5f05507881b8ddee107867f557a28d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_C3_v2_rr1_Main.wav",
+     "sha256": "26082761ea9b12fbe06d38bd4ea2826143958c29786948e50649e0478041b0fc"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_G3_v2_rr1_Main.wav",
+     "sha256": "b657be5f347c5d86f7daa6b350e039e088ddf958a14eb23f25fd1b64a183f396"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_D4_v2_rr1_Main.wav",
+     "sha256": "a0ff7c922a24fde71a675c57c69c222d619feaa4c91c25bdf6830e0dc1108a74"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_A4_v2_rr1_Main.wav",
+     "sha256": "9fa4d639ba513db9d02ae1d18c1258dc8ce391f37752a8fd096a99d6f8b7bb47"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_E5_v2_rr1_Main.wav",
+     "sha256": "3d29acd09dc641572c56ceb96a6dfff3ad043a378ae11a096eaa2281676defab"
+    }
+   ],
+   "zones": [
+    {
+     "root": 53,
+     "tune": 0.0
+    },
+    {
+     "root": 60,
+     "tune": 0.0
+    },
+    {
+     "root": 67,
+     "tune": 5.3
+    },
+    {
+     "root": 74,
+     "tune": -0.0
+    },
+    {
+     "root": 81,
+     "tune": -0.5
+    },
+    {
+     "root": 88,
+     "tune": -1.6
+    }
+   ]
+  },
+  {
+   "slot": 20,
+   "name": "Glockenspiel",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Glockenspiel/glock_loud_G4_01.wav",
+     "sha256": "be0bf94731720c0094276fea5646e75ff3a8a646b3c828258e9aaab6a8ef6c49"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Glockenspiel/glock_loud_G5_01.wav",
+     "sha256": "8aaf97481ef2582c14ef0382ec54c17c1b0a2f901a42976c332bac20fadd74a2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Glockenspiel/glock_loud_C6_01.wav",
+     "sha256": "7ca228de549d54770f90bb125e23edcd1dc06cec2b9e1f452661720262f0ecd0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Glockenspiel/glock_medium_G6_01.wav",
+     "sha256": "a2ba94e59119cd5272c1161fc8b8fbfb94c7b44de45a9a6cc5973b1c332103af"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Glockenspiel/glock_loud_C7_01.wav",
+     "sha256": "d9410b4cd52c1b5eb458098d9f8e7685d6dc12d512ee32db378f19d04f2b1f4b"
+    }
+   ],
+   "zones": [
+    {
+     "root": 67,
+     "tune": 0.0
+    },
+    {
+     "root": 79,
+     "tune": 15.3
+    },
+    {
+     "root": 84,
+     "tune": 0.0
+    },
+    {
+     "root": 91,
+     "tune": -19.4
+    },
+    {
+     "root": 96,
+     "tune": -27.2
+    }
+   ]
+  },
+  {
+   "slot": 21,
+   "name": "Tubular bells",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C4_v4_1.wav",
+     "sha256": "d11d52910e0fc03c348bec0b0969960d737a6fdd3fa7380804f5751959e422c2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_F4_v4_1.wav",
+     "sha256": "e2b2e695b67d845ee23cf8cf9c47754906a1d884f892065765ee0a47cc2cd6ef"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_A4_v4_1.wav",
+     "sha256": "1767a647f2f8d5ac52f69c67692335f5718eedd2bce68106472f8b1ebacba9d0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C5_v4_1.wav",
+     "sha256": "6ffc24c2ac7fba7158cd05ea0489bf4695a72388f45726c8fe68c4320a608661"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_F5_v4_1.wav",
+     "sha256": "73092de8cf6e23ee4b4d1e0ad8df28743b7ec3c04de3afe48f1c01f7d1ebd2bc"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    },
+    {
+     "root": 65,
+     "tune": 0.0
+    },
+    {
+     "root": 69,
+     "tune": 0.0
+    },
+    {
+     "root": 72,
+     "tune": -18.7
+    },
+    {
+     "root": 77,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 22,
+   "name": "Hand chimes",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C3_r01_main.wav",
+     "sha256": "47bec5759eb7b435c255dd7df38fbbd41306b75a4000a890b951b3640f0af50a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_G%233_r01_main.wav",
+     "sha256": "b91c5c191d15a0e455e927c8cafe4ea3761efadab82b085e0fd22361317d177e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_F%234_r01_main.wav",
+     "sha256": "858c506fc9c6c35bcb9e0c08850892cab77c1496a83ccff493377df6e6fb1bd4"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_E5_r01_main.wav",
+     "sha256": "2da4e4cbad54362ab0363f5cd54f447cbf86ae7f7130ad0a38fc9e98a8e9fe37"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Hand%20Chimes/sus_C6_r01_main.wav",
+     "sha256": "202a0c95519668c7afb72835c5fd3a9a80805ba3cc9ea8bfc2f40a48d05b0283"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": -9.5
+    },
+    {
+     "root": 68,
+     "tune": -3.4
+    },
+    {
+     "root": 78,
+     "tune": -5.4
+    },
+    {
+     "root": 88,
+     "tune": -5.5
+    },
+    {
+     "root": 96,
+     "tune": -1.3
+    }
+   ]
+  },
+  {
+   "slot": 23,
+   "name": "Kalimba",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_G1_k12_50_100_rr2.wav",
+     "sha256": "6cfea58f2b7fc1112bdd05431822080b1c578a7a6637dd1f8af8384c0d0780d3"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F2_k9alt_50_100_rr2.wav",
+     "sha256": "7d287dc67cccfd0fa319a9c944997999ced2a0ef8143b74f1f2e4b1fcf1a8028"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_F3_k17_50_100_rr2.wav",
+     "sha256": "1dd82312d3202a7cb8e28efe0cbe9e8c1bb3bc65b6a9916da709d169e2491b14"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_D4_k19_50_100_rr2.wav",
+     "sha256": "c9b6034cec0ad70c483ac0db87f48f33a5421e2cf594ed590e405a126cfd43c5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_B4_k23_50_100_rr2.wav",
+     "sha256": "ae7d7acce2ea9a222f8105542ba940bb546876c3cbaa23fec790cbc9c7731fc1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_C%236_k27_50_100_rr2.wav",
+     "sha256": "a97b6a33a266f15c387ac47e138e35f396bbfb0a407f7e01ec6e90c03c3b12cb"
+    }
+   ],
+   "zones": [
+    {
+     "root": 43,
+     "tune": 0.0
+    },
+    {
+     "root": 53,
+     "tune": 0.0
+    },
+    {
+     "root": 65,
+     "tune": 0.0
+    },
+    {
+     "root": 74,
+     "tune": 0.0
+    },
+    {
+     "root": 83,
+     "tune": 0.0
+    },
+    {
+     "root": 97,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 24,
+   "name": "Kalimba, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Plucked%20Idiophones/Kalimba%2C%20Tanzania/MBira3_pluck_Main_A%233_k18_50_100_rr2.wav",
+     "sha256": "4982936107dca7fbe370c1f78e3a8c2c609e0700938ff4a391fc7ecdf7c3523d"
+    }
+   ],
+   "zones": [
+    {
+     "root": 58,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 25,
+   "name": "Marimba",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F1_loud_01.wav",
+     "sha256": "c5cb5ce59540b0a23628a919e90153a6cee9bb35325b056e0710c12b64f0b193"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_G2_loud_01.wav",
+     "sha256": "3bd173f56481e537c3489a94d1e4dd59c304f9f98679c7c90890fc9f5795c25d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_F3_loud_01.wav",
+     "sha256": "379e749add43b12959fae06cc272f1871899cc05460faf41ead77b93e5d01843"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+     "sha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_B4_loud_01.wav",
+     "sha256": "d04aed26222822d14435fa61b88cdcce95606a5e94bb5e7167d266875343a39c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Marimba/Marimba_hit_Outrigger_C6_loud_01.wav",
+     "sha256": "2e42b1b6f6923f32e3daadc12b063e94d15af20fa410ddcb267eb906fd6e0e89"
+    }
+   ],
+   "zones": [
+    {
+     "root": 41,
+     "tune": -17.6
+    },
+    {
+     "root": 55,
+     "tune": -13.1
+    },
+    {
+     "root": 65,
+     "tune": -0.9
+    },
+    {
+     "root": 72,
+     "tune": -6.0
+    },
+    {
+     "root": 83,
+     "tune": 0.6
+    },
+    {
+     "root": 96,
+     "tune": -7.9
+    }
+   ]
+  },
+  {
+   "slot": 26,
+   "name": "Flute",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_C3_v1_1.wav",
+     "sha256": "073631c8442b275d803e608e840c2ce6cad3b08320018e08510cf3cb57373154"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_A3_v1_1.wav",
+     "sha256": "4ea04a7a2ba152752e1b475798619a62f2546f54972caa6ddcd88f29a2046c81"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_E4_v1_1.wav",
+     "sha256": "83d4eed0c54ebfe25fe9dfb0475fb90a88a43d11777bc2afac879b8b695e494c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_A4_v1_1.wav",
+     "sha256": "cf3c1c30943b8b8ef8b5b9ced89430c014987a037204098d002f86e424391ba9"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_E5_v1_1.wav",
+     "sha256": "6eab0a4827c43b49415cb0c846affd40e9555c884c74683422554923faf17681"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Flute/susvib/LDFlute_susvib_C6_v1_1.wav",
+     "sha256": "0ead172a529daad09ecbab66027027b92189afe79f50f71dc20ee58ca66c9135"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 10.7
+    },
+    {
+     "root": 69,
+     "tune": 5.0
+    },
+    {
+     "root": 76,
+     "tune": -0.7
+    },
+    {
+     "root": 81,
+     "tune": 4.9
+    },
+    {
+     "root": 88,
+     "tune": -2.6
+    },
+    {
+     "root": 96,
+     "tune": -3.6
+    }
+   ]
+  },
+  {
+   "slot": 27,
+   "name": "Alto recorder",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/SusVib/AltRecorder_SusVib_F3_rr1_Main.wav",
+     "sha256": "a060a2cf782263f7bdc7b17180d17f5386149a9726a43c8feeb3d2f7fa263c3d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Staccato/AltRecorder_Stac_A%233_rr1_Main.wav",
+     "sha256": "38854f7c8325d80cb8215fcc45543970e7970a26a40b239a6f22f6f1fae43b81"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Staccato/AltRecorder_Stac_E4_rr1_Main.wav",
+     "sha256": "fc39e0f2e5af60139193b514f5cb5b8c1aa6850f613d5dd764f7bdd46df6e9a9"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Staccato/AltRecorder_Stac_A%234_rr1_Main.wav",
+     "sha256": "2cdfc1081099ed95b815318c61b15adb4788f7941b83139829127f5fffc7a005"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Baroque%20Alto%20Recorder/Staccato/AltRecorder_Stac_E5_rr1_Main.wav",
+     "sha256": "1c85378d25bd14c454e2eb8f06d34d4b0a41afd5294ad9f6bdd6a0d4952d5ccb"
+    }
+   ],
+   "zones": [
+    {
+     "root": 65,
+     "tune": -3.5
+    },
+    {
+     "root": 70,
+     "tune": -6.8
+    },
+    {
+     "root": 76,
+     "tune": -1.1
+    },
+    {
+     "root": 82,
+     "tune": -0.5
+    },
+    {
+     "root": 88,
+     "tune": -2.0
+    }
+   ]
+  },
+  {
+   "slot": 28,
+   "name": "Ocarina",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Small/Staccato/ocarina_A4_staccato0.wav",
+     "sha256": "71b61fb90046eccb294c5f8f79ed726cccf089b6660053f423d75bad551f2bec"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Small/Staccato/ocarina_D%235_staccato0.wav",
+     "sha256": "773da30dcfb61daf20b05fd01f6b859e6794746534d68fc52b333682856012aa"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Small/Staccato/ocarina_G5_staccato0.wav",
+     "sha256": "41189da9c4f6eeb3659cddd59c58d18dd24d06442010d075dedcd82a2d5442e2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Edge-blown%20Aerophones/Ocarina%2C%20Small/Staccato/ocarina_C6_staccato0.wav",
+     "sha256": "ced23176a738f87b2a99e0759f4c7f16ae28df9db63b213bb163994fa8f9935a"
+    }
+   ],
+   "zones": [
+    {
+     "root": 81,
+     "tune": 2.4
+    },
+    {
+     "root": 87,
+     "tune": -4.1
+    },
+    {
+     "root": 91,
+     "tune": -4.3
+    },
+    {
+     "root": 96,
+     "tune": 1.1
+    }
+   ]
+  },
+  {
+   "slot": 29,
+   "name": "Vocal ensemble (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 30,
+   "name": "Vowel choir (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 31,
+   "name": "Violin section",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_G2_v2.wav",
+     "sha256": "c0b06a23f0245c042f0609dc0db704adc14bfc9ea8a34cb5c97d80096715a0e6"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_B2_v2.wav",
+     "sha256": "a822fd195e60881afac5e0801d8d494b782a8f6787a08f3c711f5e00290b3fb6"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_F%233_v2.wav",
+     "sha256": "d7bc6b4c259b9543de4fe66228ee107205b8f539c8d7c1de71f5781d45a14fc7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_C4_v2.wav",
+     "sha256": "5857387b40c412f756ef281c1171247664432a4e5078c98142d595d15cd92ef9"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_G4_v2.wav",
+     "sha256": "a1d6d5a0397541692e2f88a0cd9820eabe90407784ee631aa3bfa74772637a65"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Strings/Violin%20Section/susVib/VlnEns_susVib_D5_v2.wav",
+     "sha256": "0c2ca9de723bed0a0968e32126b934f778cd678b367a29e7fde91004daf84daf"
+    }
+   ],
+   "zones": [
+    {
+     "root": 55,
+     "tune": 6.0
+    },
+    {
+     "root": 59,
+     "tune": -2.1
+    },
+    {
+     "root": 66,
+     "tune": 0.7
+    },
+    {
+     "root": 72,
+     "tune": 0.0
+    },
+    {
+     "root": 79,
+     "tune": -2.1
+    },
+    {
+     "root": 86,
+     "tune": 3.3
+    }
+   ]
+  },
+  {
+   "slot": 32,
+   "name": "Trombone",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_A%230_v2_1.wav",
+     "sha256": "c8192572a34ba0c410cb77a33fe200a5850b334e1763b2ebc91ab5292978a0d4"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_D%231_v2_1.wav",
+     "sha256": "eecd696f213cda2f402ca84eb1af244d29c6006fd3f4bb7853854ab892eaeaa7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_A%231_v2_1.wav",
+     "sha256": "09d6fff28ec8d8a3ac83505c61cf4e2e95fce5b232f3ae4f7adfefddb7af56e1"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_F2_v2_1.wav",
+     "sha256": "9d4d0eeef23a823416724e150deebb141f85d5ff1a90226e947bc4ba13c00597"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_C%233_v2_1.wav",
+     "sha256": "2fbbd439a89cde570a6848c41b220d333a95995d0b935fd3973a197beb0f0674"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tenor%20Trombone/sus/tenortbn_sus_F3_v2_1.wav",
+     "sha256": "3ef29a754b2cfcaa8c27b5a8a3c807247d606c8cf95650941cee295e8011cfeb"
+    }
+   ],
+   "zones": [
+    {
+     "root": 34,
+     "tune": -0.2
+    },
+    {
+     "root": 39,
+     "tune": 3.9
+    },
+    {
+     "root": 46,
+     "tune": 4.6
+    },
+    {
+     "root": 53,
+     "tune": 2.6
+    },
+    {
+     "root": 61,
+     "tune": 0.5
+    },
+    {
+     "root": 65,
+     "tune": -0.6
+    }
+   ]
+  },
+  {
+   "slot": 33,
+   "name": "French horn",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_C1_v2_1.wav",
+     "sha256": "23b4446037378ea0145019a6f9902101e690c82d68e603d8070bec6fc6f3df1f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_D%231_v2_1.wav",
+     "sha256": "da8b40f36b165fcc1f97d174ef6334acdc1e505cba9d966c7af8fb91563ab8a7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_A%231_v2_1.wav",
+     "sha256": "1a65415731a0be8a1a51ce31f7989180fde674173821acceaceef0f3511d5f35"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_D2_v2_1.wav",
+     "sha256": "9155ef0c33c06ebe55daeaaaca7dec4090578af6cf3d6a028fbfa7b7f2ec876e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_A2_v2_1.wav",
+     "sha256": "8fab29daee8570e8a272b373e7ad906bbe6b4845c1994897e45112e71233c708"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/F%20Horn/sus/MOHorn_sus_C3_v2_1.wav",
+     "sha256": "c0c0b157dcde094c4417b7c165d645897cde9ea6d74247bbab0c0e75355e78c3"
+    }
+   ],
+   "zones": [
+    {
+     "root": 36,
+     "tune": 19.2
+    },
+    {
+     "root": 39,
+     "tune": 14.1
+    },
+    {
+     "root": 46,
+     "tune": 19.1
+    },
+    {
+     "root": 50,
+     "tune": 9.0
+    },
+    {
+     "root": 57,
+     "tune": 8.2
+    },
+    {
+     "root": 60,
+     "tune": 8.8
+    }
+   ]
+  },
+  {
+   "slot": 34,
+   "name": "Tenor saxophone",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%231_vl3_rr1.wav",
+     "sha256": "03f23ea18c90dba053273de913288f894396a0898028159d054173854cdafa14"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_E2_vl3_rr1.wav",
+     "sha256": "13fd4a394879d5425feea5bfd5c2f59bf925b61c9c15e85f36285514b9fd0b1d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_D3_vl3_rr1.wav",
+     "sha256": "cc07e85cf6a1768ff66478e07a060eb50be1432d7f12c0ad29c2d605774370b2"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_A%233_vl3_rr1.wav",
+     "sha256": "775c669306f99d27be9920c679bad89224fafcd1f3807bd1f72fcbdc6dafec62"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_G%234_vl3_rr1.wav",
+     "sha256": "4287a90482a207ed5f4f99afcc16273207b5e86bf84bf031d96c8ebc08cfd696"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Aerophones/Reed%20Aerophones/Tenor%20Saxophone/Non-Vibrato/BrettTenor_NV_Main_E5_vl3_rr1.wav",
+     "sha256": "418b60123688a88c1a8d2bb0249ed08e527c11fa38538e34b21a5aaf6989b94c"
+    }
+   ],
+   "zones": [
+    {
+     "root": 44,
+     "tune": 0.1
+    },
+    {
+     "root": 52,
+     "tune": -1.7
+    },
+    {
+     "root": 62,
+     "tune": -0.4
+    },
+    {
+     "root": 70,
+     "tune": 0.6
+    },
+    {
+     "root": 80,
+     "tune": -0.6
+    },
+    {
+     "root": 88,
+     "tune": -12.8
+    }
+   ]
+  },
+  {
+   "slot": 35,
+   "name": "Harmon trumpet",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A%232_v3_rr1.wav",
+     "sha256": "b997eb2c0ec5e47fbbd1b826776d7d4d344f2d7d4a20314fe163a44cd8865673"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D%233_v3_rr1.wav",
+     "sha256": "edb40bbf6fc3d31dcbe572b6c35bb6e8ee7e9d5e9c9b6866ac4d74d329d621d8"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A%233_v3_rr1.wav",
+     "sha256": "299c083a40b57c048026a46934e488100f0a6fac83179bf6df9cca06a227391f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_D4_v3_rr1.wav",
+     "sha256": "c486f641f1aabb8540b106364529f1696e9cdad36365e0964b961ef7ba71b732"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/harmonM-sus/Sum_SHTrumpet_harmonM-sus_A4_v3_rr1.wav",
+     "sha256": "74e91567a018c92dec3f4a2ef0b7f611acd85178288e764aff3327baa91f4fc5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 58,
+     "tune": -2.0
+    },
+    {
+     "root": 63,
+     "tune": -4.4
+    },
+    {
+     "root": 70,
+     "tune": -6.9
+    },
+    {
+     "root": 74,
+     "tune": 9.0
+    },
+    {
+     "root": 81,
+     "tune": -7.9
+    }
+   ]
+  },
+  {
+   "slot": 36,
+   "name": "Trumpet",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F2_v3_rr1.wav",
+     "sha256": "31992fbdf596d77e9464dc57166718389f13870f8b9b1f1e83380f5ec2217c87"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C3_v3_rr1.wav",
+     "sha256": "4a55ab4d867cfa3499fbcf1c5d8d530f757621a9979aee5b46d3fd69a2931c99"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_G3_v3_rr1.wav",
+     "sha256": "e916631d4ef5c7d2afa356b76cb0d3a18ba2702d1229535edf4fb6d73c2e521c"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_A%233_v3_rr1.wav",
+     "sha256": "c931621fae92e22cc73ee43924c0d30ee629764bb37c30cc427b59411198461d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_F4_v3_rr1.wav",
+     "sha256": "4138d1dc994d485f8b7deecbe7811c2152006d5e8cde8d4c1256c72be7179af3"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Trumpet/sus/Sum_SHTrumpet_sus_C5_v3_rr1.wav",
+     "sha256": "ba7dc7050f277c5bba6c59a6dd330c2d50e29dc1d97bd19fb6bcbba4a8cad4d5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 53,
+     "tune": 29.0
+    },
+    {
+     "root": 60,
+     "tune": 6.0
+    },
+    {
+     "root": 67,
+     "tune": -5.5
+    },
+    {
+     "root": 70,
+     "tune": 3.8
+    },
+    {
+     "root": 77,
+     "tune": 5.6
+    },
+    {
+     "root": 84,
+     "tune": 0.5
+    }
+   ]
+  },
+  {
+   "slot": 37,
+   "name": "Tuba",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_A%230_v2_rr1_Mid.wav",
+     "sha256": "044f31773953d600c2591b78132e7e839cf064c29fbe41b039241de83efce777"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_F1_v2_rr1_Mid.wav",
+     "sha256": "e31fda8c91f586ec2c873406efd4c67b0d052e2d82af154667cc0a17aaf91674"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_A%231_v2_rr1_Mid.wav",
+     "sha256": "64fba4c0bcdc36c82e48ec63d6820940b9c7074af096f4dac417147acd8d3a26"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_D2_v2_rr1_Mid.wav",
+     "sha256": "005cd575e2d12b54a5a8f305b859cb6ae89cdbc010027b32fa0091aad39fffab"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Brass/Tuba/sus/Tuba3_sus_A%232_v2_rr1_Mid.wav",
+     "sha256": "8821818170c62d1f084104311ff0832e082a66c3899c3af5da1e8fc7a1f6815f"
+    }
+   ],
+   "zones": [
+    {
+     "root": 34,
+     "tune": -2.2
+    },
+    {
+     "root": 41,
+     "tune": 16.1
+    },
+    {
+     "root": 46,
+     "tune": 4.0
+    },
+    {
+     "root": 50,
+     "tune": 1.4
+    },
+    {
+     "root": 58,
+     "tune": -10.5
+    }
+   ]
+  },
+  {
+   "slot": 38,
+   "name": "Oboe",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Vib/Oboe_Vib_A%232_v3_Main.wav",
+     "sha256": "713a7e20c4ae920ec871107e3b5fdabd0f8ed0539e0a1fe25f19bdc4aeb18434"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Vib/Oboe_Vib_F3_v3_Main.wav",
+     "sha256": "72ca108efbe96d7e19cb93c5ad2532e91e3372be02afce92dbae5bccc640745f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Vib/Oboe_Vib_D4_v3_Main.wav",
+     "sha256": "3d45ff8573ad67eb27406c44d5b2056f7892ecdf35f0aac791a988daf5b70e0f"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Vib/Oboe_Vib_A%234_v3_Main.wav",
+     "sha256": "37ebac8c277c1cee48758448bddbaddc1b2f1664f4c30232eeb74d361e9afdf7"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Woodwinds/Oboe/Vib/Oboe_Vib_F5_v3_Main.wav",
+     "sha256": "7251e53c56181f2b4eb38cb0b04e557d7909e4a42a1d6a70aa050cd78da6eb97"
+    }
+   ],
+   "zones": [
+    {
+     "root": 58,
+     "tune": -0.6
+    },
+    {
+     "root": 65,
+     "tune": 4.1
+    },
+    {
+     "root": 74,
+     "tune": 4.4
+    },
+    {
+     "root": 82,
+     "tune": 0.1
+    },
+    {
+     "root": 89,
+     "tune": 5.1
+    }
+   ]
+  },
+  {
+   "slot": 39,
+   "name": "Dan tranh",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Dan%20Tranh/Normal/B1_mf_1.wav",
+     "sha256": "2a3398f54916fbc6a618cc90ad6cbe86abb4578ad52cd524d700ed39c2aaabe5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Dan%20Tranh/Normal/G%232_mf_1.wav",
+     "sha256": "201f24411976a2ed6b6954d8e56aea4e28187cfc50cc4731a8c868a657328221"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Dan%20Tranh/Normal/F%233_mf_1.wav",
+     "sha256": "bf57662192fdf0cdaccffdaf40dc0c0b1008e7d02ee5452a2584fcc91248bfa5"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Dan%20Tranh/Normal/C%234_mf_1.wav",
+     "sha256": "1a42d60aa511a50a5593bf9cc9c9754ba02a327091940eaeed9fc0ea19b1a0bc"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Dan%20Tranh/Normal/B4_mf_1.wav",
+     "sha256": "782da5b4bd0951d4f8d75fb13c3f86db0f733ed95dca0676e859b010a24ea42a"
+    }
+   ],
+   "zones": [
+    {
+     "root": 47,
+     "tune": -3.7
+    },
+    {
+     "root": 56,
+     "tune": -15.5
+    },
+    {
+     "root": 66,
+     "tune": 8.9
+    },
+    {
+     "root": 73,
+     "tune": 3.5
+    },
+    {
+     "root": 83,
+     "tune": -0.2
+    }
+   ]
+  },
+  {
+   "slot": 40,
+   "name": "Balafon",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_C%233_vl1_rr1_Mid.wav",
+     "sha256": "0d0cfeff3aeaa5286eb68a321991aa3c13767fa2f722c19c48351bdc278eea25"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_F3_vl1_rr1_Mid.wav",
+     "sha256": "e0ebca558c9e728dc2792e4236825ec2507475a6de9860391dc37400fec398d0"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_C4_vl1_rr1_Mid.wav",
+     "sha256": "9247e80a96494bc6ab588a206113a2b3668a6847500c1c90f13d33135ff2bd7e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_C5_vl1_rr1_Mid.wav",
+     "sha256": "314b05300370abe2bf3eec73df7bcdc3744d48bd37a596e566a81f683b4fea41"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Balafon/Hard%20Mallet/EthnicXylo_hardM_F5_vl1_rr1_Mid.wav",
+     "sha256": "7776b9901990dfd8d8301f7b92d9605e8e81198b3b28a561f38059f5d6df9eec"
+    }
+   ],
+   "zones": [
+    {
+     "root": 61,
+     "tune": 0.0
+    },
+    {
+     "root": 65,
+     "tune": 0.0
+    },
+    {
+     "root": 72,
+     "tune": 0.0
+    },
+    {
+     "root": 84,
+     "tune": 0.1
+    },
+    {
+     "root": 89,
+     "tune": 11.2
+    }
+   ]
+  },
+  {
+   "slot": 41,
+   "name": "Rhythm pulse (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 42,
+   "name": "Ratchet crank",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Ratchet/Ratchet1_Slow_rr1_Mid.wav",
+     "sha256": "f3236309dbd3a1e3a00a48db7ec5a0c90a59d171512f4ec0a21f197014b16080"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 43,
+   "name": "Ratchet crank, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Ratchet/Ratchet1_Slow_rr1_Mid.wav",
+     "sha256": "f3236309dbd3a1e3a00a48db7ec5a0c90a59d171512f4ec0a21f197014b16080"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 44,
+   "name": "Flexatone",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Flexatone/flexatone1.wav",
+     "sha256": "043e96282afcb2079f7460cd49dbf78b200b584292d62fae4c6ae5eb898bdac6"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 45,
+   "name": "Mark tree",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Mark%20Trees/Legacy/windchimes_random.wav",
+     "sha256": "13fc04454dccbb237d3e87f779961a076c7b3e5f1c092c7880a36ecffb257276"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 46,
+   "name": "Brake drum",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_YarnM_v3_rr1_Mid.wav",
+     "sha256": "029ad3644d14a2eb9939c4fc461004443c88599653534c68a2b9f81559c62817"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 47,
+   "name": "Brake drum, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Brake%20Drum/BrakeDrum1_YarnM_v3_rr1_Mid.wav",
+     "sha256": "029ad3644d14a2eb9939c4fc461004443c88599653534c68a2b9f81559c62817"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 48,
+   "name": "Woodblock",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
+     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 49,
+   "name": "Woodblock, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Woodblock/wood_click_f_rr1.wav",
+     "sha256": "86b690a393ad62d65dc6832948adb0cc164fe22f544a8065809f000c65d615fc"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 50,
+   "name": "Finger snap (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 51,
+   "name": "Soft pop (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 52,
+   "name": "Water drop (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 53,
+   "name": "Water drop, fixed (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 54,
+   "name": "Breath (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 55,
+   "name": "Breath, fixed (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 56,
+   "name": "Strumstick pluck",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str1_Main_D2_vl1_rr1.wav",
+     "sha256": "4e73eac87f2401171677fb15638faed0bde18842fdd48f442d4cf0d5bbc4193a"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str2_Main_C%233_vl1_rr1.wav",
+     "sha256": "96c243b0534213c4249f320a615b4c75b11ae1a1089a1b3d03afd770af36df9e"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_B3_vl1_rr1.wav",
+     "sha256": "ebf778c5bfa6ea67726f608f58c5c1450460541d6d19b9399bef0ea0831deb77"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_A4_vl1_rr1.wav",
+     "sha256": "cd140e721cfa593d4bd8253bb352d09c43cafc3f01c9571a197e996c5a4aac99"
+    }
+   ],
+   "zones": [
+    {
+     "root": 50,
+     "tune": -4.1
+    },
+    {
+     "root": 61,
+     "tune": -8.4
+    },
+    {
+     "root": 71,
+     "tune": 2.6
+    },
+    {
+     "root": 81,
+     "tune": 0.5
+    }
+   ]
+  },
+  {
+   "slot": 57,
+   "name": "Strumstick pluck, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Composite%20Chordophones/Strumstick/Finger/Strumstick_Finger_Str3_Main_F%233_vl1_rr1.wav",
+     "sha256": "a628e0d96576d81a89ca32daa1608306f45238635d6c8c8e6a1f813871f96eed"
+    }
+   ],
+   "zones": [
+    {
+     "root": 66,
+     "tune": -1.8
+    }
+   ]
+  },
+  {
+   "slot": 58,
+   "name": "Vibraphone hit",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_F2_v2_rr1_Main.wav",
+     "sha256": "5b58cb88a7989ec67428943473e5e9053b5f05507881b8ddee107867f557a28d"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_B3_v2_rr1_Main.wav",
+     "sha256": "8ae8f9a67ff3c5942bd796987ef96fbaaafadf4edfe5dc8734b8a1ab4e0ff7b4"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_E5_v2_rr1_Main.wav",
+     "sha256": "3d29acd09dc641572c56ceb96a6dfff3ad043a378ae11a096eaa2281676defab"
+    }
+   ],
+   "zones": [
+    {
+     "root": 53,
+     "tune": 0.0
+    },
+    {
+     "root": 71,
+     "tune": -0.3
+    },
+    {
+     "root": 88,
+     "tune": -1.6
+    }
+   ]
+  },
+  {
+   "slot": 59,
+   "name": "Vibraphone hit, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Vibraphone/Hard%20Mallets/Vibes_hard_B3_v2_rr1_Main.wav",
+     "sha256": "8ae8f9a67ff3c5942bd796987ef96fbaaafadf4edfe5dc8734b8a1ab4e0ff7b4"
+    }
+   ],
+   "zones": [
+    {
+     "root": 71,
+     "tune": -0.3
+    }
+   ]
+  },
+  {
+   "slot": 60,
+   "name": "Anvil",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/Anvil_Hit1_v2_Sum.wav",
+     "sha256": "dfef593c86cb8ce18ee38b249dffc07f7c5ebb176ec827530bb3f80ce5aaec7d"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 61,
+   "name": "Anvil strike",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Anvil/Anvil_Hit2_v2_rr1_Mid.wav",
+     "sha256": "5a104c9e7309b0b99f0f56d023959a0fc21000d886bcaee8f85b8dccf3b9afd1"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 62,
+   "name": "Anvil strike, fixed",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Anvil/Anvil_Hit2_v2_rr1_Mid.wav",
+     "sha256": "5a104c9e7309b0b99f0f56d023959a0fc21000d886bcaee8f85b8dccf3b9afd1"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": 63,
+   "name": "Bass pick",
+   "source": "fp-pickbass",
+   "files": [
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/E.flac",
+     "sha256": "64759164edef31bafe90920831ee40bb2d1c4ca3e5196ad6efa917ddcd5b5ed1"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/A#.flac",
+     "sha256": "73687cb604b3f689f2556700b818f30f88008439c4183dd320229b99c411eedc"
+    },
+    {
+     "url": "https://github.com/freepats/electric-bass-YR/releases/download/2019-09-30/PickedBassYR-SFZ+FLAC-20190930.7z",
+     "member": "PickedBassYR SFZ+FLAC-20190930/samples/pick/E2.flac",
+     "sha256": "7fc53bd65409dad7c18e8c6141a37f77f2cff744516d42e51768e3fafee59ae5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 28,
+     "tune": -20.3
+    },
+    {
+     "root": 34,
+     "tune": -14.1
+    },
+    {
+     "root": 40,
+     "tune": -5.8
+    }
+   ]
+  },
+  {
+   "slot": 64,
+   "name": "Distorted wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_distorted/AKWF_distorted_0010.wav",
+     "sha256": "230ca0645d1b7c3395517e87fb64fb665d878cce9c9db89e7886f9fb434245a2"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 65,
+   "name": "Distorted wave, fixed",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_distorted/AKWF_distorted_0010.wav",
+     "sha256": "230ca0645d1b7c3395517e87fb64fb665d878cce9c9db89e7886f9fb434245a2"
+    }
+   ],
+   "zones": 1
+  },
+  {
+   "slot": 66,
+   "name": "Slapped bass (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 67,
+   "name": "Slapped bass, fixed A (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 68,
+   "name": "Slapped bass, fixed B (generated)",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 69,
+   "name": "Psaltery wire",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_A%233_Main_Pluck_rr1.wav",
+     "sha256": "7787947ce936636260ad05ed55465e8299359b7f5c376769a93607d161274eb6"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_E4_Main_Pluck_rr2.wav",
+     "sha256": "0bd9565310d851ca1eeea794961b9ff701a839b5064fe425775f17a3bbd204aa"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_C5_Main_Pluck_rr1.wav",
+     "sha256": "d3edff4b6808e1f1319356cd5115c5740861b3435514abe32c46a5d98320ff14"
+    },
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Chordophones/Zithers/Psaltery%2C%20Bowed%20and%20Plucked/Pluck/BowedPsaltery_F%235_Main_Pluck_rr3.wav",
+     "sha256": "ec9e29ccbadb1cca6e2b4803a4e50083a084dcd8e8fc9434938160742bc5c52b"
+    }
+   ],
+   "zones": [
+    {
+     "root": 70,
+     "tune": -9.4
+    },
+    {
+     "root": 76,
+     "tune": -6.3
+    },
+    {
+     "root": 84,
+     "tune": -2.5
+    },
+    {
+     "root": 90,
+     "tune": -11.5
+    }
+   ]
+  },
+  {
+   "slot": 70,
+   "name": "Flute wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_flute/AKWF_flute_0003.wav",
+     "sha256": "b7cd16edef32c96f89d033ae62182e73a51747d3f2bb9c88f30508081ecac35c"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 71,
+   "name": "Ping wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_sinharm/AKWF_sinharm_0012.wav",
+     "sha256": "5aebe3f64b1eed33e32351aefba52af16824c35b8ff679533c1bd378dba3d65a"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 72,
+   "name": "High vowel wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0021.wav",
+     "sha256": "a2e9090381edd1d896b69af64162f6f19483bcdff832510f5bc79095e6867052"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 73,
+   "name": "Low vowel wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0005.wav",
+     "sha256": "7f894529700590efa735543eccdb190132dfc63eccf72bb7b25eb571f0edbaf6"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 74,
+   "name": "Voice wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0040.wav",
+     "sha256": "4a9428072e977d8caceda11b2b4a037ca372a704d401f27d85e360a9e635a9c2"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 75,
+   "name": "Voice wave, fixed A",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0060.wav",
+     "sha256": "9ddbfa928f5e700afa5d117f623dd483bdc47986164eca6693455c8b2663e459"
+    }
+   ],
+   "zones": 1
+  },
+  {
+   "slot": 76,
+   "name": "Voice wave, fixed B",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0080.wav",
+     "sha256": "f91e28446ea596d971582162861b9df76fec1cfc66e1b1938884547798a92504"
+    }
+   ],
+   "zones": 1
+  },
+  {
+   "slot": 77,
+   "name": "Electric piano wave A",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_epiano/AKWF_epiano_0001.wav",
+     "sha256": "844df08a41e1296169d14426b9f348ca8e0f9ad3ef465b5d136982b1d3f49c0e"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 78,
+   "name": "Electric piano wave B",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_epiano/AKWF_epiano_0020.wav",
+     "sha256": "f729dfd79424225f34b2491224c3a2c0b4f02595d71f943a00ecd16d7d458ef2"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 79,
+   "name": "FM wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_fmsynth/AKWF_fmsynth_0001.wav",
+     "sha256": "dc06b609058281779c35415018bf8ebe84f5abc6eefb6c05d7e46fbdd79b8698"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 80,
+   "name": "Piano wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_piano/AKWF_piano_0001.wav",
+     "sha256": "df72201435be5e3223014c7bb441643baff150af8bc1d0866bbbb1a76e42e1a4"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 81,
+   "name": "Clavinet wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_clavinet/AKWF_clavinet_0001.wav",
+     "sha256": "00a13bbeade424870f0d1b7fb631679875786456fe6f49373352cfd0b6e7e964"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 82,
+   "name": "Vibes wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_sinharm/AKWF_sinharm_0004.wav",
+     "sha256": "66ee7691f54a9f109bf77ff8ee13b618b54843658ec2da383370db8506b847df"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 83,
+   "name": "Bass wave A",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_ebass/AKWF_ebass_0001.wav",
+     "sha256": "edf32ff8f34320bf06aad5959fb2b312c6a31f9c306aa35399261289d64a7a47"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 84,
+   "name": "Bass wave B",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_fmsynth/AKWF_fmsynth_0030.wav",
+     "sha256": "72070012d1e3a788e1956f90b8e69a1b941bac79e60fa9cfdd6b19b33fc5f20a"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 85,
+   "name": "Bell wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_fmsynth/AKWF_fmsynth_0060.wav",
+     "sha256": "28701cce909111c71c7f27a204fcaeed2880e6603e507fd4de75f52bfc37361a"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 86,
+   "name": "Organ wave A",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_eorgan/AKWF_eorgan_0001.wav",
+     "sha256": "63b23c306b7dcf757d7d5d2cdd92b29d1df341900b257287ff22ae077333754c"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 87,
+   "name": "Organ wave B",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_eorgan/AKWF_eorgan_0040.wav",
+     "sha256": "389147f9c8db19aa6de66d3b2d54a0cab4602c29c47f5b7450108678d77258a2"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 88,
+   "name": "Choir wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_hvoice/AKWF_hvoice_0010.wav",
+     "sha256": "20f070ca71107ac81bb367fe2717d5bb058ff1457ef826d3b15ad6040a81801d"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 89,
+   "name": "Square",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 90,
+   "name": "Chip wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_oscchip/AKWF_oscchip_0001.wav",
+     "sha256": "577602d32152cf54cf3a82ab2bc0c36cb7b14ec25ff8014e4666516070511414"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 91,
+   "name": "Saw",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 92,
+   "name": "Bit-reduced wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_bitreduced/AKWF_bitreduced_0001.wav",
+     "sha256": "d570fbcf18bbdf3bedefc735ed3bb03f8800f9420ebcffc986e897e4ca4820e1"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 93,
+   "name": "Quarter pulse",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 94,
+   "name": "Narrow pulse",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 95,
+   "name": "Overtone wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_overtone/AKWF_overtone_0001.wav",
+     "sha256": "ca8a054584c82b67b91f7ec34e63b1f3085f5a17dabe6c9b6a8010a6f17f8782"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 96,
+   "name": "Blended wave",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_bw_blended/AKWF_blended_0001.wav",
+     "sha256": "ddf0671b317d246c488fbf64cee3ae12b4964839e99037581861ce7121bee7e0"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 97,
+   "name": "Bit-reduced wave B",
+   "source": "akwf",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/KristofferKarlAxelEkstrand/AKWF-FREE/main/AKWF/AKWF_bitreduced/AKWF_bitreduced_0020.wav",
+     "sha256": "87d137508d1dbb4a3035077d09b0342ca05f998dbaae2e450b5506c2f16b2c1b"
+    }
+   ],
+   "zones": 17
+  },
+  {
+   "slot": 98,
+   "name": "Triangle",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": 99,
+   "name": "Sine",
+   "source": "libre",
+   "files": []
+  },
+  {
+   "slot": "drum:1",
+   "name": "Kick, 24 inch",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/kick_24/kick/kick/k_vl8_rr1.flac",
+     "sha256": "6ceac70ec47243b86201889371724315336937ad5c11b2380ccad3f686ea60de"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:2",
+   "name": "Synth kick",
+   "source": "fp-synthperc",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+     "member": "SynthesizerPercussion-SFZ-20220718/samples/Kick04.wav",
+     "sha256": "fe8bfae55a9838bfd71ab04685c8dcba7fda114bb85087acdb915641c39b390d"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:3",
+   "name": "Bass drum",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Bass%20Drum%202/bassdrum_roll_fast_mp_rel.wav",
+     "sha256": "8b817963a8117ff555127e5593446fcd0f5d9d9fa01157facd2b678a6fc6218c"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:4",
+   "name": "Snare, 14 inch",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/snare_14/center/btm/sn_center_vl8_rr1.flac",
+     "sha256": "e939878767cd0160c81539586020781591dfe8e6cc1f4b952540197f48470e15"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:5",
+   "name": "Snare, modern",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%201/Snare2_HitSN_v7_rr1_Mid.wav",
+     "sha256": "e63d9ebb2d1f85456d7554448b52330031051bc45db36f5fe08ef5f5149421e6"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:6",
+   "name": "Snare, bright",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Snare%20Drum%2C%20Modern%202/Snare3M_HitSN_v5_rr1_Mid.wav",
+     "sha256": "1dcbe1fc020415838a307820cd2d334effe9583612e16a3625fa4ec67f5783e2"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:7",
+   "name": "Synth snare",
+   "source": "fp-synthperc",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+     "member": "SynthesizerPercussion-SFZ-20220718/samples/Snare09.wav",
+     "sha256": "6d39ad1e54bb792a8bdfb47b98fffecc3d05d795e251116aaef310015ff82dca"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:8",
+   "name": "Side stick",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/snare_14/sidestick/btm/sn_ss_vl3_rr1.flac",
+     "sha256": "1996df2ae9a862b071b59d1869e263ead402033076ca726254784b7a1f233a21"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:9",
+   "name": "Tom, 14 inch",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/tom_14/center/cl/t14_vl3_rr1.flac",
+     "sha256": "cb59527327ec38d3ce4afd0723d18d848e64f625b98a393d10c423c6dfbb6f83"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:10",
+   "name": "Tom, 18 inch",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/tom_18/center/cl/t18_vl3_rr1.flac",
+     "sha256": "d55a2251ae2b2527b0794227ed697388378c65e2180d0ee5fcd0e8107d76aff5"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:11",
+   "name": "Closed hi-hat",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/hihat_14/cl/cl/ht_cl_vl3_rr1.flac",
+     "sha256": "ce3d062d8de07cb3f273e84fbb8b9387fe951e21284cdceb8a0ec1e71cbc6bdc"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:12",
+   "name": "Open hi-hat",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/hihat_14/open/cl/ht_open_vl3_rr1.flac",
+     "sha256": "d4a380fc54b9cc724fb567c7d5c3abb4dbd2999340367925f7b7e41100f6ed27"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:13",
+   "name": "Synth closed hi-hat",
+   "source": "fp-synthperc",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+     "member": "SynthesizerPercussion-SFZ-20220718/samples/ClosedHiHat01-01.wav",
+     "sha256": "4159b05c0d04a5da8c20eeeb5d465da44c9dc23de1807ea34404a8e2c7a162a4"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:14",
+   "name": "Synth open hi-hat",
+   "source": "fp-synthperc",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+     "member": "SynthesizerPercussion-SFZ-20220718/samples/OpenHiHat02-01.wav",
+     "sha256": "a5558181f324b8cab6a0900c4aaa127c3ddd766163230d3aaa494a0b5e82768c"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:15",
+   "name": "Crash cymbal",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/cymbal-crash1_mf_rr1.wav",
+     "sha256": "3b4a6ed42627eedca39f6480e9825dedeaab538197fc734f85be13ba655aa6aa"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:16",
+   "name": "Quinto conga",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/Quinto-HitN_v2_rr1_Sum.wav",
+     "sha256": "ccbc9514d58b0a18af1aff2cabd29be7516ecb5790c9bcb707be67a374829e4b"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:17",
+   "name": "Tumba conga",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/Tumba-HitN_v2_rr1_Sum.wav",
+     "sha256": "c61f662c8af0dc95fcfca81d8a319b71bafd6e4c59a168dceec799fbb7963a47"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:18",
+   "name": "Bongo, high",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Bongos/BongoL_Hit1_v1_rr1_Mid.wav",
+     "sha256": "746f5c4d37cf956c083f0c98b74dd7b6f7daeda6405d7b1534bbc56f1b741e4a"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:19",
+   "name": "Bongo, low",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Membranophones/Struck%20Membranophones/Bongos/BongoL_Hit1_v1_rr2_Mid.wav",
+     "sha256": "30c83a15eb158a8114ada571c196027691cf205d9fd55423d4405a65b94dc231"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:20",
+   "name": "Cowbell",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/Cowbell1_Hit_v3_rr1_Sum.wav",
+     "sha256": "9904e9c62e9a15258742095d1c48f0fac7d13ce3bcf242823912b17f3fabd7b7"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:21",
+   "name": "Claps",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Claps/Clap_rr6.wav",
+     "sha256": "b48d77c53e31f251b4304cf68daec2a85260becd1a93b81010b93adb7cdcfb46"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:22",
+   "name": "Tambourine",
+   "source": "vsco",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VSCO-2-CE/master/Percussion/Tamb1-Hit_v2_rr1_Sum.wav",
+     "sha256": "7bfc01a7d8b51bcc0a2e3dab986de8e06980d136f0ad645b798820d8ecd5eb37"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:23",
+   "name": "Synth tom",
+   "source": "fp-synthperc",
+   "files": [
+    {
+     "url": "https://freepats.zenvoid.org/Percussion/SynthesizerPercussion/SynthesizerPercussion-SFZ-20220718.7z",
+     "member": "SynthesizerPercussion-SFZ-20220718/samples/LowTom02-01.wav",
+     "sha256": "3a739daf27956f690e0aeb25e22257b96f5bda415cd31a6d27e679a9e0d49b4a"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:24",
+   "name": "Ride cymbal",
+   "source": "brd",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sfzinstruments/karoryfer.big-rusty-drums/main/Samples/ride_22/rd/cl/rd_vl8_rr1.flac",
+     "sha256": "7a1c6722de9e8cbf5fb16e6431803f8353dc5e8595cc2c5a9ddf7b6b3c809a72"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:25",
+   "name": "Cajon knock",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Cajon/Cajon_hit2_mp_rr2.wav",
+     "sha256": "802697b43b68b32c37e717367871164c22508d0baa7310582abbd44ed168756c"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:26",
+   "name": "Slapstick",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Slapstick/slapstick_rr1.wav",
+     "sha256": "e73b38bf43b385d95e2c790e7424526a91af8d1cdf484002912a4a8eabe73300"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:27",
+   "name": "Shaker",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Shaker%2C%20Small/Mid_ShakerLowFaster_Down_rr1.wav",
+     "sha256": "4f8c887b138696c2dc47003d6b35a2be29da33e548afc4e43e07a4a60723ef65"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:28",
+   "name": "Brake drum",
+   "source": "alias",
+   "of": 46,
+   "files": []
+  },
+  {
+   "slot": "drum:29",
+   "name": "Woodblock",
+   "source": "alias",
+   "of": 48,
+   "files": []
+  },
+  {
+   "slot": "drum:30",
+   "name": "Finger snap (generated)",
+   "source": "alias",
+   "of": 50,
+   "files": []
+  },
+  {
+   "slot": "drum:31",
+   "name": "Water drop (generated)",
+   "source": "alias",
+   "of": 52,
+   "files": []
+  },
+  {
+   "slot": "drum:32",
+   "name": "Vibraphone hit",
+   "source": "alias",
+   "of": 58,
+   "files": []
+  },
+  {
+   "slot": "drum:33",
+   "name": "Anvil",
+   "source": "alias",
+   "of": 60,
+   "files": []
+  },
+  {
+   "slot": "drum:34",
+   "name": "Anvil strike",
+   "source": "alias",
+   "of": 61,
+   "files": []
+  },
+  {
+   "slot": "drum:35",
+   "name": "Strumstick pluck",
+   "source": "alias",
+   "of": 56,
+   "files": []
+  },
+  {
+   "slot": "drum:36",
+   "name": "Flexatone",
+   "source": "alias",
+   "of": 44,
+   "files": []
+  },
+  {
+   "slot": "drum:37",
+   "name": "Mark tree",
+   "source": "alias",
+   "of": 45,
+   "files": []
+  },
+  {
+   "slot": "drum:38",
+   "name": "Tubular bell 1",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C4_v4_1.wav",
+     "sha256": "d11d52910e0fc03c348bec0b0969960d737a6fdd3fa7380804f5751959e422c2"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:39",
+   "name": "Tubular bell 2",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_E4_v4_1.wav",
+     "sha256": "0bc73d5d044c3b43608a0f94e0658b46ce74da301186c304c8a673838cd78ca4"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:40",
+   "name": "Tubular bell 3",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_G4_v4_1.wav",
+     "sha256": "de3df68f1dd86e71819de9c3a8284d5b5b11650e6f1c37483f505f86aa07cf68"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:41",
+   "name": "Tubular bell 4",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Tubular%20Bells%202/TB_hit_C5_v4_1.wav",
+     "sha256": "6ffc24c2ac7fba7158cd05ea0489bf4695a72388f45726c8fe68c4320a608661"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:42",
+   "name": "Hand chimes",
+   "source": "alias",
+   "of": 22,
+   "files": []
+  },
+  {
+   "slot": "drum:43",
+   "name": "Claves",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Claves/Legacy/claves_ff.wav",
+     "sha256": "2a59ddfc86ea84ea835a4fccfd315ececd028324809f572c3d28c7e3eb8bdf19"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  },
+  {
+   "slot": "drum:44",
+   "name": "Claves, second",
+   "source": "vcsl",
+   "files": [
+    {
+     "url": "https://raw.githubusercontent.com/sgossner/VCSL/master/Idiophones/Struck%20Idiophones/Claves/Legacy/claves_mf.wav",
+     "sha256": "7906ca75132d3374a00d12c23b030807107e4576716b6a437a9a6a8c7824b291"
+    }
+   ],
+   "zones": [
+    {
+     "root": 60,
+     "tune": 0.0
+    }
+   ]
+  }
+ ]
+}

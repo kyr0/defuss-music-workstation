@@ -1,0 +1,61 @@
+{
+  "name": "defuss-music-workstation",
+  "version": "0.1.0",
+  "description": "LM-1 (Libertas Music 1): a sample-based workstation with a C/WebAssembly voice engine, a reader for the original hardware's program format and offline and AudioWorklet transports",
+  "type": "module",
+  "packageManager": "bun@1.4.3",
+  "author": "defuss-music-workstation contributors",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./offline": {
+      "types": "./types/offline.d.ts",
+      "import": "./dist/offline.js"
+    },
+    "./live": {
+      "types": "./types/transport/live.d.ts",
+      "import": "./dist/live.js"
+    },
+    "./engines/*": "./engines/*",
+    "./worklet": "./dist/worklet.js",
+    "./assets/*": "./assets/*",
+    "./track": "./integration/defuss-daw/track.mjs"
+  },
+  "files": [
+    "dist",
+    "types",
+    "engines",
+    "assets",
+    "src",
+    "native",
+    "scripts",
+    "docs",
+    "integration",
+    "LICENSE",
+    "README.md",
+    "ARCH.md",
+    "THIRD_PARTY.md",
+    "tsconfig.json",
+    "vendor",
+    "HANDOVER.md",
+    "VERIFICATION.md"
+  ],
+  "scripts": {
+    "build": "bun scripts/build.ts && node node_modules/typescript/bin/tsc -p tsconfig.json",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "tsc --noEmit -p tsconfig.check.json",
+    "dev": "python3 scripts/serve.py"
+  },
+  "devDependencies": {
+    "defuss": "3.4.9",
+    "defuss-brotli": "0.4.0",
+    "defuss-morph": "0.3.1",
+    "defuss-query": "0.2.1",
+    "defuss-shadcn": "github:kyr0/defuss-shadcn#v0.10.4",
+    "defuss-storage": "0.4.1",
+    "typescript": "5.9.3"
+  }
+}

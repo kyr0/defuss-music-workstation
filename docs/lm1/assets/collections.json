@@ -1,0 +1,16 @@
+[
+  {
+    "label": "Libre Studio",
+    "url": "assets/libre.dmw.br",
+    "size": 40420486,
+    "sha256": "9080c2e6baf5e017db24b00ac2b552289acdba7edfaadeab2518d33fabe3050d",
+    "compressed": 24987815
+  },
+  {
+    "label": "Community samples",
+    "url": "assets/community/community.dmw.br",
+    "size": 32128116,
+    "sha256": "d56afbf1428f80b6b53371f9f2fd00103f4a1085da112450f09f4262c8bd9261",
+    "compressed": 22189116
+  }
+]

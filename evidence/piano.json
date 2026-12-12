@@ -1,0 +1,465 @@
+{
+  "rate": 44100,
+  "attackFrames": 11290,
+  "searchLagFrames": 128,
+  "velocity": 100,
+  "windowStartFrame": 128,
+  "reference": "PCM from 16 supplied EXS24 root WAVs, independent of the Plus+1 dump; recording chain unknown",
+  "byRoot": [
+    {
+      "key": 24,
+      "expectedHz16ft": 16.352,
+      "referenceHz": 16.405,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.99688,
+        "lagFrames": -30,
+        "estimatedHz": 16.397,
+        "deltaCents": -0.84
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.99604,
+        "lagFrames": -31,
+        "estimatedHz": 16.396,
+        "deltaCents": -0.95
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": -0.2834,
+        "lagFrames": -128,
+        "estimatedHz": 16.383,
+        "deltaCents": -2.32
+      }
+    },
+    {
+      "key": 30,
+      "expectedHz16ft": 23.125,
+      "referenceHz": 23.185,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.99522,
+        "lagFrames": -21,
+        "estimatedHz": 23.186,
+        "deltaCents": 0.07
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.99449,
+        "lagFrames": -22,
+        "estimatedHz": 23.185,
+        "deltaCents": 0.0
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.08085,
+        "lagFrames": 128,
+        "estimatedHz": 23.13,
+        "deltaCents": -4.11
+      }
+    },
+    {
+      "key": 36,
+      "expectedHz16ft": 32.703,
+      "referenceHz": 32.755,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.9928,
+        "lagFrames": -14,
+        "estimatedHz": 32.768,
+        "deltaCents": 0.69
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.99317,
+        "lagFrames": -16,
+        "estimatedHz": 32.766,
+        "deltaCents": 0.58
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.57635,
+        "lagFrames": 35,
+        "estimatedHz": 32.719,
+        "deltaCents": -1.9
+      }
+    },
+    {
+      "key": 42,
+      "expectedHz16ft": 46.249,
+      "referenceHz": 46.286,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.99114,
+        "lagFrames": -6,
+        "estimatedHz": 46.301,
+        "deltaCents": 0.56
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.99157,
+        "lagFrames": -7,
+        "estimatedHz": 46.303,
+        "deltaCents": 0.64
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.05045,
+        "lagFrames": 128,
+        "estimatedHz": 46.261,
+        "deltaCents": -0.94
+      }
+    },
+    {
+      "key": 48,
+      "expectedHz16ft": 65.406,
+      "referenceHz": 65.475,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.9871,
+        "lagFrames": -4,
+        "estimatedHz": 65.49,
+        "deltaCents": 0.4
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.9894,
+        "lagFrames": -5,
+        "estimatedHz": 65.497,
+        "deltaCents": 0.58
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.32969,
+        "lagFrames": 19,
+        "estimatedHz": 65.476,
+        "deltaCents": 0.03
+      }
+    },
+    {
+      "key": 54,
+      "expectedHz16ft": 92.499,
+      "referenceHz": 92.544,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.97987,
+        "lagFrames": -3,
+        "estimatedHz": 92.599,
+        "deltaCents": 1.03
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.9882,
+        "lagFrames": -4,
+        "estimatedHz": 92.57,
+        "deltaCents": 0.49
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.63774,
+        "lagFrames": 65,
+        "estimatedHz": 92.573,
+        "deltaCents": 0.54
+      }
+    },
+    {
+      "key": 60,
+      "expectedHz16ft": 130.813,
+      "referenceHz": 131.278,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.98172,
+        "lagFrames": 2,
+        "estimatedHz": 131.203,
+        "deltaCents": -0.99
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.98969,
+        "lagFrames": 1,
+        "estimatedHz": 131.352,
+        "deltaCents": 0.98
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.56941,
+        "lagFrames": 120,
+        "estimatedHz": 131.39,
+        "deltaCents": 1.48
+      }
+    },
+    {
+      "key": 66,
+      "expectedHz16ft": 184.997,
+      "referenceHz": 185.721,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.97208,
+        "lagFrames": 1,
+        "estimatedHz": 185.627,
+        "deltaCents": -0.88
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.98846,
+        "lagFrames": 0,
+        "estimatedHz": 185.742,
+        "deltaCents": 0.2
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.89564,
+        "lagFrames": 32,
+        "estimatedHz": 185.891,
+        "deltaCents": 1.58
+      }
+    },
+    {
+      "key": 72,
+      "expectedHz16ft": 261.626,
+      "referenceHz": 263.787,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.94493,
+        "lagFrames": 0,
+        "estimatedHz": 265.369,
+        "deltaCents": 10.35
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.97923,
+        "lagFrames": -1,
+        "estimatedHz": 263.978,
+        "deltaCents": 1.25
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.50921,
+        "lagFrames": 71,
+        "estimatedHz": 264.57,
+        "deltaCents": 5.13
+      }
+    },
+    {
+      "key": 78,
+      "expectedHz16ft": 369.994,
+      "referenceHz": 372.197,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.93301,
+        "lagFrames": 4,
+        "estimatedHz": 374.701,
+        "deltaCents": 11.61
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.96944,
+        "lagFrames": 2,
+        "estimatedHz": 372.522,
+        "deltaCents": 1.51
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.85543,
+        "lagFrames": -85,
+        "estimatedHz": 375.786,
+        "deltaCents": 16.61
+      }
+    },
+    {
+      "key": 84,
+      "expectedHz16ft": 523.251,
+      "referenceHz": 525.675,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.94575,
+        "lagFrames": 0,
+        "estimatedHz": 529.106,
+        "deltaCents": 11.26
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.9837,
+        "lagFrames": -2,
+        "estimatedHz": 525.873,
+        "deltaCents": 0.65
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.61425,
+        "lagFrames": -111,
+        "estimatedHz": 526.621,
+        "deltaCents": 3.11
+      }
+    },
+    {
+      "key": 90,
+      "expectedHz16ft": 739.989,
+      "referenceHz": 740.406,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.91912,
+        "lagFrames": -89,
+        "estimatedHz": 744.782,
+        "deltaCents": 10.2
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.97325,
+        "lagFrames": -92,
+        "estimatedHz": 740.906,
+        "deltaCents": 1.17
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.6638,
+        "lagFrames": 119,
+        "estimatedHz": 742.772,
+        "deltaCents": 5.52
+      }
+    },
+    {
+      "key": 96,
+      "expectedHz16ft": 1046.502,
+      "referenceHz": 1045.724,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.90008,
+        "lagFrames": -7,
+        "estimatedHz": 1051.199,
+        "deltaCents": 9.04
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.97333,
+        "lagFrames": -10,
+        "estimatedHz": 1046.455,
+        "deltaCents": 1.21
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.79384,
+        "lagFrames": 101,
+        "estimatedHz": 1047.16,
+        "deltaCents": 2.38
+      }
+    },
+    {
+      "key": 102,
+      "expectedHz16ft": 1479.978,
+      "referenceHz": 1478.024,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.88226,
+        "lagFrames": -43,
+        "estimatedHz": 1484.839,
+        "deltaCents": 7.96
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.97883,
+        "lagFrames": -46,
+        "estimatedHz": 1478.925,
+        "deltaCents": 1.06
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.63579,
+        "lagFrames": 56,
+        "estimatedHz": 1479.953,
+        "deltaCents": 2.26
+      }
+    },
+    {
+      "key": 108,
+      "expectedHz16ft": 2093.005,
+      "referenceHz": 2099.458,
+      "source": {
+        "frames": 11290,
+        "ncc": 0.8117,
+        "lagFrames": -34,
+        "estimatedHz": 2154.28,
+        "deltaCents": 44.63
+      },
+      "dry": {
+        "frames": 11290,
+        "ncc": 0.99451,
+        "lagFrames": -36,
+        "estimatedHz": 2102.015,
+        "deltaCents": 2.11
+      },
+      "wet": {
+        "frames": 11290,
+        "ncc": 0.42611,
+        "lagFrames": -120,
+        "estimatedHz": 2097.52,
+        "deltaCents": -1.6
+      }
+    },
+    {
+      "key": 114,
+      "expectedHz16ft": 2959.955,
+      "referenceHz": null,
+      "source": {
+        "frames": 6301,
+        "ncc": 0.71624,
+        "lagFrames": -9,
+        "estimatedHz": null
+      },
+      "dry": {
+        "frames": 6301,
+        "ncc": 0.98642,
+        "lagFrames": -11,
+        "estimatedHz": null
+      },
+      "wet": {
+        "frames": 6301,
+        "ncc": 0.69924,
+        "lagFrames": 128,
+        "estimatedHz": null
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "libre",
+      "gain": 1.576166673677095,
+      "frames": 341364,
+      "rms": 0.09342151355157201,
+      "peak": 0.8799999952316284,
+      "clip": 0,
+      "startSeconds": 0.0,
+      "endSeconds": 7.741
+    },
+    {
+      "id": "dry",
+      "gain": 1.5492566196547708,
+      "frames": 341364,
+      "rms": 0.11500000002412113,
+      "peak": 0.7772296071052551,
+      "clip": 0,
+      "startSeconds": 8.741,
+      "endSeconds": 16.481
+    },
+    {
+      "id": "program",
+      "gain": 1.142676140879151,
+      "frames": 341364,
+      "rms": 0.11499999999313136,
+      "peak": 0.7992406487464905,
+      "clip": 0,
+      "startSeconds": 17.481,
+      "endSeconds": 25.222
+    },
+    {
+      "id": "recordings",
+      "gain": 1.106634491781162,
+      "frames": 341364,
+      "rms": 0.11499999999589113,
+      "peak": 0.7620447874069214,
+      "clip": 0,
+      "startSeconds": 26.222,
+      "endSeconds": 33.963
+    }
+  ]
+}

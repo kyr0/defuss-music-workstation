@@ -1,0 +1,24 @@
+[project]
+name = "defuss-music-workstation"
+version = "0.1.0"
+requires-python = ">=3.12"
+description = "Python tooling for the workstation release checks and asset regeneration"
+dependencies = []
+
+[dependency-groups]
+assets = [
+    "matplotlib==3.11.2",
+    "numpy==2.3.5",
+    "scipy==1.17.0",
+]
+community = [
+    "py7zr>=1.1.4",
+    "soundfile>=0.14.0",
+]
+dev = [
+    "playwright==1.62.0",
+]
+
+[tool.uv]
+# The asset tools and their tests need NumPy; one default environment avoids re-syncing between groups.
+default-groups = ["dev", "assets"]

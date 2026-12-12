@@ -1,0 +1,458 @@
+{
+  "sound": "0",
+  "regions": 45,
+  "maxError": 2.528638981535991e-8,
+  "silent": 0,
+  "rows": [
+    {
+      "key": 24,
+      "root": 24,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.99491814313025e-9
+    },
+    {
+      "key": 24,
+      "root": 24,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.4822825378523206e-8
+    },
+    {
+      "key": 24,
+      "root": 24,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9511416204931464e-8
+    },
+    {
+      "key": 30,
+      "root": 30,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.945651760490115e-9
+    },
+    {
+      "key": 30,
+      "root": 30,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.3763699702472607e-8
+    },
+    {
+      "key": 30,
+      "root": 30,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.975952501620526e-8
+    },
+    {
+      "key": 36,
+      "root": 36,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.945651760490115e-9
+    },
+    {
+      "key": 36,
+      "root": 36,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.4183317653969638e-8
+    },
+    {
+      "key": 36,
+      "root": 36,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9900293135588498e-8
+    },
+    {
+      "key": 42,
+      "root": 42,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.710289530784344e-9
+    },
+    {
+      "key": 42,
+      "root": 42,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.4183317653969638e-8
+    },
+    {
+      "key": 42,
+      "root": 42,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9207594958992047e-8
+    },
+    {
+      "key": 48,
+      "root": 48,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.718572710482043e-9
+    },
+    {
+      "key": 48,
+      "root": 48,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.528638981535991e-8
+    },
+    {
+      "key": 48,
+      "root": 48,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.945570371475469e-8
+    },
+    {
+      "key": 54,
+      "root": 54,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.289047822602647e-9
+    },
+    {
+      "key": 54,
+      "root": 54,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.3212084893087237e-8
+    },
+    {
+      "key": 54,
+      "root": 54,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.933722060254439e-8
+    },
+    {
+      "key": 60,
+      "root": 60,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.685656332525383e-9
+    },
+    {
+      "key": 60,
+      "root": 60,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.4227264111553737e-8
+    },
+    {
+      "key": 60,
+      "root": 60,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.798116738838118e-8
+    },
+    {
+      "key": 66,
+      "root": 66,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.718572710482043e-9
+    },
+    {
+      "key": 66,
+      "root": 66,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 1.9136561724142354e-8
+    },
+    {
+      "key": 66,
+      "root": 66,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.938179061689027e-8
+    },
+    {
+      "key": 72,
+      "root": 72,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.483210480776272e-9
+    },
+    {
+      "key": 72,
+      "root": 72,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.507658081185582e-8
+    },
+    {
+      "key": 72,
+      "root": 72,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.914482433695852e-8
+    },
+    {
+      "key": 78,
+      "root": 78,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.491493674351759e-9
+    },
+    {
+      "key": 78,
+      "root": 78,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.4651922475582566e-8
+    },
+    {
+      "key": 78,
+      "root": 78,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9399991224577917e-8
+    },
+    {
+      "key": 84,
+      "root": 84,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.54904325056738e-9
+    },
+    {
+      "key": 84,
+      "root": 84,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.528638981535991e-8
+    },
+    {
+      "key": 84,
+      "root": 84,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9274449980510866e-8
+    },
+    {
+      "key": 90,
+      "root": 90,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.2561314307682e-9
+    },
+    {
+      "key": 90,
+      "root": 90,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 1.9941931966860338e-8
+    },
+    {
+      "key": 90,
+      "root": 90,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9151882468815273e-8
+    },
+    {
+      "key": 96,
+      "root": 96,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.491493674351759e-9
+    },
+    {
+      "key": 96,
+      "root": 96,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.1767364383196153e-8
+    },
+    {
+      "key": 96,
+      "root": 96,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.883691869153381e-8
+    },
+    {
+      "key": 102,
+      "root": 102,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.404146975033889e-9
+    },
+    {
+      "key": 102,
+      "root": 102,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.1513608922107963e-8
+    },
+    {
+      "key": 102,
+      "root": 102,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.9229879966164987e-8
+    },
+    {
+      "key": 108,
+      "root": 108,
+      "velocity": 49,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.11970911175012589,
+      "maxError": 9.379513776774928e-9
+    },
+    {
+      "key": 108,
+      "root": 108,
+      "velocity": 91,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.20590880513191223,
+      "maxError": 2.291438297441495e-8
+    },
+    {
+      "key": 108,
+      "root": 108,
+      "velocity": 127,
+      "frames": 15625,
+      "sampleRate": 31250,
+      "renderRate": 31250,
+      "peak": 0.3040507435798645,
+      "maxError": 1.8988829342259095e-8
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "chromium": "141.0.7390.0",
+  "worklet": {
+    "rate": 32000,
+    "frames": 18000,
+    "channels": 2,
+    "maxError": 0,
+    "peak": 0.3167540431022644
+  },
+  "mouseKeyboardAndAudio": true,
+  "mobileWidth": {
+    "page": 390,
+    "viewport": 390
+  },
+  "privateFactoryPiano": "Piano 16'",
+  "collections": 1,
+  "pageErrors": []
+}

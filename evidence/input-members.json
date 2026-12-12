@@ -1,0 +1,572 @@
+[
+  {
+    "member": "I3_LM1_GM.MID",
+    "bytes": 12422,
+    "sha256": "dd932f7785d5af4f587a955af7db132d386832ba40a6a9bf66c0f2c5bc12a43c"
+  },
+  {
+    "member": "I3_LM1_GM.SYX",
+    "bytes": 12378,
+    "sha256": "92305c60a72baead81c4e4900a7c9203a1c475d35049e68a7d91e155f742f835"
+  },
+  {
+    "member": "I3_LM1_P.MID",
+    "bytes": 12422,
+    "sha256": "d5ced44d1560aab035ccee01752912495288e00d13ac1ff1e165f2ca087306a8"
+  },
+  {
+    "member": "I3_LM1_P.SYX",
+    "bytes": 12378,
+    "sha256": "a74d27d10e83806316636a478214efe7cd1f51effdf543292e202cc3891ca099"
+  },
+  {
+    "member": "I3_LM1_P2.MID",
+    "bytes": 12422,
+    "sha256": "9a4bcf6dd23346418533ce131dbb4961b3ecd7b443dbde466f9697b6c3a894a9"
+  },
+  {
+    "member": "I3_LM1_P2.SYX",
+    "bytes": 12378,
+    "sha256": "f5253b5616e066bace9755897b872f7c6aab524d6cfb86d3905ca9613f9e2e5b"
+  },
+  {
+    "member": "LM1.zip!LM1.mwbundle",
+    "bytes": 809894,
+    "sha256": "6633f7885786e2d5a1ba577bb3705fa1df1af039f151e638c5dcf5ba385b825d"
+  },
+  {
+    "member": "LM1_Plus1.zip!readme.txt",
+    "bytes": 1837,
+    "sha256": "273f7a8a75e2579db8b383d30e12329be44e5823b3b5f93d349dbff15006af2f"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC20.bin",
+    "bytes": 65536,
+    "sha256": "b04a5bb72271bb530c7f5a38ea7237973919e84726a8ce59703157b538c1ec48"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC26.bin",
+    "bytes": 65536,
+    "sha256": "b04a5bb72271bb530c7f5a38ea7237973919e84726a8ce59703157b538c1ec48"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC30.bin",
+    "bytes": 65536,
+    "sha256": "b04a5bb72271bb530c7f5a38ea7237973919e84726a8ce59703157b538c1ec48"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC36.bin",
+    "bytes": 524288,
+    "sha256": "8748df14ee7b765ce6ef39016d032d4f9ab19be7fff33511fcdc10795c9fdf42"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC37.bin",
+    "bytes": 524288,
+    "sha256": "ff6edc3ceab5c233f2526417eb1fbf3616c4410efcfa15dec5adde8e9083cc25"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC38.bin",
+    "bytes": 524288,
+    "sha256": "aac079f643ea9d99cd19abdb9a787aa74f5b7bee7f3dce8a066dbd440a84ce11"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC39.bin",
+    "bytes": 524288,
+    "sha256": "5b8a820ddc4577c39169363192cba222b890bb41e58417b380afd95f4f625249"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC40.bin",
+    "bytes": 524288,
+    "sha256": "64ca3b9a162b4c2e67ec5898b5be484b4d27d7ef10de9d1bb02b9ab6d7261297"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC41.bin",
+    "bytes": 524288,
+    "sha256": "e439264eecacf8a8a7f7c964651e52295de6e2d44df0fedabb34d78233742adc"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC42.bin",
+    "bytes": 524288,
+    "sha256": "238c3b20468dd4e0342642ea0ba153e94db944ce28eacc4549ae79e914ea749a"
+  },
+  {
+    "member": "LM1_Plus1.zip!IC43.bin",
+    "bytes": 524288,
+    "sha256": "f00b5b0ef8ccd8f67342dfaff9a6012c30fe4b200a667bddd38d3a11e3fb653b"
+  },
+  {
+    "member": "LM1_Plus1.zip!U201.bin",
+    "bytes": 1048576,
+    "sha256": "7612ee32757c4730081944f15ca20f3cd7a79394f41bf308a33f31345178091c"
+  },
+  {
+    "member": "LM1_Plus1.zip!U202.bin",
+    "bytes": 1048576,
+    "sha256": "c8c1ec48852a0e16fc3a19c9bdc658bca949226f480bcdd3d65f09e238a757e5"
+  },
+  {
+    "member": "LM1_Plus1.zip!U203.bin",
+    "bytes": 1048576,
+    "sha256": "60381caf5954af87ca3026a205c99951d1d4d7da79a6511ad970d68bcb5c8e3a"
+  },
+  {
+    "member": "LM1_Plus1.zip!U204.bin",
+    "bytes": 1048576,
+    "sha256": "ee09c49a0a7abf2181672f8688c8fcd5d0fb133e4c312486450a27878706cab7"
+  },
+  {
+    "member": "LM1_Plus1.zip!plus+1_lsb.bin",
+    "bytes": 65536,
+    "sha256": "1c60c18b330cbef68cdbb35344197b0b799230294243df470006d6bf5e621bb3"
+  },
+  {
+    "member": "LM1_Plus1.zip!plus+1_msb.bin",
+    "bytes": 65536,
+    "sha256": "27c6bb1ee4206f8af8591348b0a1652aa7d0e1ab56c43281338778e71f531a9a"
+  },
+  {
+    "member": "LM1_Plus1.zip!plus+1_prog_card.bin",
+    "bytes": 32768,
+    "sha256": "34f1482ee8098abf01b12e47b77494b0571ac5035ef65ce0799f3fe326926c97"
+  },
+  {
+    "member": "LM1_Plus1.zip!Korg_LM1_PCM_Upgrade_Installation_2.0_en.pdf",
+    "bytes": 10810731,
+    "sha256": "724aebe724f632e5e21f12ca20ba351af6cc051a5e9820298dc43e5179feef15"
+  },
+  {
+    "member": "LM1_Plus1.zip!Korg LM1 Service Manual.pdf",
+    "bytes": 2694311,
+    "sha256": "db70191000186514b2bd9c6f302d9262ef014668e4426ad019e031d2c4794186"
+  },
+  {
+    "member": "LM1_Preload.zip!readme.txt",
+    "bytes": 1892,
+    "sha256": "d4c377f5c895ec5234a7206f1c4ef4327d9ad3ed65d95157332244ae8314f7dd"
+  },
+  {
+    "member": "LM1_Preload.zip!LM1preld.syx",
+    "bytes": 49791,
+    "sha256": "40e0264c054e61da38fdeccb12e73e159aae30cb6c822360ea1f826bc77c1954"
+  },
+  {
+    "member": "LM1_Preload.zip!LM1preld.mid",
+    "bytes": 49849,
+    "sha256": "3a66135b879642a5cd8bb1d3302368616d5abd9213d69979263eb56a87ce1077"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2BASS_G.MID",
+    "bytes": 12431,
+    "sha256": "5878f3ca88fa7f851eb4f96fd7b976d967f53795d6ce8a35feab1d6b904b0009"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2BRS_RD.MID",
+    "bytes": 12431,
+    "sha256": "41c2dfa02b7ee2799bbfe5b070a5600f836171949ec95afdc9db5bfdbadb51ee"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2ENS_ORG.MID",
+    "bytes": 12431,
+    "sha256": "4eb7967520de8174e146c44c5c3bd92fda219049b6ca0c928460d79624ef5a99"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2FXPAD.MID",
+    "bytes": 12431,
+    "sha256": "3dac9527d007253e4709bbceb4f03c86cd133e4a0397452af9aa5b8584777265"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2LEAD.MID",
+    "bytes": 12431,
+    "sha256": "ec08e81d293a1f39c091be069aebba3cbb286fc4c5aa44cca757c2993308c4fc"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2PAD.MID",
+    "bytes": 12431,
+    "sha256": "445b04c06595dbb18918bf57ba2d30499758c48f0742df2e8e6c431cc208b69a"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2PERC.MID",
+    "bytes": 12431,
+    "sha256": "7464d028951a0a53645a0aa31221e06cda694de146415f8b584a5bc127787c7b"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/2PIANO.MID",
+    "bytes": 12431,
+    "sha256": "04708f4b0dace2492b65c57aab2b8fe598952e2d47134720601ac61ad1e31af9"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/BASS_G.SYX",
+    "bytes": 12378,
+    "sha256": "82ca70a099bdd3d1801a24d34fca0e2dac6c4c0a6c3251f58aa429bdccf75b53"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/BASS_G.TXT",
+    "bytes": 1064,
+    "sha256": "7550732fdf639ac631fb77b4440bf59cd70c638046cee06b91993d58cda8451b"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/BRS_RD.SYX",
+    "bytes": 12378,
+    "sha256": "e0fb4427311c1779d50c0e858d2017b8bea261f08f0e6a53137fb078539418ce"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/BRS_RD.TXT",
+    "bytes": 1148,
+    "sha256": "14a4d1f93e79c43161e7ec8542843033374ba129f52d7b5e32dedad1f47ed6aa"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/ENS_ORG.SYX",
+    "bytes": 12378,
+    "sha256": "93ad8058600c516a0cb88479b6eac497ba2079edd07492a2c679d599fc4f21ad"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/ENS_ORG.TXT",
+    "bytes": 1186,
+    "sha256": "640553b140a8d67b6261e4ffb1ed8c2b1ac6f561fe8b3d567377e5b8a61e03dd"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/FXPAD.SYX",
+    "bytes": 12378,
+    "sha256": "0d5f934049697b218f78df6ad55b58c50ed7e36bc7517cd8bd16d9adaf4c6ba6"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/FXPAD.TXT",
+    "bytes": 1120,
+    "sha256": "294303af08538b8849a2060f5f289697ed3ac610a59c8632e8a42ea0d4bb74ed"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/I3_CLASS.SQD",
+    "bytes": 103212,
+    "sha256": "6f65c69c1cf212afcb13846404e2e56708fa7d7beb7d4415b315615785aef729"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/I3_CLASS.SQL",
+    "bytes": 135424,
+    "sha256": "6a19a6c3906a706765030adfa9016e054da7bf4623fd1540d91016c662f45e45"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/I3_CLASS.txt",
+    "bytes": 11788,
+    "sha256": "21fe35381db96fe5a7a11023dfeefc67bbda74407f75b618a61b80f9b20f96ed"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/LEAD.SYX",
+    "bytes": 12378,
+    "sha256": "3d104172a131d4f69587207bd34dce224390468db7d837a81a17e98636cee929"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/LEAD.TXT",
+    "bytes": 1105,
+    "sha256": "46f43f830a40d17dc4a935146e8382984e2861c3bf9808b872148962cc25066b"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PAD.SYX",
+    "bytes": 12378,
+    "sha256": "89fbb26cc3bd6b640c5a3aec6a8f94c85811699a8b969c1c11a55d84dd8b1938"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PAD.TXT",
+    "bytes": 1114,
+    "sha256": "8e07ba4f67c132c461e9203901004a6b6b10e779af27b05fe08a276d9f777ec7"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PERC.SYX",
+    "bytes": 12378,
+    "sha256": "a48709a082317f6619fe29d44de78ff96f9d186f4fff1795be75de1165f74ae8"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PERC.TXT",
+    "bytes": 809,
+    "sha256": "ce8950e923b5dd5e10ac95eba0a735daa2babbcf08b310a583253b116206ed97"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PIANO.SYX",
+    "bytes": 12378,
+    "sha256": "cf58227b23db91ec7959fcc3169bf38241259eb796bc107fdc422893061b1891"
+  },
+  {
+    "member": "i3-classics.zip!i3-classics/PIANO.TXT",
+    "bytes": 1019,
+    "sha256": "f045c86969a32846e3d013888297c9487f4bc1be26fa2715fa002f0687a00247"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/files.txt",
+    "bytes": 577,
+    "sha256": "c8a62e5ccc5cd5c854661948cda3b3d2b0aa1d36c9f5f3378cd991aae69b6700"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/Gmmix_c.mid",
+    "bytes": 14255,
+    "sha256": "f668eca31f34905222fb33f5372347606e0667705e7c06f46775a96c8eb1ec15"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/gmmix_c.syx",
+    "bytes": 14179,
+    "sha256": "056cc2969cfc42dc98a36541129031e4875a3f6e4813a2a30e82d367106b68a4"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/Gm_all.mid",
+    "bytes": 49973,
+    "sha256": "5b4435616ce4bbb4ddf31c91213b7844307a8d2d03ef4347174588a7acc4911e"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/gm_all.syx",
+    "bytes": 49791,
+    "sha256": "657639bca29611eb818da9b40287018a9e4e01081fa9261737dfcd57f20cd30d"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/GM_glo.mid",
+    "bytes": 1105,
+    "sha256": "c5eadfa29b0e1bc40b8c7ad59c6ddc3feb612cf9d33cb306482fbe06ce977b15"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/gm_glo.syx",
+    "bytes": 991,
+    "sha256": "6b3b7c830c86a483989f002fc099e2868aadb192f5079f9fa2d12589b4efc352"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_all.mid",
+    "bytes": 49995,
+    "sha256": "7e927bb58d84da15a96fc33c9f7fae59bad9833e97c13d0c9adfcf4a96ce4c5b"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_all.syx",
+    "bytes": 49791,
+    "sha256": "3359a33172c83ee9ebeed46c16fce5f4ca2e3d6f317a62815ae8868dc3601b49"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_fac_c.mid",
+    "bytes": 14256,
+    "sha256": "1e443a7fc395a08df799a50d60e685ba6c8f767ffced2b7fc0069671105bbf2f"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_fac_c.syx",
+    "bytes": 14179,
+    "sha256": "54d82369baee1aac489b31c90cd26b6df56dd18aa93b32a07cdbe880f13e728d"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_fac_p.mid",
+    "bytes": 16427,
+    "sha256": "8a0fded0e282dc022b410fc322543da569e0262e8db62598d5c63852bf326cb7"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_fac_p.syx",
+    "bytes": 16350,
+    "sha256": "31a8714db2c1b8f1de90463c105ff831b994fec8e972a755e33b3f8e38fa9fae"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_GM deutsch.pdf",
+    "bytes": 206498,
+    "sha256": "4953c7b679726ecc8bd2875b1efecfe0ff4192b6b12dee6dc8b6aa9f82ab9d81"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_gm patches list.pdf",
+    "bytes": 360238,
+    "sha256": "124554a85697aafa0df1c2b37e962c299feafa5b36e309692665f171c92de552"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_gm1.mid",
+    "bytes": 16425,
+    "sha256": "c21b26c523cd1768e978f90af03d6a46c0092f77d5f2de1c3796c6371ab71d2e"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_gm1.syx",
+    "bytes": 16350,
+    "sha256": "05903f6ec7e63626937468f9913d61ac6fe82157b82c253d02dcb8ad99a418d8"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_gm2.mid",
+    "bytes": 16425,
+    "sha256": "c9be7d0920e724aa40b0028d2e6fd30e709c7e2b1e896e9acd6df336f880ba57"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_gm2.syx",
+    "bytes": 16350,
+    "sha256": "fc80350c833865d7bff59298190d38d82d11617e374dae7ee32d27f4149f8503"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/LM1_gmmix.mid",
+    "bytes": 16427,
+    "sha256": "756e037782fa8ab7f64977e2b84bda9eedddc5f429e77e4e459aa80130b04d27"
+  },
+  {
+    "member": "lm1gm.zip!Sensual sounds LM1_GM/lm1_gmmix.syx",
+    "bytes": 16350,
+    "sha256": "1ed26ffd03e47e7c6182d8c4a83eef9aba2b9d046eee84e30bd9c29e43c63be5"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C0.wav",
+    "bytes": 872910,
+    "sha256": "c9069caf4bacd6441de0fa3cf6830f06f06be055d539064e83cda0d2c7344922"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C1.wav",
+    "bytes": 808986,
+    "sha256": "62feab4ffeb83ca7b8ada4d9e5b8b854afa2cec678d18dcf99538e64267c2689"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C2.wav",
+    "bytes": 681056,
+    "sha256": "72a57ea07db461f08d2c263c4221a1a50917451fd87038a2ad9f371148111ceb"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C3.wav",
+    "bytes": 745044,
+    "sha256": "dbec3495cfe3dfc3c9c1f42f0cde6024cbda2f89b53e7a1501fbe8064779c2db"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C4.wav",
+    "bytes": 507962,
+    "sha256": "1ecddad526498cfaa4a5c7a89988103255fccba99bb5626eff19992d19a762ee"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C5.wav",
+    "bytes": 207844,
+    "sha256": "36803628ab2e4223568f4b8750906b98f3417cbfffcbaaf95eafcd32f5859f8b"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C6.wav",
+    "bytes": 161258,
+    "sha256": "d3b57287398019919452c8430894097b51d02af2b8c97ebfeada71babee50402"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_C7.wav",
+    "bytes": 98880,
+    "sha256": "5ab2af00f1067b89d762b2ba5830e66969cfb8b5a6b6597ebb9f60f4983630d6"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#0.wav",
+    "bytes": 803322,
+    "sha256": "8c7110ae635a191d8ac21023a869b2b1f04d29883bfb5687133c53c87ea5ede9"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#1.wav",
+    "bytes": 656584,
+    "sha256": "a620587d5c5bd3ec4a2a748a4bb4b91562e56eb7ddd55f94c101fc3b211a0a02"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#2.wav",
+    "bytes": 632144,
+    "sha256": "e2252e1b17d63b605723b5cf7161ef245b7a8efa851d5eb0be2d3c0c52567612"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#3.wav",
+    "bytes": 703654,
+    "sha256": "1edbc27929d803346371375990b9158d735a9006e272eb3befd5085f282bbe76"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#4.wav",
+    "bytes": 355558,
+    "sha256": "a99b05bfa7b076e0eb00e0618227fad8a914ce5bbbf1acb8f5f9368a5a38b3f7"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#5.wav",
+    "bytes": 233058,
+    "sha256": "4965f2c962e844a199e7c6178844deb0347c5f96a5f53092f8e08eaadb173c43"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#6.wav",
+    "bytes": 137502,
+    "sha256": "402c9c9f011651866b7f335b2bbfaf481c71cffec44c6e5ca0332afc0ba477c8"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!LM1piano/LM1_Piano_F#7.wav",
+    "bytes": 13258,
+    "sha256": "97fdf6b2a1f2c6b326d9885f60847be115a0b3e0a89b32e6e9a8cc48371478f7"
+  },
+  {
+    "member": "lm1pianoEXS24.zip!Sampler Instruments/LM1piano.exs",
+    "bytes": 9916,
+    "sha256": "dbb42f54073d523a6d1b910d9e39d0da0e4428b7b04ca7fece49135385c95fcc"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Bass_Guit.mid",
+    "bytes": 16440,
+    "sha256": "032d31c4ff9331a85155ca6c19985679a680e4d71287ff1c258809bf453103f3"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/bass_guit.syx",
+    "bytes": 16350,
+    "sha256": "88a7707b6cca65842fb8b8e445b3bc3758913478b4a67947d94b8481ab483cef"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Bass_guit.txt",
+    "bytes": 2870,
+    "sha256": "b1359beee8a99e6cafd318455010aa0d991dfafbf856bebda6ba04aa3728350d"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Bras_vox.mid",
+    "bytes": 16440,
+    "sha256": "fa5af1af0ffc3a16511fb4437e41d85a0279639295468b537ced1bd645620aef"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/bras_vox.syx",
+    "bytes": 16350,
+    "sha256": "8b104cffa946bb7c66b514aa8e2871d844ccc4044649f7240240f49cd0224da4"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Bras_vox.txt",
+    "bytes": 2862,
+    "sha256": "dab741fc981d6cf2d9d019d7e7686ae32819ea121c33d926d1c58d8dba9fa690"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Perc.mid",
+    "bytes": 16440,
+    "sha256": "0c418148eadddba37637229619e12ce704206b8b27f35aea2de08574b40a00f0"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Perc.txt",
+    "bytes": 2869,
+    "sha256": "7351a8f1cd5589ee6591a29481e4a3fdbb6d70d97595a2bdff6dcf014d44c6b9"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/percussion.syx",
+    "bytes": 16350,
+    "sha256": "6a67068b16ebb60275776b3da29536eccd18da88892c078bf9563c9e52a8de60"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Pianoorg.mid",
+    "bytes": 16440,
+    "sha256": "ca1caeac665a608f0ef02559fc442ae3cb5320f994ce364449f96d3e071801fa"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Piano_org.txt",
+    "bytes": 2867,
+    "sha256": "0a9ba3c0d3325682e97ebfe899a09d853b84c84b460c7bdef6198d39d3f92293"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/piano_organ.syx",
+    "bytes": 16350,
+    "sha256": "5a13a350cdd45f620c44878387c1550b9c5090b868fb732efc058e81b0b104b7"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Strings.mid",
+    "bytes": 16440,
+    "sha256": "4f85eeda30e66ab382ca2ccab606211b673831e0fd47874d27d0622b8370aea6"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/strings.syx",
+    "bytes": 16350,
+    "sha256": "f53128c95826c91b840afd6ccdef61cdd7b3c5e66da18be893f7f2cdb58f14c2"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Strings.txt",
+    "bytes": 2867,
+    "sha256": "9548834ecbdd8c84671562060a1e150544e4965437e7419671e0a98de563dea9"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Synthi.mid",
+    "bytes": 16439,
+    "sha256": "a2dc32fd2116da0f21d31cb66e876e6c4df12dffc6db1678fd9aadd2e2bdb0a8"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/synthi.syx",
+    "bytes": 16350,
+    "sha256": "f10fad3c906cf8c162cee3963c60f2802050055dbfc2b2bed745621cf1e78cba"
+  },
+  {
+    "member": "pdcollection.zip!PD Collection/Synthi.txt",
+    "bytes": 2865,
+    "sha256": "94abdc830878120a33294838454e5f6afd3855292b0f7d08abf9f53e7fb27020"
+  }
+]
