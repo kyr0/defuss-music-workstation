@@ -24,5 +24,20 @@ console.log('Installed package rendered '+frames+' frames');
 """
     (app/'consumer.mjs').write_text(check)
     subprocess.run(['node','consumer.mjs'],cwd=app,check=True)
+    # The defuss-audio-processors producer, as a DAP host installs and drives it.
+    subprocess.run(['bun','add','--offline','defuss-audio-processors@0.2.1'],cwd=app,check=True,stdout=subprocess.DEVNULL)
+    (app/'dap.mjs').write_text("""import fs from 'node:fs';
+import {defineProcessor} from 'defuss-audio-processors';
+import {readPack} from 'defuss-music-workstation';
+import {lm1Spec,lm1Recording,lm1Capacity} from 'defuss-music-workstation/dap';
+const pack=readPack(Uint8Array.from(fs.readFileSync(new URL(import.meta.resolve('defuss-music-workstation/assets/libre.dmw')))).buffer);
+const sample=lm1Recording(pack),capacity=lm1Capacity(sample,48000);
+const [l]=await defineProcessor(lm1Spec).render({sampleRate:48000,frames:9600,sample,capacity,events:lm1Spec.midi([0x90,60,100]).map(c=>({frame:0,...c}))});
+if(!l.some(x=>Math.abs(x)>.01))throw Error('Broken DAP producer');
+console.log('Installed DAP producer rendered 9600 frames');
+""")
+    subprocess.run(['node','dap.mjs'],cwd=app,check=True)
     # VERIFIED: sys.executable is the uv-locked interpreter `make e2e` starts, so Playwright comes from uv.lock, not the host Python.
-    subprocess.run([sys.executable,str(root/'tests/browser.py'),'--site',str(app/'node_modules/defuss-music-workstation')],cwd=root,check=True)
+    # The rendered collections are published from the repository's docs/ (GitHub Pages) and left out of the package.
+    subprocess.run([sys.executable,str(root/'tests/browser.py'),'--site',str(app/'node_modules/defuss-music-workstation'),
+                    '--pages',str(root/'docs')],cwd=root,check=True)

@@ -1,0 +1,65 @@
+[
+ {
+  "label": "Libre Studio Multisamples",
+  "source": "output/rendered/libre-studio-multisamples.dmw",
+  "url": "assets/rendered/libre-studio-multisamples.dmw.br",
+  "bank": "LM1preld",
+  "program": 0
+ },
+ {
+  "label": "Libre Studio GM",
+  "source": "output/rendered/libre-studio-gm.dmw",
+  "url": "assets/rendered/libre-studio-gm.dmw.br",
+  "bank": "LM1_gmmix",
+  "program": 0
+ },
+ {
+  "label": "Libre Studio General MIDI Sets",
+  "source": "output/rendered/libre-studio-general-midi-sets.dmw",
+  "url": "assets/rendered/libre-studio-general-midi-sets.dmw.br",
+  "bank": "LM1_gm1",
+  "program": 0
+ },
+ {
+  "label": "Public Domain A",
+  "source": "output/rendered/public-domain-a.dmw",
+  "url": "assets/rendered/public-domain-a.dmw.br",
+  "bank": "Bass_Guit",
+  "program": 0
+ },
+ {
+  "label": "Public Domain B",
+  "source": "output/rendered/public-domain-b.dmw",
+  "url": "assets/rendered/public-domain-b.dmw.br",
+  "bank": "Pianoorg",
+  "program": 0
+ },
+ {
+  "label": "Public Domain C",
+  "source": "output/rendered/public-domain-c.dmw",
+  "url": "assets/rendered/public-domain-c.dmw.br",
+  "bank": "Synthi",
+  "program": 0
+ },
+ {
+  "label": "Libre Studio Sets",
+  "source": "output/rendered/libre-studio-sets.dmw",
+  "url": "assets/rendered/libre-studio-sets.dmw.br",
+  "bank": "I3_LM1_GM",
+  "program": 0
+ },
+ {
+  "label": "Libre Studio Classics A",
+  "source": "output/rendered/libre-studio-classics-a.dmw",
+  "url": "assets/rendered/libre-studio-classics-a.dmw.br",
+  "bank": "2BASS_G",
+  "program": 0
+ },
+ {
+  "label": "Libre Studio Classics B",
+  "source": "output/rendered/libre-studio-classics-b.dmw",
+  "url": "assets/rendered/libre-studio-classics-b.dmw.br",
+  "bank": "2LEAD",
+  "program": 0
+ }
+]

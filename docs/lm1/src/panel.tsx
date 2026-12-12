@@ -1,5 +1,5 @@
 /**
- * The workstation's front panel after the original hardware's layout (front-panel.png): master volume, the mode keys with their
+ * The workstation's front panel after the original hardware's layout: master volume, the mode keys with their
  * lamps, the 40 x 2 display between VALUE, UP/DOWN, PAGE and the cursor keys A to H, the numeric keys with BANK HOLD,
  * COMPARE, REC and START/STOP, then the joystick beside 61 keys. Below it, the page's own tools: audio, MIDI, a local
  * card file, then the status and the oscillator count; the display shows the download. Every control is a defuss-shadcn

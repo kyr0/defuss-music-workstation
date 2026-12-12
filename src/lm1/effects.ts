@@ -39,12 +39,15 @@ class Unit{
   state=new Float64Array(6); rate:number; side:number;
   /** The raw delay-line output, before the EQ: the other channel's cross feedback. */
   echo=0;
-  phase:number; speed:number; smooth=0; low=0; mid=0; feedback=0; lcoef:number;hcoef:number; bassGain:number; trebleGain:number;
+  phase:number; phase2:number; speed:number; smooth=0; low=0; mid=0; feedback=0; lcoef:number;hcoef:number; bassGain:number; trebleGain:number;
   eqB0=1;eqB1=0;eqB2=0;eqA1=0;eqA2=0;eqZ1=0;eqZ2=0;
   constructor(id:number,d:Uint8Array,rate:number,side:number){
     this.id=id;this.d=d;this.rate=rate;this.side=side;
     this.line=new Line(rate*(id>=7&&id<=9?1.02:id===10||id===11||id<=6?.86:.09));
     this.phase=side&&(d[2]&2)?Math.PI:0;
+    // VERIFIED: the ensemble's second tap turns 1.61 times as fast on its own phase; as 1.61 times the first phase it
+    // jumped when that phase wrapped, every 1.39 s, and clicked (human report 2026-12-13, Tartarus).
+    this.phase2=this.phase*1.61;
     const speed=d[1]??0;
     this.speed=2*Math.PI/rate*(speed<100?.03*(speed+1):speed<200?3.1+(speed-100)*.1:14+speed-200);
     if(id===24)this.speed=2*Math.PI*.72/rate;
@@ -101,7 +104,10 @@ class Unit{
       const center=flange?.0006+.000045*d[4]:id===25?.003:.009+.00012*d[4];
       const width=(flange?.00055:Math.min(.005,center*.7))*depth;
       const v=this.line.read(rate*(center+width*mod));
-      if(id===24)y=(v+this.line.read(rate*(.018+.003*Math.sin(phi*1.61+2))))*.6;
+      if(id===24){
+        this.phase2+=this.speed*1.61;if(this.phase2>2*Math.PI)this.phase2-=2*Math.PI;
+        y=(v+this.line.read(rate*(.018+.003*Math.sin(this.phase2+2))))*.6;
+      }
       else if(id===25)y=v*(.75+.25*Math.sin(phi+(this.side?Math.PI:0)));
       else y=v;
       this.line.write(x+(flange?clamp(signed(d[3])/100,-.96,.96)*v:0));

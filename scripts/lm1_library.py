@@ -70,9 +70,9 @@ def build(folder):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('library',type=Path,nargs='?',default=Path('LM1_Sample_Library'))
-    p.add_argument('--out',type=Path,default=Path('private/korg'))
+    p.add_argument('--out',type=Path,default=Path('private/lm1-library'))
     p.add_argument('--collections',type=Path,default=Path('private/collections.json'))
-    p.add_argument('--url-base',default='../../private/korg/',help='URL of --out as the instrument page sees it')
+    p.add_argument('--url-base',default='../../private/lm1-library/',help='URL of --out as the instrument page sees it')
     p.add_argument('--quality',type=int,default=QUALITY,help='Brotli quality 0 to 11')
     a=p.parse_args()
     # A category is a folder with WAVs; others (a tool's hidden folder) are not part of the library.

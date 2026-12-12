@@ -1,6 +1,8 @@
-"""Approximate i2/i3 source multisounds using the documented source names.
+"""The source multisounds of the i2/i3 programs behind Libre Studio Sets and Libre Studio Classics, approximated by LM-1
+multisounds using the documented source names.
 For percussion, 160 + n selects private LM-1 drum sample n. Keys are i3 ROM indices.
 Adjacent i3 loop and velocity variants share an LM-1 substitute.
+VERIFIED: tests/test_import.py checks that the map covers 341 sources and five of its substitutes.
 """
 # Inclusive end of each consecutive source range, target LM-1/Plus+1 index.
 RANGES = (

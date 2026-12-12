@@ -1,4 +1,4 @@
-/* MIT. Audio-rate PCM oscillator and envelopes. No original Korg code. */
+/* MIT. Audio-rate PCM oscillator and envelopes. No code from the original hardware. */
 #include <stdint.h>
 #include <stddef.h>
 
@@ -8,8 +8,12 @@
 #define FADES 8
 #define BLOCK 256
 #define LUT 2048
+/* The DAP build (native/lm1/dap.c) defines exp2 and exp itself, because a defuss-audio-processors module imports nothing.
+   VERIFIED: engines/lm1.wasm builds byte-identical with this guard (2026-12-12). */
+#ifndef LM1_DAP
 __attribute__((import_module("math"),import_name("exp2"))) extern double exp2(double);
 __attribute__((import_module("math"),import_name("exp"))) extern double exp(double);
+#endif
 typedef struct { float value, target[5], delta; int time[5], stage, left; } Envelope;
 typedef struct {
     const int16_t *pcm;
@@ -26,7 +30,7 @@ typedef struct {
 static Voice voices[VOICES+FADES];
 static float parameters[72], output[4][BLOCK], pitch_lut[LUT+1], filter_lut[LUT+1];
 static float controls[16][8];
-static int rate, serial, fade_frames;
+static int rate, serial, fade_frames, release_frames;
 static uint64_t clock_frames;
 static float clamp(float x,float low,float high){return x<low?low:x>high?high:x;}
 static float table(const float *tab,float index){
@@ -60,6 +64,10 @@ void init(int sample_rate){
     rate=sample_rate; serial=0;clock_frames=0;
     /* 3 ms: long enough to remove the step, short enough to free the slot before the next steal. */
     fade_frames=rate*3/1000;if(fade_frames<1)fade_frames=1;
+    /* VERIFIED: releases of 0-9 (under 2.7 ms; 852 of the 2,126 supplied programs) cut a note almost in one sample and
+       clicked on every note-off (human report, 2026-12-13). A 5 ms floor lowered the burst above 1.5 kHz from -20 to
+       -34 dB under the note to -51 dB or less on the reported basses; longer floors gained under 5 dB. */
+    release_frames=rate*5/1000;if(release_frames<1)release_frames=1;
     for(int i=0;i<VOICES+FADES;i++)voices[i].active=0;
     for(int ch=0;ch<16;ch++){for(int k=0;k<8;k++)controls[ch][k]=0;controls[ch][4]=1;}
     for(int i=0;i<=LUT;i++){
@@ -132,6 +140,7 @@ void trigger(uintptr_t pcm,int frames,int channels,int tag,int ch,int group){
     v->step=p[3];v->gain=p[4];v->pan_l=p[5];v->pan_r=p[6];v->bus=p[7];
     v->delay=(int)(p[8]*rate);v->hold=(int)p[9];
     envelope(&v->amp,0,p+10);envelope(&v->filter,0,p+18);envelope(&v->pitch,p[26],p+27);
+    if(v->amp.time[3]<release_frames)v->amp.time[3]=release_frames;
     v->cutoff=p[35];v->filter_depth=p[36];
     v->pm_wave=p[37];v->pm_speed=p[38]/rate;v->pm_delay=(int)(p[39]*rate);v->pm=p[40];
     v->fm_wave=p[41];v->fm_speed=p[42]/rate;v->fm_delay=(int)(p[43]*rate);v->fm=p[44];

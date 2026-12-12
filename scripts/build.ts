@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {init,compressParallel} from 'defuss-brotli/compressor';
 await mkdir('dist',{recursive:true});
 for(const [entry,name] of [['src/index.ts','index'],['src/offline.ts','offline'],['src/transport/live.ts','live'],
-  ['src/transport/worklet.ts','worklet']]){
+  ['src/transport/worklet.ts','worklet'],['src/dap.ts','dap']]){
   const result=await Bun.build({entrypoints:[entry],outdir:'dist',naming:name+'.js',target:'browser',format:'esm',minify:false});
   if(!result.success)throw Error(result.logs.join('\n'));
 }
@@ -26,20 +26,26 @@ for(const [entry,name] of [['docs/lm1/src/main.tsx','app'],['docs/lm1/src/pack-w
 // VERIFIED: (2026-12-11) quality 11 on workers keeps 58.5 % of the pack and the whole build takes 18 s; quality 5
 // keeps 71.6 %. Packs change rarely, so one is compressed only when its SHA-256 differs from the listed one.
 const listed:{label:string,url:string,sha256:string}[]=await readFile('docs/lm1/assets/collections.json','utf8').then(JSON.parse,()=>[]);
+// The rendered collections (scripts/rendered.py) list themselves, with the bank and program each opens on. A pack that
+// is not compressed again keeps its listed sizes and hash but takes its title and start from here: VERIFIED (2026-12-13)
+// renamed collections kept their old titles when their packs were reused.
+type Source={label:string,source:string,url:string,bank?:string,program?:number};
+const rendered:Source[]=await readFile('docs/lm1/assets/rendered/index.json','utf8').then(JSON.parse,()=>[]);
 const collections=[];
-for(const [label,source,url] of [['Libre Studio','assets/libre.dmw','assets/libre.dmw.br'],
-  ['Community samples','output/community.dmw','assets/community/community.dmw.br']]){
+for(const {label,source,url,...start} of [{label:'Libre Studio',source:'assets/libre.dmw',url:'assets/libre.dmw.br'},
+  {label:'Community samples',source:'output/community.dmw',url:'assets/community/community.dmw.br'},...rendered] as Source[]){
   const known=listed.find(c=>c.url===url),target='docs/lm1/'+url;
   if(!existsSync(source)){
-    if(known&&existsSync(target))collections.push(known);
+    if(known&&existsSync(target))collections.push({...known,label,...start});
     continue;
   }
   const raw=await readFile(source),sha256=createHash('sha256').update(raw).digest('hex');
-  if(known&&existsSync(target)&&(known.sha256===sha256||source.startsWith('output/')&&statSync(source).mtimeMs<statSync(target).mtimeMs)){collections.push(known);continue;}
+  // A file whose size differs from its listing was written by a build that did not finish listing it.
+  if(known&&existsSync(target)&&statSync(target).size===(known as {compressed?:number}).compressed&&(known.sha256===sha256||source.startsWith('output/')&&statSync(source).mtimeMs<statSync(target).mtimeMs)){collections.push({...known,label,...start});continue;}
   await init();
   const packed=await compressParallel(raw,{quality:11});
   await mkdir(target.slice(0,target.lastIndexOf('/')),{recursive:true});
   await writeFile(target,packed);
-  collections.push({label,url,size:raw.length,sha256,compressed:packed.length});
+  collections.push({label,url,size:raw.length,sha256,compressed:packed.length,...start});
 }
 await writeFile('docs/lm1/assets/collections.json',JSON.stringify(collections,null,2)+'\n');

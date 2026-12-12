@@ -6,6 +6,9 @@ export interface Sample { offset:number; frames:number; rate:number; channels:nu
 export interface Bank {
   id:string; label:string; model:'lm1'|'lm1-card'|'i3'; programs:string[]; combis:string[];
   sources:string[]; globalData?:string; sequence?:string;
+  /** How many of the programs a panel offers; the ones after them only sound inside combinations. All when absent.
+   * VERIFIED: a combination resolves its programs in one bank, so a program that repeats another bank's stays here. */
+  listed?:number;
 }
 export interface Manifest {
   version:number; label:string; provenance:string; samples:Sample[]; sounds:Record<string,Region[]>;
@@ -58,6 +61,7 @@ export function readPack(buffer:ArrayBuffer):SoundPack {
     if(!['lm1','lm1-card','i3'].includes(b.model))throw Error('Unknown bank model');
     if(b.programs.some(x=>bytes(x).length!==(b.model==='i3'?164:143))||
        b.combis.some(x=>bytes(x).length!==124)||b.globalData&&bytes(b.globalData).length!==861)throw Error('Invalid bank record size');
+    if(b.listed!==undefined&&!integer(b.listed,0,b.programs.length))throw Error('Invalid bank program count');
   }
   return {meta,pcm};
 }

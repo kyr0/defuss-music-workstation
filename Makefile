@@ -35,14 +35,17 @@ setup: ## install pinned tools (mise.toml) and exactly the locked dependencies
 
 # No service (library)? Replace start..log with one line: start stop restart status log: ; @echo "∅ $@: no service"
 # Own process group (setsid, else job control) so stop reaps children too; redirected stdio keeps agent shells from hanging.
+# The address a service logs when it starts (scripts/serve.py: `serving url=...`), so start and status show the port.
+URL = $$(grep -o 'url=[^ ]*' $(LOG).stdout 2>/dev/null | tail -1)
+
 start: ## run RUN detached: pid in tmp/, stdout|stderr appended to var/log/
 	@mkdir -p var/log tmp
-	@if $(ALIVE); then echo "running pid=$$(cat $(PID))"; exit 0; fi; \
+	@if $(ALIVE); then echo "running pid=$$(cat $(PID)) $(URL)"; exit 0; fi; \
 	[ -n "$$RUN" ] || { echo "UNKNOWN[start] BC RUN unset"; exit 6; }; \
 	if command -v setsid >/dev/null 2>&1; then nohup setsid sh -c "$$RUN" >$(LOG).stdout 2>$(LOG).stderr </dev/null & \
 	else set -m; nohup sh -c "$$RUN" >$(LOG).stdout 2>$(LOG).stderr </dev/null & set +m; fi; \
 	echo $$! >$(PID); sleep 1; \
-	if $(ALIVE); then echo "running pid=$$(cat $(PID))"; else echo "dead; see: make log"; exit 1; fi
+	if $(ALIVE); then echo "running pid=$$(cat $(PID)) $(URL)"; else echo "dead; see: make log"; exit 1; fi
 
 stop: ## SIGTERM the service group, SIGKILL after 5 s
 	@if $(ALIVE); then p=$$(cat $(PID)); kill -s TERM -- -$$p 2>/dev/null || kill -s TERM $$p; \
@@ -53,7 +56,7 @@ restart: stop start ## stop, then start
 
 # LSB codes (make prints them as Error N): 0 running, 1 dead with stale pid, 3 stopped.
 status: ## running | dead (stale pid) | stopped, as LSB exit codes
-	@if $(ALIVE); then echo "running pid=$$(cat $(PID))"; \
+	@if $(ALIVE); then echo "running pid=$$(cat $(PID)) $(URL)"; \
 	elif [ -f $(PID) ]; then echo "dead pid=$$(cat $(PID)); see: make log"; exit 1; \
 	else echo stopped; exit 3; fi
 

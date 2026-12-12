@@ -32,7 +32,7 @@ export class Workstation{
   private core:Core; private samplesBase:number; private params:Float32Array; private buses:Float32Array[];
   private parts:Part[]=[]; private receiveChannel=0;private tag=0;private held=new Map<number,number[]>();
   private vol=new Float32Array(16).fill(1);private expression=new Float32Array(16).fill(1);
-  private limiter:Limiter;private frame=new Float64Array(4);private trim=1;private applied=1;private smooth:number;private trims=new Map<string,number>();private selection='';
+  private limiter:Limiter;private frame=new Float64Array(4);private last=new Float64Array(4);private gap=new Float64Array(4);private join=0;private joining=-1;private trim=1;private applied=1;private smooth:number;private trims=new Map<string,number>();private selection='';
   private bankMsb=new Uint8Array(16);private internal?:Bank;private card?:Bank; private global?:Uint8Array;private systemGlobal?:Uint8Array;
   constructor(wasm:WebAssembly.Module,pack:SoundPack,rate=48000){
     if(!Number.isInteger(rate)||rate<8000||rate>192000)throw Error('Unsupported render rate');
@@ -57,8 +57,9 @@ export class Workstation{
   get latency(){return this.limiter.latency;}
   private resolve(id:string){const bank=this.pack.meta.banks.find(b=>b.id===id);if(!bank)throw Error('Unknown bank '+id);return bank;}
   private reset(){this.core.silence();this.held.clear();}
+  /** Silences everything at once, without the 5 ms join of a selection. */
   panic(){
-    this.reset();
+    this.reset();this.joining=-1;
     const previous=this.rack;
     this.rack=new EffectRack(previous.route,this.rate);
     this.rack.bypass=previous.bypass;
@@ -123,7 +124,11 @@ export class Workstation{
     if(!Number.isFinite(trim)||trim<=0)return;
     this.trims.set(selection,trim);if(selection===this.selection)this.compensate(false);
   }
-  private selectionChanged(selection:string){this.selection=selection;this.compensate(true);}
+  /* A selection drops the voices and replaces the effects, so the output would step from its last value to the new
+     program's (human report 2026-12-13: switching presets while a sound plays crackled). The step is added back and
+     faded out over 5 ms, like the shortest release; why not fade the old voices and effects instead: their tails would
+     pass through the new program's effects, or need a second effect rack running until they decay. */
+  private selectionChanged(selection:string){this.selection=selection;this.joining=0;this.compensate(true);}
   /** A selection has silenced the voices, so its gain applies at once; a later change ramps. */
   private compensate(selected=false){
     let trim=1;
@@ -220,10 +225,17 @@ export class Workstation{
       const [b0,b1,b2,b3]=this.buses,o=this.frame;
       for(let j=0;j<n;j++){
         if(this.applied!==this.trim)this.applied=Math.abs(this.trim-this.applied)<1e-6?this.trim:this.applied+(this.trim-this.applied)*this.smooth;
-        const m=this.master*this.applied;
+        const m=this.master*this.applied,x=this.last,g=this.gap;
+        let l=b0[j]*m,r=b1[j]*m,al=aux?b2[j]*m:0,ar=aux?b3[j]*m:0;
+        if(this.joining===0){g[0]=x[0]-l;g[1]=x[1]-r;g[2]=x[2]-al;g[3]=x[3]-ar;this.join=Math.max(1,Math.round(this.rate*.005));}
+        if(this.joining>=0){
+          const k=(1-this.joining/this.join)**2;l+=g[0]*k;r+=g[1]*k;al+=g[2]*k;ar+=g[3]*k;
+          if(++this.joining>=this.join)this.joining=-1;
+        }
+        x[0]=l;x[1]=r;x[2]=al;x[3]=ar;
         // VERIFIED: chords peaked at 2.16x full scale, which the audio destination hard-clips into a crackle. The look-ahead
         // limiter keeps peaks under the ceiling with ramped gain; below the ceiling the gain stays exactly 1.
-        this.limiter.push(b0[j]*m,b1[j]*m,aux?b2[j]*m:0,aux?b3[j]*m:0,o);
+        this.limiter.push(l,r,al,ar,o);
         const at=offset+i+j;left[at]=o[0];right[at]=o[1];
         if(aux){aux[0][at]=o[2];aux[1][at]=o[3];}
       }

@@ -10,7 +10,7 @@
 @import 'defuss-shadcn/dist/components/keyboard/keyboard.css';
 
 /* The LM-1 look over the theme's synth parts: a matte black case, grey lettering, round keys with red lamps, a
-   yellow-green display in a black bezel and ivory keys. The colours are taken from front-panel.png by eye. */
+   yellow-green display in a black bezel and ivory keys. The colours are taken from a photo of the original by eye. */
 :root {
   color-scheme: light;
   --lm1-case: #1d1e20;
@@ -74,6 +74,9 @@ body { margin: 0; font-family: ui-sans-serif, system-ui, sans-serif; }
 
 .lm1-controls { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto auto; align-items: center; gap: 1.5rem 2.2rem; padding: 0.6rem 0 1.6rem; border-bottom: 3px groove #2f3033; }
 .lm1-volume .fader, .lm1-value .fader { --fader-length: 5.5rem; --fader-cap-width: 1.5rem; --fader-cap-height: 0.85rem; --fader-stripe: var(--lm1-blue); --fader-track-color: #050505; }
+/* The readout (human request 2026-12-13): centred under the slot rather than the label row, clear of the cap, which
+   overhangs the slot's end by half its height, and dark like the display instead of the library's light popover. */
+.lm1 .lm1-fader[data-readout="hover"] .fader-value { grid-area: slot; inset-block-start: calc(100% + var(--fader-cap-height) / 2 + 3px); inset-inline-start: 50%; translate: -50% 0; background: #0b0b0c; color: var(--lm1-ink); box-shadow: 0 0 0 1px #3a3b3e; }
 .lm1-modes { display: grid; grid-template-columns: repeat(2, auto); gap: 0.45rem 1.1rem; }
 /* UP/DOWN and PAGE get equal columns, so their centred keys sit the same distance from the display. */
 .lm1-bezel { display: grid; grid-template-columns: auto 2.7rem minmax(18rem, 30rem) 2.7rem; align-items: center; gap: 0.9rem; padding: 0.8rem 1rem; border-radius: 0.3rem; background: #0b0b0c; box-shadow: 0 0 0 1px #3a3b3e, 0 2px 0 #000 inset; }

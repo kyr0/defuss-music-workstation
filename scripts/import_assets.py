@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from banks import add_banks
 from pack import Pack
-from i3 import wave_map
+from classics_waves import wave_map
 from pcm_rom import import_rom
 from sources import members,digest
 from wav_import import import_wavs

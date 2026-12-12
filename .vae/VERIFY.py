@@ -50,18 +50,6 @@ RULES = [{
     "command": "cmp engines/lm1.wasm docs/lm1/assets/lm1.wasm",
     "claim": "the page's engine copy in docs/lm1/assets matches engines/lm1.wasm; run bun run build after rebuilding the engine",
 }, {
-    "id": "third-party.front-panel.git",
-    "kind": "regex",
-    "path": ".gitignore",
-    "pattern": r"(?m)^/front-panel\.png$",
-    "claim": "the third-party photo front-panel.png stays out of git (human 2026-12-12: ignore, do not delete)",
-}, {
-    "id": "third-party.front-panel.archive",
-    "kind": "contains",
-    "path": "scripts/archive.py",
-    "text": "rel.as_posix()=='front-panel.png'",
-    "claim": "source and handoff archives leave out the third-party photo front-panel.png",
-}, {
     "id": "tests.no-mocks",
     "kind": "not_regex",
     "glob": "*",

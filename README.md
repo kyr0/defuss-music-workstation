@@ -10,7 +10,7 @@ From the extracted project directory run:
 python3 scripts/serve.py
 ```
 
-Open http://127.0.0.1:4747/docs/, choose LM-1 (or open /docs/lm1/ directly) and enable audio. The `docs/` folder is self-contained: GitHub Pages set to publish `docs/` from the main branch serves the same instrument with its two public collections, Libre Studio and Community samples. The page is a front panel laid out like the original hardware's, built from defuss-shadcn synth parts. Play the 61 keys with the mouse or the computer keys (Z and X shift the octave), connect a Web MIDI input, or press START/STOP for the supplied phrase. Space operates the damper. The joystick bends the pitch sideways, adds vibrato forward and sweeps the filter back. The local server binds to loopback. Python 3.10+ suffices for serving and importing assets.
+Open http://127.0.0.1:4747/docs/, choose LM-1 (or open /docs/lm1/ directly) and enable audio. The `docs/` folder is self-contained: GitHub Pages set to publish `docs/` from the main branch serves the same instrument with its public collections: Libre Studio, Community samples and nine collections rendered from the supplied banks. The local page offers exactly these too; add `?private` to the address (`/docs/lm1/?private`) to list a full handoff's private collections first. The page is a front panel laid out like the original hardware's, built from defuss-shadcn synth parts. Play the 61 keys with the mouse or the computer keys (Z and X shift the octave), connect a Web MIDI input, or press START/STOP for the supplied phrase. Space operates the damper. The joystick bends the pitch sideways, adds vibrato forward and sweeps the filter back. The local server binds to loopback. Python 3.10+ suffices for serving and importing assets.
 
 | Panel control | Does |
 | --- | --- |
@@ -26,7 +26,7 @@ Open http://127.0.0.1:4747/docs/, choose LM-1 (or open /docs/lm1/ directly) and 
 | PROG/SEQ DATA (above the display) | The collection: a listed pack or a loaded local file |
 | MASTER VOLUME | Output level |
 
-REC and BANK HOLD show that they have no function here. The source edition starts with Hammer 8ft. Its generated PCM covers all 146 melodic and 89 drum slots. The free substitutes have their own timbres. Libre Studio also includes House 16ft, two-oscillator patches, percussion and a combination. The full handoff opens the supplied LM-1 factory Piano 16' and offers the same supplied patches over fully libre PCM as well as the original Libre Studio bank in the Collection menu. The EXS recording set appears in EDIT PROG mode as EXS piano capture. Load pack opens another local DMW file.
+REC and BANK HOLD show that they have no function here. The source edition starts with Hammer 8ft. Its generated PCM covers all 146 melodic and 89 drum slots. The free substitutes have their own timbres. Libre Studio holds 100 programs, from keys, organs, bells and strings to basses, pads, winds, leads and textures, with three drum kits for all 89 drum sounds and 25 combinations with splits and velocity layers. The full handoff opens the supplied LM-1 factory Piano 16' and offers the same supplied patches over fully libre PCM as well as the original Libre Studio bank in the Collection menu. The EXS recording set appears in EDIT PROG mode as EXS piano capture. Load pack opens another local DMW file.
 
 The page downloads a collection and shows its progress on the display. A pack listed with its size and SHA-256 is decoded from Brotli if needed and kept in the browser's origin-private file system, so the next visit loads it from there.
 
@@ -67,14 +67,30 @@ make vae
 
 The VAE verifier initializes a local Git repository for change detection in a fresh extraction. It creates no remote or commit.
 
-The Community samples collection plays the same Libre Studio programs over CC0 recordings: VCSL, VSCO 2 CE, Meta Open Sound, Big Rusty Drums, D. Smolken's double bass, a CC0 sitar, AKWF waveforms and FreePats banks. `docs/lm1/assets/community/LICENSE.md` names the authors and licenses, and `manifest.json` lists each source file's URL and SHA-256. Rebuilding it downloads only the files it uses into the gitignored `input/community/` folder:
+The Community samples collection fills all 146 multisounds and 89 drum sounds with CC0 recordings, and every sound is a preset. Bank A plays multisounds 0 to 99 as programs 00 to 99. Bank B plays the other 46 multisounds, then three drum kits that hold all 89 drums. A third bank plays the Libre Studio programs over the recordings. PAGE switches banks; UP and DOWN step through a bank. The recordings come from VCSL, VSCO 2 CE, Meta Open Sound, Big Rusty Drums, D. Smolken's double bass, a CC0 sitar, AKWF waveforms and FreePats banks. `docs/lm1/assets/community/LICENSE.md` names the authors and licenses, and `manifest.json` lists each source file's URL and SHA-256. Rebuilding it downloads only the files it uses into the gitignored `input/community/` folder:
 
 ```sh
 uv run --locked --group community python scripts/community.py
 bun run build
 ```
 
-A local sample library in `LM1_Sample_Library/` becomes one private collection per category folder. The build writes `private/korg/<category>.dmw`, its Brotli copy and the collection entries in `private/collections.json`. Each instrument is one multisound. The `.gitignore` file and the archive script keep the library and its packs out of the repository and the handoff ZIP.
+Nine rendered collections hold the program banks supplied for this project as new multisamples: Libre Studio Multisamples, Libre Studio GM, Libre Studio General MIDI Sets, Public Domain A to C, Libre Studio Sets, and Libre Studio Classics A and B. Each distinct program was played through the engine over Libre Studio PCM at six keys, and each rendered program plays its own multisound. A combination plays the rendered programs, so it adds no audio. The banks' 2,126 programs and 600 combinations repeat each other often and include silent slots, so the collections hold the 1,390 programs and 293 combinations that sound different. `scripts/rendered_repeats.json` names the published program for each dropped one. The demo songs are left out. Rebuilding needs the supplied banks in `private/patches.dmw`; the takes take about 7 GB in the gitignored `output/render/`:
+
+```sh
+node scripts/render-banks.mjs
+uv run --locked python scripts/rendered.py
+bun run build
+```
+
+The list of repeats comes from complete packs, and `--check` fails unless each of their sounds is still published:
+
+```sh
+uv run --locked python scripts/rendered.py --all
+node scripts/repeats.mjs
+node scripts/repeats.mjs --check
+```
+
+A local sample library in `LM1_Sample_Library/` becomes one private collection per category folder. The build writes `private/lm1-library/<category>.dmw`, its Brotli copy and the collection entries in `private/collections.json`. Each instrument is one multisound. The `.gitignore` file and the archive script keep the library and its packs out of the repository and the handoff ZIP. The page lists them at `/docs/lm1/?private`.
 
 The private LM-1 Originals collection mixes 65 Libre Studio multisounds with library instruments, 70 % libre and 30 % library at equal loudness; the other slots and the drum kit stay Libre Studio. Each mix holds part of the bought library, so it stays private like the library: `private/lm1-originals.dmw`, listed only in `private/collections.json`.
 
@@ -83,8 +99,26 @@ uv run --locked --group community python scripts/originals.py
 ```
 
 ```sh
-uv run python scripts/korg_library.py
+uv run python scripts/lm1_library.py
 ```
+
+### defuss-audio-processors producer
+
+`defuss-music-workstation/dap` makes the LM-1's multisound player a defuss-audio-processors producer, as `defuss-drum-machine/dap` does for the drum machines. It plays one multisound of a collection at a time with 16 voices, an envelope, the voice filter, tuning, pan, pitch bend and the damper. Programs and effects stay in the workstation; a rack adds its own effects after it. The collection arrives through DAP's recording input:
+
+```js
+import {defineProcessor} from 'defuss-audio-processors';
+import {readPack} from 'defuss-music-workstation';
+import {lm1Spec, lm1Recording, lm1Capacity, lm1Sounds} from 'defuss-music-workstation/dap';
+
+const lm1 = defineProcessor(lm1Spec);
+const pack = readPack(await (await fetch('libre.dmw')).arrayBuffer());
+const sample = lm1Recording(pack), capacity = lm1Capacity(sample, 48000);
+const [left, right] = await lm1.render({sampleRate: 48000, frames: 48000, sample, capacity,
+  events: lm1Spec.midi([0x90, 60, 100]).map(c => ({frame: 0, ...c}))});
+```
+
+`lm1Sounds(pack)` names the multisounds in the order of the `sound` parameter; a MIDI program change selects one. Notes are parameter writes: `key`, then `noteOn` with a velocity, or `noteOff`. The spec's MIDI map writes them from note messages. A collection needs four bytes of memory per PCM value: 81 MB for Libre Studio.
 
 Set `WORKSTATION_CHROMIUM` to select an existing Chromium executable. Run `python3 scripts/build_wasm.py --cc /path/to/zig` and `uv run python scripts/libre_bank.py` to regenerate the checked-in assets. A browser checks its own Web MIDI permissions. The offline renderer runs without a MIDI device.
 
@@ -96,4 +130,4 @@ Set `WORKSTATION_CHROMIUM` to select an existing Chromium executable. Run `pytho
 - [THIRD_PARTY.md](THIRD_PARTY.md) documents source and asset provenance.
 - [Libre piano audition](evidence/libre-piano.wav) plays the original, distributable House 16ft multisamples.
 
-The source and generated Libre Studio PCM use the MIT license. The Community samples recordings are CC0 1.0; their LICENSE.md names each source. The full handoff also includes third-party data supplied for this project. Its provenance is recorded separately. modwave and Roland JV/XP identify the respective instruments. LM-1 is this project's own instrument.
+PUBLIC_CARDS.md lists each public collection with how it was made, its credits and its license. The source and generated Libre Studio PCM use the MIT license. The Community samples recordings are CC0 1.0; their LICENSE.md names each source. The Rendered collections are audio rendered from Libre Studio PCM; their program data comes from the banks supplied for this project, which the project owner decided to publish on 2026-12-12. The full handoff also includes third-party data supplied for this project. Its provenance is recorded separately. modwave and Roland JV/XP identify the respective instruments. LM-1 is this project's own instrument.

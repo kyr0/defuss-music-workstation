@@ -11,7 +11,7 @@ from serve import Handler
 class Quiet(Handler):
     def log_message(self,*args):pass
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--site',type=Path,default=ROOT);p.add_argument('--private-pack',type=Path)
-p.add_argument('--output',type=Path,default=ROOT/'output'/'browser.json');p.add_argument('--screenshot',type=Path)
+p.add_argument('--output',type=Path,default=ROOT/'output'/'browser.json');p.add_argument('--pages',type=Path,help='the GitHub Pages folder (default: the site\'s docs/)');p.add_argument('--screenshot',type=Path)
 a=p.parse_args();a.output.parent.mkdir(exist_ok=True,parents=True)
 server=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str(a.site.resolve())))
 threading.Thread(target=server.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{server.server_port}/docs/'
@@ -25,8 +25,8 @@ try:
         # VERIFIED: (probe 2026-12-11) Chromium 151 opens Web MIDI only with both grants.
         browser.grant_permissions(['midi','midi-sysex']);page=browser.pages[0];errors=[]
         page.on('pageerror',lambda error:errors.append(str(error)))
-        # The page asks for the private collection list of a full handoff first; its 404 in a public install is expected.
-        allowed=['/private/collections.json']
+        # Paths whose failure a check below provokes on purpose.
+        allowed=[]
         optional=lambda m:any(m.location.get('url','').endswith(x) for x in allowed)
         page.on('console',lambda m:m.type=='error' and not optional(m) and errors.append('console: '+m.text))
         page.on('requestfailed',lambda r:errors.append(f'request failed: {r.url} {r.failure}'))
@@ -46,10 +46,22 @@ try:
         if not page.locator('.lm1-name').is_visible() or page.locator('.lm1-name').inner_text()!='LM-1':raise ValueError('instrument name missing')
         first=page.locator('#status').inner_text()
         if first.startswith('ERROR'):raise ValueError(first)
-        collections=page.locator('#collection option').count();offered=page.locator('#collection option').all_text_contents()
-        # A full handoff adds the private collections; every install offers both public ones.
-        private='Supplied patches / libre PCM' in offered
-        if not {'Libre Studio','Community samples'}<=set(offered):raise ValueError(f'public collections missing: {offered}')
+        offered=page.locator('#collection option').all_text_contents()
+        # Human requirement (2026-12-13): a local page offers exactly the collections of the published site, in its order.
+        PUBLIC="async()=>(await (await fetch('assets/collections.json')).json()).map(c=>c.label)"
+        public=page.evaluate(PUBLIC)
+        if offered!=public or not {'Libre Studio','Community samples'}<=set(offered):raise ValueError(f'offered {offered}, published {public}')
+        # A second visit reads the decoded pack from OPFS instead of the network.
+        if 'cached' not in first:raise ValueError('the public pack was not cached: '+first)
+        page.reload();page.wait_for_function(LOADED,timeout=60000)
+        again=page.locator('#status').inner_text()
+        if 'from the browser cache' not in again:raise ValueError('reload did not use the OPFS cache: '+again)
+        cache=dict(first=first,reload=again)
+        # A full handoff's private collections appear only when the address asks for them.
+        if (a.site/'private'/'collections.json').exists():
+            page.goto(url+'lm1/?private');page.wait_for_function(LOADED,timeout=60000)
+            offered=page.locator('#collection option').all_text_contents()
+        collections=len(offered);private='Supplied patches / libre PCM' in offered
         # Human layout requirement: no progress bar below the panel; right of Load card… the status sits left-aligned and
         # the oscillator count right-aligned on one line.
         tools=page.evaluate("""()=>{const r=s=>document.querySelector(s).getBoundingClientRect(),o=r('#open'),s=r('#status'),v=r('#voices'),t=r('.lm1-tools');
@@ -57,7 +69,7 @@ try:
             statusAfterButton:s.left-o.right,voicesRight:t.right-v.right,sameLine:Math.abs(s.top-v.top)<2&&v.left>s.left}}""")
         if tools['label']!='Load card…' or tools['bars'] or tools['statusAfterButton']<=0 or abs(tools['voicesRight'])>1 or not tools['sameLine']:
             raise ValueError(f'tool row layout: {tools}')
-        korg=None
+        library_shown=None
         if private:
             page.select_option('#collection',label='Supplied patches / libre PCM');status('Supplied patches / libre PCM ·',60000)
             press('start');voices();press('start')
@@ -67,7 +79,7 @@ try:
                 page.select_option('#collection',label=library);status(library+' ·',180000);lcd('MULTI')
                 if not lit('edit-prog'):raise ValueError('EDIT PROG lamp is out in multisound mode')
                 press('up');page.keyboard.down('a');voices();page.keyboard.up('a')
-                korg=dict(collection=library,display=lines())
+                library_shown=dict(collection=library,display=lines())
             if 'LM-1 Originals' in offered:  # the private mix experiment (scripts/originals.py)
                 page.select_option('#collection',label='LM-1 Originals');status('LM-1 Originals ·',120000)
                 press('start');voices();press('start')
@@ -133,7 +145,7 @@ try:
         page.locator('#file').set_input_files(str((a.private_pack or a.site/'assets'/'libre.dmw').resolve()))
         page.wait_for_function("document.querySelector('#collection').value==='file'",timeout=30000)
         if not a.private_pack:
-            lcd('PROG');page.select_option('#collection','0');status('Libre Studio ·',60000)
+            lcd('PROG');page.select_option('#collection',label='Libre Studio');status('Libre Studio ·',60000)
         if a.private_pack:
             press('prog');press('0');press('1');lcd("Piano 16'")
             press('compare');press('start');voices();press('start')
@@ -142,21 +154,16 @@ try:
             press('seq');lcd('SEQ');press('start');voices();press('start')
             press('edit-combi');lcd('INVENT');press('start');status('LM-1 reference preset');voices();press('start')
         elif a.screenshot:page.screenshot(path=str(a.screenshot))
-        # A second visit reads the decoded pack from OPFS instead of the network.
-        cache=None
-        if 'cached' in first:
-            page.reload();page.wait_for_function(LOADED,timeout=60000)
-            again=page.locator('#status').inner_text()
-            if 'from the browser cache' not in again:raise ValueError('reload did not use the OPFS cache: '+again)
-            cache=dict(first=first,reload=again)
-        elif not private:raise ValueError('the public pack was not cached: '+first)
-        # A collection whose pack is missing shows the failure on the display instead of a stuck load bar.
+        # A collection whose pack is missing shows the failure on the display instead of a stuck load bar. The plain
+        # address leaves the private list out even when it exists.
         listing=a.site/'private'/'collections.json'
         if not listing.exists():
             listing.parent.mkdir(exist_ok=True);allowed.append('/private/missing.dmw.br')
             listing.write_text(json.dumps([{'label':'Missing pack','url':'../../private/missing.dmw.br','size':8,'sha256':'0'*64}]))
             try:
-                page.reload();lcd('ERROR',1,30000);page.wait_for_timeout(2000);lcd('ERROR',1)
+                page.goto(url+'lm1/');page.wait_for_function(LOADED,timeout=60000)
+                if page.locator('#collection option').all_text_contents()!=public:raise ValueError('private list shown without ?private')
+                page.goto(url+'lm1/?private');lcd('ERROR',1,30000);page.wait_for_timeout(2000);lcd('ERROR',1)
                 if '404' not in page.locator('#status').inner_text():raise ValueError('missing pack not reported: '+page.locator('#status').inner_text())
             finally:listing.unlink();listing.parent.rmdir()
         # Human layout requirements: PAGE keys sit as far from the display as UP/DOWN; on wide panels the model text's
@@ -176,13 +183,24 @@ try:
             if abs(g['slot'])>1 or g['above']<0 or not g['legend'].startswith('PROG/SEQ DATA') or g['oldSlot']:
                 raise ValueError(f'collection selector is not the centered PROG/SEQ DATA slot at {w}px: {g}')
             if w==1600 and (g['baseline'] is None or abs(g['baseline']-g['start'])>1):raise ValueError(f'model text not on START/STOP: {g}')
+        # Human requirement (2026-12-13): the VALUE and MASTER VOLUME readouts sit centred under their faders, dark, not light.
+        page.set_viewport_size({'width':1600,'height':900});page.wait_for_timeout(200)
+        readouts=page.evaluate("""()=>['master','value'].map(id=>{const i=document.getElementById(id).getBoundingClientRect(),
+          o=document.querySelector(`output[for="${id}"]`),r=o.getBoundingClientRect(),c=document.createElement('canvas').getContext('2d');
+          c.fillStyle=getComputedStyle(o).backgroundColor;c.fillRect(0,0,1,1);const [R,G,B]=c.getImageData(0,0,1,1).data;
+          const probe=document.createElement('div');probe.style.height='var(--fader-cap-height)';o.closest('.fader').append(probe);
+          const cap=probe.getBoundingClientRect().height;probe.remove();
+          return {id,offset:(r.left+r.right-i.left-i.right)/2,clearance:r.top-i.bottom-cap/2,luminance:(.2126*R+.7152*G+.0722*B)/255};})""")
+        # The cap overhangs the slot's end by half its height, so the readout starts below that.
+        for r in readouts:
+            if abs(r['offset'])>1 or r['clearance']<0 or r['luminance']>.25:raise ValueError(f'fader readout not centred, clear and dark: {readouts}')
         page.set_viewport_size({'width':390,'height':844})
         if not page.locator('.lm1-name').is_visible():raise ValueError('instrument name hidden at 390 px')
         width=page.evaluate('({page:document.documentElement.scrollWidth,viewport:window.innerWidth})')
         if width['page']>width['viewport']+1:raise ValueError(f'mobile overflow {width} {page.evaluate("Array.from(document.querySelectorAll(\"#app *\")).filter(x=>x.getBoundingClientRect().right>innerWidth+1).slice(0,8).map(x=>[x.tagName,x.id,x.className])")}')
         # Human requirement: a static host that publishes only docs/ (GitHub Pages) serves a working instrument. The engine,
-        # the worklet and the public pack lie inside docs/; only the private collection list is absent there (404).
-        hosting=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str((a.site/'docs').resolve())))
+        # the worklet and the public pack lie inside docs/.
+        hosting=ThreadingHTTPServer(('127.0.0.1',0),partial(Quiet,directory=str((a.pages or a.site/'docs').resolve())))
         threading.Thread(target=hosting.serve_forever,daemon=True).start()
         try:
             hosted=browser.new_page();hosted.on('pageerror',lambda error:errors.append('docs-only: '+str(error)))
@@ -201,11 +219,19 @@ try:
             hosted.click('#k-start')
             served=hosted.evaluate("""async()=>{const t=await (await fetch('assets/community/LICENSE.md')).text();
               const m=await (await fetch('assets/community/manifest.json')).json();return {license:t.includes('CC0 1.0'),slots:m.slots.length}}""")
-            if not served['license'] or served['slots']!=144:raise ValueError(f'community license or manifest not served: {served}')
+            if not served['license'] or served['slots']!=235:raise ValueError(f'community license or manifest not served: {served}')
+            # A rendered collection: its programs and a combination play rendered multisamples.
+            label='Libre Studio GM'
+            hosted.select_option('#collection',label=label)
+            hosted.wait_for_function(f"document.querySelector('#status').textContent.startsWith({json.dumps(label+' ·')})",timeout=180000)
+            rendered=hosted.locator('#status').inner_text()
+            for mode in ('prog','combi'):
+                hosted.click('#k-'+mode);hosted.click('#k-start')
+                hosted.wait_for_function("parseInt(document.querySelector('#voices').textContent)>0",timeout=10000);hosted.click('#k-start')
             hosted.close()
         finally:hosting.shutdown()
         if errors:raise ValueError(errors)
         result=dict(chromium=browser.browser.version if browser.browser else None,worklet=parity,panel=True,cache=cache,mobileWidth=width,
-                    privateFactoryPiano=imported,korg=korg,collections=collections,docsOnly=docs_only,community=community,pageErrors=errors)
+                    privateFactoryPiano=imported,library=library_shown,collections=collections,docsOnly=docs_only,community=community,rendered=rendered,pageErrors=errors)
         a.output.write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result));browser.close()
 finally:server.shutdown();server.server_close()

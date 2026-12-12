@@ -7,7 +7,7 @@ VERIFIED: the library was bought for the human's private use (2026-12-11), so ev
 private: the pack goes to private/ (gitignored, left out of archives) and only private/collections.json lists it.
 Why 70/30 by RMS and not by peak: the library samples' crest factors differ widely, so peak-matched mixes vary in how
 much of each one is heard.
-Usage: uv run --locked --group community python scripts/originals.py [--library private/korg] [--out private/lm1-originals.dmw]
+Usage: uv run --locked --group community python scripts/originals.py [--library private/lm1-library] [--out private/lm1-originals.dmw]
 """
 import argparse, json, sys
 from pathlib import Path
@@ -115,8 +115,8 @@ def build(library, out):
 
 if __name__ == '__main__':
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument('--library', type=Path, default=ROOT / 'private/korg')
+    a.add_argument('--library', type=Path, default=ROOT / 'private/lm1-library')
     a.add_argument('--out', type=Path, default=ROOT / 'private/lm1-originals.dmw')
     args = a.parse_args()
-    if not (args.library / 'organ.dmw').exists(): sys.exit('build the private library packs first: scripts/korg_library.py')
+    if not (args.library / 'organ.dmw').exists(): sys.exit('build the private library packs first: scripts/lm1_library.py')
     build(args.library, args.out.resolve())

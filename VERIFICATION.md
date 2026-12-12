@@ -76,13 +76,79 @@ VERIFIED (2026-12-12): every GitHub source's license endpoint reports CC0-1.0: V
 
 | Measurement | Result |
 | --- | --- |
-| Slots filled | 100 multisounds and 44 drum sounds: 115 from recordings and waveforms, 11 drums reusing a multisound, 18 generated in this project |
-| Pack | 905 samples, 32.1 MB; 22.3 MB as Brotli |
-| Looped zones above −60 dB | 0 of 646; worst −79 dB |
-| Pitch at keys 48, 60 and 72 | 22 harmonic slots within 30 cents, through the engine |
+| Slots filled | All 146 multisounds and 89 drum sounds: 181 from recordings and waveforms, 27 drums reusing a multisound, 27 generated in this project |
+| Pack | 1,222 samples, 46.2 MB; 31.9 MB as Brotli |
+| Looped zones above −60 dB | 0 of 792; worst −65 dB |
+| Pitch at keys 48, 60 and 72 | 29 harmonic slots within 30 cents, through the engine |
 | Build | Deterministic: two runs give the same SHA-256 |
+| Presets | Bank A plays multisounds 0 to 99, bank B the other 46, then three drum kits holding all 89 drums; each of the 149 programs sounds at key 60 |
+
+VERIFIED (2026-12-12): the first build filled only the original's internal 100 multisounds and 44 drums, so the programs that use the expansion's 46 multisounds and 45 drums lost those oscillators. All 235 positions are filled now. The expansion's tablas and rainstick have no account-free recording; their positions hold a slit drum, a bongo, a muted hand drum and an ocean drum, named as such. The plain flute (slot 114) speaks slowly on its lowest note, so the pitch test leaves it out.
+
+VERIFIED (2026-12-14): six pairs of sounds were the same to the ear, because the second of each pair reused the first one's recording: their outputs correlated at 0.98 to 1.00. The second sound of each pair changed: a muted finger bass (16), a short crank of another ratchet (43), a hung brake drum (47), the woodblock a major sixth lower (49), another anvil strike an octave lower (62) and a popped bass (68). Sounds 110 and 111 had the same defect and are now a darker picked bass and a soft-mallet xylophone. A check of every pair found two more groups: Sync A and Sync C matched the rhythm pulse, and the three vocal hits matched each other. Sync A and C are hard-synced saws now, and vocal hits B and C sound 7 semitones lower and 5 higher.
+
+VERIFIED (2026-12-14): flute, alto recorder, ocarina, the strings, brass and reeds (26 to 28, 31 to 38, 114 and 115) play at −18 to −22 LUFS at keys 48, 60 and 72 with GAIN COMP on. Before, the flute measured −41.7, −33.2 and −23.8 LUFS there, against a median of about −20 over all 146 sounds.
 
 The generated slots are the voices, the choir, the rhythm pulse, the finger snap, pop, water drop, breath, slapped bass, and the plain square, saw, pulse, triangle and sine waves. VERIFIED: the sources the research named for those, Freesound and SampleCloud, require an account to download. Where the generated band-limited waves are the same shapes as the AKWF basics, the collection uses them.
+
+## Libre Studio programs
+
+VERIFIED (2026-12-14): `scripts/libre_programs.py` adds 89 programs and 24 combinations to the first 11 programs and one combination. The sample data is byte-identical to the previous pack, so the rendered collections keep their basis. Two of the first 11 changed: Velvet EP now decays, and Air Column has a breath at its start, because the two sounded alike.
+
+| Measurement | Result |
+| --- | --- |
+| Programs and combinations | 100 with different names, 3 of them drum kits that hold all 89 drums; 25 combinations |
+| Audible | All 125 with GAIN COMP on, for a three-note chord in its first half second |
+| Distinct | Third-octave spectra over five time windows at keys 48, 60 and 67: the closest two programs differ by 1.5 dB on average, the median pair by 7.8 dB |
+| Clicks | One step over 14 dB above its surroundings, at a level of 0.004, in Squelch Ln |
+
+## Rendered collections (Libre Studio Multisamples to Libre Studio Classics B)
+
+VERIFIED (2026-12-12): `scripts/render-banks.mjs` rendered the 2,126 programs of the 28 supplied banks over Libre Studio PCM as 1,669 distinct renders in 411 s. `scripts/rendered.py` wrote ten packs, nine since the repeats went (below).
+
+| Measurement | Result |
+| --- | --- |
+| Programs and combinations | 1,390 and 293, in nine collections of at most 256 multisounds |
+| Size | 483 MB as Brotli with Libre Studio and Community samples, the largest file 81.8 MB |
+| Looped zones above −60 dB | 0 of 5,448; worst −60.2 dB |
+| Level, three-note chords on the 100 preload programs, effects on | Peak against the original over Libre Studio PCM: median −0.6 dB, 80 % within −2.6 to +0.5 dB; 1 chord at the limiter ceiling against 3 |
+| Fidelity, 60 random programs at keys 48 and 72 | Envelope correlation with the original over Libre Studio PCM: median 0.998, 10th percentile 0.948; spectral centroid 0.963 to 1.024 times the original's for 80 % of notes |
+
+VERIFIED (2026-12-12): the first published packs normalized each instrument to full scale and played the preload's programs a median 1.6 dB and up to 21 dB louder than the originals. Their distortion and exciter effects and the limiter then crackled (human report). Each zone now keeps its take's level. A spike count then found every remaining transient at the same time as in the original program, with a step no larger than the original's.
+
+### Repeats (human decision, 2026-12-14)
+
+VERIFIED: the supplied banks hold the same programs several times. `scripts/repeats.mjs` played all 2,726 programs and combinations of the complete packs, effects on, and compared third-octave levels over time on 12 to 99 notes each. An entry counts as a repeat when no note differs by more than 0.25 dB on average, nor by more than 2 dB in any strong band. The pairs the human had heard as identical measure 0.00 to 0.17 dB.
+
+| Entries | Result |
+| --- | --- |
+| Published | 1,390 programs and 293 combinations |
+| Repeats dropped | 549 programs and 307 combinations; all but 11 carry the name of the one they repeat |
+| Silent slots dropped | 187 programs: unnamed or "Init Sound" slots and D-E.Ref 11 |
+| Sounds lost | 0: `scripts/repeats.mjs --check` found every entry, or the one it repeats, unchanged in the published packs |
+
+Libre Studio GM took over the one remaining program of LM1_all. Every program and combination of the former Libre Studio General MIDI collection repeats one in the collections that stay, so that collection is gone.
+
+VERIFIED defect, found by this comparison: `scripts/render-banks.mjs` began each take with the last millisecond of the note rendered before it, which the limiter's look-ahead still held. In 927 of 1,669 renders the lowest take began with another program's note, a median 15 dB under its own peak, heard as a click. The limiter is emptied before each take now, and all takes were rendered again. From 20 ms after note-on the new packs match the old ones within 0.01 dB for 90 % of 1,576 notes.
+
+### Crackle in 29 programs (human report, 2026-12-13)
+
+VERIFIED: offline renders of the reported programs matched their originals over Libre Studio PCM in level and in the high frequencies of their attacks, and rendered eight held notes in about 2 % of real time. Four separate defects caused the crackle:
+
+| Cause | Measurement | Fix |
+| --- | --- | --- |
+| Releases of 0 to 2 cut a note within 0.4 ms (25 of the 29 programs; 852 of 2,126 supplied programs have releases under 2.7 ms) | Energy above 1.5 kHz in the 10 ms after note-off against the 10 ms before: median +34 dB, up to +49 dB; now median +3 dB, at most +14 dB | The engine's release lasts at least 5 ms |
+| Switching programs while a note sounds | The output stepped 29 times its largest step while sounding; now at most 1.5 times | The step is faded out over 5 ms |
+| The Symphonic ensemble's second delay tap jumped every 1.39 s (Tartarus, Pipe Organ, Solo Synth, Fat Ana 2, Foxy Bass) | A 220 Hz tone stepped 11 times its usual step at each wrap; now at most 1.2 times | The tap has its own phase; output is unchanged until the first wrap |
+| Samples stored at 8 kHz: linear interpolation mirrored their content into 6 to 10 and 14 to 16 kHz | Organ 1 at key 60, energy from 4.2 to 12 kHz: −45 dB before, −92 dB now, against −91.6 dB for the original | The 29 programs' renders are stored at 32 kHz |
+
+Each defect has a regression test in tests/engine.test.mjs or tests/test_community.py. DblDigRise's loop at root 36 has a step four times its usual one, which is an edge of its waveform: a held note shows no spike at the loop's wraps.
+
+The 22 silent programs are the empty, unnamed slots 44 to 65 of the I3_LM1_GM bank. One drum program, "D-E.Ref 11", renders silent; it is silent on every key over the original layering too. The weakest fidelity results are evolving pads such as "Stratos" (envelope correlation 0.58 at key 72): their movement is longer than the 0.5 s loop. HYPOTHESIS: a longer loop for slowly evolving programs would raise their correlation; falsifier: rerun the fidelity probe with 2 s loops for those programs.
+
+## defuss-audio-processors producer
+
+VERIFIED (2026-12-12, `tests/dap.test.mjs` against defuss-audio-processors 0.2.1): `engines/lm1-dap.wasm` imports nothing and exports the processor ABI. Through DAP's `defineProcessor` and `render`, MIDI A4 on the Libre Studio sine plays 440 Hz within 0.5 Hz, A5 880 Hz, centred. Note-off releases to silence within the release time, CC 123 releases every note, a zero velocity starts no note, and a recording that is not a collection or exceeds the capacity is refused. Building it leaves `engines/lm1.wasm` byte-identical.
 
 ## Patches
 

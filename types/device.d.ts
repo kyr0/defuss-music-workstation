@@ -26,6 +26,10 @@ export declare class Workstation {
     private expression;
     private limiter;
     private frame;
+    private last;
+    private gap;
+    private join;
+    private joining;
     private trim;
     private applied;
     private smooth;
@@ -42,6 +46,7 @@ export declare class Workstation {
     get latency(): number;
     private resolve;
     private reset;
+    /** Silences everything at once, without the 5 ms join of a selection. */
     panic(): void;
     setGlobalBank(id: string): void;
     private part;

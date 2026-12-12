@@ -12,7 +12,7 @@ def encoded(data):
 
 def unpack7(data):
     if any(v & 128 for v in data) or len(data) % 8 == 1:
-        raise ValueError('invalid Korg 7-bit group')
+        raise ValueError('invalid SysEx 7-bit group')
     out = bytearray()
     for pos in range(0, len(data), 8):
         mask = data[pos]

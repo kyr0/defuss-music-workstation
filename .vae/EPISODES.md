@@ -6,32 +6,11 @@ Agents append `<UTC ISO> s=<session> LESSON <VAE-DIALECT>` only for a falsified 
 Session start injects the 3 newest open entries: LESSON, FINDING learn=none, FAIL without a later DONE.
 Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC, then delete; OR delete BC evidence. -->
 
-2026-12-10T22:37:39Z s=7961a142 FAIL lint,tests.e2e.1
-2026-12-10T22:49:31Z s=7961a142 DONE fp=7ba87f54ccf7 cov=90.9% paths=HANDOVER.md,Makefile,README.md,docs/app.js(+15)
-2026-12-10T22:49:31Z s=7961a142 FINDING tests/browser.py:6|scripts/consumer.py:27 learn=test: pyproject.toml+uv.lock lock playwright (dev), numpy/scipy/matplotlib (assets); make e2e runs under uv run --locked so an undeclared import fails e2e; docs.no-pip rule in .vae/VERIFY.py
-2026-12-10T22:49:31Z s=7961a142 FINDING package.json:35|scripts/build.ts:4|tsconfig.check.json:1|tests/browser.py:16|scripts/serve.py|scripts/archive.py:24 learn=test: tests/browser.py drives the packaged docs/ page in Chromium; output/browser.json pageErrors=[] worklet maxError=0
 2026-12-10T22:49:31Z s=7961a142 FINDING scripts/build.ts:6 learn=none: removed the skip so bun build fails loudly; a reintroduced skip is not mechanically detectable by a rule kind
-2026-12-10T22:49:31Z s=7961a142 FINDING scripts/serve.py:log_message|__main__ learn=test: tests/test_serve.py runs the real server: ISO-8601 UTC + level on every line, one WARN per 404, exit 0 on SIGTERM
-2026-12-10T22:49:31Z s=7961a142 FINDING scripts/archive.py:15 learn=memory: .vae/MEMORY.md LM1_Sample_Library line; human keeps the library out until the instrument is checked as is
-2026-12-10T22:49:31Z s=7961a142 FINDING mise.toml learn=verifier: .vae/VERIFY.py toolchain.mise; human approved node 24.24.0 + bun 1.4.3, Python stays with uv .python-version
-2026-12-10T22:49:31Z s=7961a142 FINDING .vae/MEMORY.md|.vae/CLI_GIST.md learn=memory: rewritten with BC evidence and tags; doctor REMAINS=∅
 2026-12-10T22:49:31Z s=7961a142 FINDING README.md:42 learn=none: split into setup and regeneration paragraphs; vae.py prose findings=0
-2026-12-10T22:55:57Z s=7961a142 DONE fp=c7d42f2616dd cov=90.9% paths=HANDOVER.md,Makefile,README.md,docs/app.js(+15)
 2026-12-10T22:55:57Z s=7961a142 FINDING scripts/serve.py:34|README.md:13|HANDOVER.md:5 learn=none: default moved to 4747, docs updated; make start + curl /docs/ = 200; a pinned port value is config, not a test subject
-2026-12-11T00:02:04Z s=7961a142 FAIL prose
-2026-12-11T00:04:01Z s=7961a142 DONE fp=f73cd0a3c6df cov=90.9% paths=ARCH.md,HANDOVER.md,Makefile,README.md(+31)
-2026-12-11T00:04:01Z s=7961a142 FINDING scripts/korg_library.py:main learn=test: tests/test_korg_library.py adds a hidden folder and asserts only WAV category packs are written
-2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/pack-worker.ts:download learn=test: tests/browser.py fails on any failed request; the worker downloads with XMLHttpRequest progress events
-2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/main.tsx:chooseCollection learn=test: tests/browser.py writes a real collections.json with a missing pack into the installed site and waits for ERROR on line 2
-2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/main.tsx:flash|fail learn=test: same broken-pack e2e step checks ERROR is still on line 2 after 2 s
-2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/styles.css:.lm1-status learn=test: tests/browser.py runs the mobile width check after the broken-pack step
 2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/packs.ts:collectionPack learn=none: status wording only; fixed to base && patches
 2026-12-11T00:04:01Z s=7961a142 FINDING docs/lm1/src/display.ts:screen learn=none: cosmetic display fix
-2026-12-11T00:04:01Z s=7961a142 FINDING scripts/korg_library.py:parse|ARCH.md learn=verifier: the gate's prose check rejects HYPOTHESIS in ARCH.md; code comment carries HYPOTHESIS + falsifier
-2026-12-11T00:04:01Z s=7961a142 FINDING tests/browser.py:grant_permissions learn=test: the e2e grants both and clicks Connect MIDI
-2026-12-11T01:40:00Z s=7961a142 FINDING src/lm1/effects.ts:Line.read learn=test: a tap a rounding error below zero read data[len] → NaN kept by effect feedback → one ear dropped out on held notes
-2026-12-11T01:40:00Z s=7961a142 FINDING native/lm1/voice.c:trigger learn=test: stolen voices stopped at once (click); they fade over 3 ms in 8 extra slots
-2026-12-11T01:40:00Z s=7961a142 FINDING src/device.ts:render learn=test: chords peaked 2.16x full scale; the browser hard-clips → crackle; output limiter at 0.98
 2026-12-11T01:40:00Z s=7961a142 FINDING Makefile:.PHONY learn=verifier:make.native-phony: `make native` was "up to date" because native/ exists
 2026-12-11T00:44:10Z s=7961a142 DONE fp=9fb5424e6293 cov=91.0% paths=ARCH.md,HANDOVER.md,Makefile,README.md(+37)
 2026-12-11T00:44:10Z s=7961a142 FINDING src/lm1/effects.ts:Line.read learn=test: tests/engine.test.mjs "effect delay lines stay finite when a tap lands on the buffer edge" failed before the fix (effect 7 time 70 at 44100 Hz) and passes after
@@ -89,3 +68,41 @@ Wrap: EVERY lead becomes a test | .vae/VERIFY.py rule | one MEMORY line with BC,
 2026-12-12T04:48:44Z s=7961a142 DONE fp=7ebab93ec340 cov=92.0% paths=ARCH.md,HANDOVER.md,Makefile,README.md(+84)
 2026-12-12T04:48:44Z s=7961a142 FINDING docs/lm1/src/packs.ts:collectionList learn=test: tests/browser.py requires Libre Studio and Community samples in every install, public and private
 2026-12-12T04:48:44Z s=7961a142 FINDING scripts/originals.py:build (library roots) learn=memory: .vae/MEMORY.md line; the import mapping is the human's confirmed decision, reported rather than changed
+2026-12-12T12:47:34Z s=7961a142 DONE fp=2be85363ab85 cov=92.0% paths=ARCH.md,README.md,THIRD_PARTY.md,VERIFICATION.md(+22)
+2026-12-12T12:47:34Z s=7961a142 FINDING scripts/community_catalog.py SLOTS (and the published community.dmw.br) learn=test: tests/engine.test.mjs asserts the pack and manifest hold exactly 146 multisounds and 89 drums; tests/test_community.py asserts the catalog covers them
+2026-12-12T12:47:34Z s=7961a142 FINDING scripts/libre_bank.py program list; docs/lm1/assets/collections.json learn=test: tests/engine.test.mjs checks the rendered collections are listed under GitHub limits and plays every program and combination of one; tests/browser.py plays a re
+2026-12-12T12:47:34Z s=7961a142 FINDING scripts/rendered.py folds learn=test: tests/test_rendered.py test_a_quiet_loop_folds_through_its_quantization_noise
+2026-12-12T12:47:34Z s=7961a142 FINDING src/dap.ts module comment; ARCH.md producer paragraph; tests/dap.test.mjs test name learn=none: a wording overclaim; no rule kind can check claims against host behavior
+2026-12-12T12:47:34Z s=7961a142 FINDING ARCH.md Rendered collections bullets learn=none: documentation completeness; not mechanically checkable
+2026-12-12T13:41:03Z s=7961a142 DONE fp=09fe2ea0a369 cov=92.0% paths=ARCH.md,VERIFICATION.md,docs/lm1/assets/collections.json,scripts/render-banks.mjs(+2)
+2026-12-12T13:41:03Z s=7961a142 FINDING scripts/rendered.py main (zone levels) learn=test: tests/test_rendered.py test_a_zone_plays_at_its_takes_level
+2026-12-13T17:33:13Z s=7961a142 DONE fp=a06047388259 cov=92.0% paths=package.json,pyproject.toml,scripts/archive.py,uv.lock
+2026-12-13T18:50:57Z s=7961a142 DONE fp=d51e12ff80dc cov=92.3% paths=ARCH.md,README.md,VERIFICATION.md,docs/lm1/app.js(+14)
+2026-12-13T18:50:57Z s=7961a142 FINDING native/lm1/voice.c trigger (amp release floor) learn=test: tests/engine.test.mjs a release of 0 still fades a note over a few milliseconds instead of cutting it
+2026-12-13T18:50:57Z s=7961a142 FINDING src/device.ts selectionChanged (output join) learn=test: tests/engine.test.mjs switching programs while a note sounds joins the output without a step
+2026-12-13T18:50:57Z s=7961a142 FINDING src/lm1/effects.ts Unit.process id 24 (ensemble second tap) learn=test: tests/engine.test.mjs the Symphonic ensemble modulates its delays without a jump when its LFO wraps
+2026-12-13T18:50:57Z s=7961a142 FINDING scripts/rendered.py FULL_RATE, scripts/community.py shape rate floor learn=test: tests/test_community.py test_a_slot_can_require_a_storage_rate
+2026-12-13T18:50:57Z s=7961a142 FINDING docs/lm1/src/packs.ts collectionList learn=test: tests/browser.py offered collections equal assets/collections.json
+2026-12-13T19:38:19Z s=7961a142 DONE fp=5ce0ebfc28b5 cov=92.3% paths=ARCH.md,PUBLIC_CARDS.md,README.md,VERIFICATION.md(+16)
+2026-12-13T21:27:21Z s=7961a142 FAIL tests.unit,coverage
+2026-12-13T21:30:44Z s=7961a142 DONE fp=d3519bf6584f cov=92.3% paths=ARCH.md,PUBLIC_CARDS.md,README.md,THIRD_PARTY.md(+19)
+2026-12-13T21:30:44Z s=7961a142 FINDING scripts/build.ts collection loop (reused packs) learn=test: tests/engine.test.mjs every published pack stays under GitHub limits: listed titles equal rendered/index.json and sizes equal files
+2026-12-13T21:33:19Z s=7961a142 DONE fp=3be83a26c118 cov=92.3% paths=ARCH.md,PUBLIC_CARDS.md,README.md,THIRD_PARTY.md(+21)
+2026-12-13T21:33:19Z s=7961a142 FINDING docs/lm1/src/styles.css fader readout learn=test: tests/browser.py readout centred within 1 px, clear of the cap, luminance at most 0.25
+2026-12-13T22:24:30Z s=7961a142 DONE fp=90b2ce6d5eb3 cov=92.3% paths=ARCH.md,PUBLIC_CARDS.md,README.md,THIRD_PARTY.md(+30)
+2026-12-13T22:24:30Z s=7961a142 FINDING scripts/classics_waves.py, scripts/lm1_library.py, tests/test_lm1_library.py, evidence/lm1-library-playback.json, rendered pack slugs learn=test: tests/engine.test.mjs listed titles and files match rendered/index.json; tests/browser.py private run
+2026-12-14T00:58:34Z s=7961a142 DONE fp=6f37436e5ad8 cov=92.3% paths=ARCH.md,PUBLIC_CARDS.md,README.md,THIRD_PARTY.md(+32)
+2026-12-14T00:58:34Z s=7961a142 FINDING .vae/VERIFY.py third-party.front-panel rules, .gitignore, scripts/archive.py learn=memory: user memory never-delete-user-files notes the explicit removal
+2026-12-14T01:23:49Z s=7961a142 DONE fp=8a0d717e9db0 cov=92.3% paths=ARCH.md,Makefile,PUBLIC_CARDS.md,README.md(+33)
+2026-12-14T01:56:29Z s=7961a142 DONE fp=cf2e1f4caf3d cov=92.3% paths=ARCH.md,Makefile,PUBLIC_CARDS.md,README.md(+38)
+2026-12-14T01:56:29Z s=7961a142 FINDING scripts/community_catalog.py slots 16,43,47,49,62,68,110,111 learn=test: tests/engine.test.mjs asserts a correlation under 0.9 for the six reported pairs
+2026-12-14T01:56:29Z s=7961a142 FINDING scripts/community.py zone levels and slow intros learn=test: tests/engine.test.mjs asserts over -23 LUFS at keys 48, 60, 72; tests/test_community.py checks the loudness measure against the BS.1770 sine reference
+2026-12-14T01:56:29Z s=7961a142 FINDING scripts/community.py:key_ranges learn=test: tests/test_community.py checks both splits
+2026-12-14T01:56:29Z s=7961a142 FINDING scripts/libre_programs.py, scripts/libre_bank.py learn=test: tests/engine.test.mjs checks names, kits for all 89 drums and the level of all 125 entries
+2026-12-14T01:56:29Z s=7961a142 FINDING tests/engine.test.mjs native bank dump test learn=test: the same test
+2026-12-14T01:56:29Z s=7961a142 FINDING scripts/community_catalog.py slots 140,141,143,145; scripts/community.py:generated learn=test: tests/engine.test.mjs asserts a correlation under 0.9 for these pairs
+2026-12-14T02:44:20Z s=7961a142 DONE fp=f5af065610ce cov=92.3% paths=ARCH.md,Makefile,PUBLIC_CARDS.md,README.md(+45)
+2026-12-14T02:44:20Z s=7961a142 FINDING scripts/rendered.py:without_repeats, scripts/repeats.mjs, scripts/rendered_repeats.json learn=test: tests/test_rendered.py checks slot renumbering, combination-only programs and that every dropped entry names one that stays
+2026-12-14T02:44:20Z s=7961a142 FINDING scripts/render-banks.mjs:take learn=test: scripts/repeats.mjs empties it the same way, and its --check compares every published entry
+2026-12-14T02:44:20Z s=7961a142 FINDING src/pack.ts Bank.listed, docs/lm1/src/main.tsx:names learn=test: tests/engine.test.mjs plays every program and combination of Libre Studio GM; tests/browser.py opens it
+2026-12-14T03:02:30Z s=7961a142 DONE fp=a480f07cb249 cov=92.3% paths=ARCH.md,Makefile,PUBLIC_CARDS.md,README.md(+47)

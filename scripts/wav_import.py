@@ -63,7 +63,7 @@ def exs_zones(data):
 
 def key_ranges(roots):
     """Single-layer key ranges for ascending distinct roots: adjacent zones split at the midpoint, the outer ones reach
-    MIDI 0 and 127. VERIFIED: tests/test_import.py and tests/test_korg_library.py check the split."""
+    MIDI 0 and 127. VERIFIED: tests/test_import.py and tests/test_lm1_library.py check the split."""
     return [(0 if i==0 else (roots[i-1]+r)//2+1,127 if i+1==len(roots) else (r+roots[i+1])//2) for i,r in enumerate(roots)]
 
 

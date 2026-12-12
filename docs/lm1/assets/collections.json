@@ -2,15 +2,96 @@
   {
     "label": "Libre Studio",
     "url": "assets/libre.dmw.br",
-    "size": 40420486,
-    "sha256": "9080c2e6baf5e017db24b00ac2b552289acdba7edfaadeab2518d33fabe3050d",
-    "compressed": 24987815
+    "size": 40441946,
+    "sha256": "0f98b4f6a5e7d04f64046556703a59675a15aba8a43f69d91f2b69eafee3d960",
+    "compressed": 24988198
   },
   {
     "label": "Community samples",
     "url": "assets/community/community.dmw.br",
-    "size": 32128116,
-    "sha256": "d56afbf1428f80b6b53371f9f2fd00103f4a1085da112450f09f4262c8bd9261",
-    "compressed": 22189116
+    "size": 46216220,
+    "sha256": "7587a3840871bf8d7ba6035c44cd730ef5720459e956247a52f8e08bdd857043",
+    "compressed": 31789881
+  },
+  {
+    "label": "Libre Studio Multisamples",
+    "url": "assets/rendered/libre-studio-multisamples.dmw.br",
+    "size": 78156112,
+    "sha256": "2ad1ed5176dcf11e09a2c35ea2afbe475fd0adec79b662cc8b2edbdc9dc8f1be",
+    "compressed": 56420413,
+    "bank": "LM1preld",
+    "program": 0
+  },
+  {
+    "label": "Libre Studio GM",
+    "url": "assets/rendered/libre-studio-gm.dmw.br",
+    "size": 39421596,
+    "sha256": "3bd7a3ac8273117b7200efffc935b7aa80806aef0fc3cdf0211f58a77ad9a461",
+    "compressed": 29004873,
+    "bank": "LM1_gmmix",
+    "program": 0
+  },
+  {
+    "label": "Libre Studio General MIDI Sets",
+    "url": "assets/rendered/libre-studio-general-midi-sets.dmw.br",
+    "size": 29420828,
+    "sha256": "00f77ee722975e09058545514414d397db91dd292e9108c3d78472a0038fa315",
+    "compressed": 22608326,
+    "bank": "LM1_gm1",
+    "program": 0
+  },
+  {
+    "label": "Public Domain A",
+    "url": "assets/rendered/public-domain-a.dmw.br",
+    "size": 88827416,
+    "sha256": "bf46f570c826b856420c6024589e3b2f9a0f15d1d3b7343fa02576dced9e83bf",
+    "compressed": 63352311,
+    "bank": "Bass_Guit",
+    "program": 0
+  },
+  {
+    "label": "Public Domain B",
+    "url": "assets/rendered/public-domain-b.dmw.br",
+    "size": 63055044,
+    "sha256": "45157667e7954cd1a93771df07a53aa95b6d8768525b277eac633c6dbcdc2500",
+    "compressed": 48725859,
+    "bank": "Pianoorg",
+    "program": 0
+  },
+  {
+    "label": "Public Domain C",
+    "url": "assets/rendered/public-domain-c.dmw.br",
+    "size": 38944164,
+    "sha256": "2871ca0939d9f39621e31596b04a6a297e49680e0ee680fc4c4fa41fce7324eb",
+    "compressed": 29906834,
+    "bank": "Synthi",
+    "program": 0
+  },
+  {
+    "label": "Libre Studio Sets",
+    "url": "assets/rendered/libre-studio-sets.dmw.br",
+    "size": 49321808,
+    "sha256": "5dbf96996239d86e094d26af58a6a84419e10797def0476a35d29dfb1365fa96",
+    "compressed": 36906989,
+    "bank": "I3_LM1_GM",
+    "program": 0
+  },
+  {
+    "label": "Libre Studio Classics A",
+    "url": "assets/rendered/libre-studio-classics-a.dmw.br",
+    "size": 105318336,
+    "sha256": "056aa64623b9e0ae0c9fa23a8daadf67fced199db589ad96163f9603abb19581",
+    "compressed": 81815324,
+    "bank": "2BASS_G",
+    "program": 0
+  },
+  {
+    "label": "Libre Studio Classics B",
+    "url": "assets/rendered/libre-studio-classics-b.dmw.br",
+    "size": 79611270,
+    "sha256": "73fc606c49a4fd01261f8577e56615b70c53e303d240ebe2f4a263ab573dd871",
+    "compressed": 57766349,
+    "bank": "2LEAD",
+    "program": 0
   }
 ]

@@ -4,7 +4,7 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT/'scripts'))
 from pack import Pack
-from korg_library import parse, side_db, MONO_DB
+from lm1_library import parse, side_db, MONO_DB
 
 def wav24(path,left,right):
     frames=b''.join(int(l).to_bytes(3,'little',signed=True)+int(r).to_bytes(3,'little',signed=True) for l,r in zip(left,right))
@@ -15,7 +15,7 @@ def wav24(path,left,right):
 def tone(freq,n=600,amp=2**22):
     return [round(amp*math.sin(2*math.pi*freq*i/44100)) for i in range(n)]
 
-class KorgLibraryTest(unittest.TestCase):
+class Lm1LibraryTest(unittest.TestCase):
     def test_filenames_use_c3_as_midi_60(self):
         self.assertEqual(parse('Acoustic Piano 01_A2_01_127.wav'),('Acoustic Piano 01',57))
         self.assertEqual(parse('Synth 01_C#5_01_127.wav'),('Synth 01',85))
@@ -30,22 +30,22 @@ class KorgLibraryTest(unittest.TestCase):
 
     def test_builds_one_compressed_pack_per_category_with_one_multisound_per_instrument(self):
         with tempfile.TemporaryDirectory(dir=ROOT/'tmp') as folder:
-            lib=Path(folder)/'lib';out=Path(folder)/'korg';piano=lib/'Acoustic Piano Samples';pads=lib/'String Pad Samples'
+            lib=Path(folder)/'lib';out=Path(folder)/'lm1-library';piano=lib/'Acoustic Piano Samples';pads=lib/'String Pad Samples'
             piano.mkdir(parents=True);pads.mkdir();(lib/'.claude').mkdir()
             for note,f in (('C1',65.4),('G1',98.0),('D2',146.8)):
                 t=tone(f);wav24(piano/f'Acoustic Piano 01_{note}_01_127.wav',t,t)
                 wav24(pads/f'String Pad 01_{note}_01_127.wav',t,tone(f*1.01))
             collections=Path(folder)/'collections.json'
             collections.write_text(json.dumps([{'label':'Supplied LM-1 banks','url':'../../private/imported.dmw'},
-                                               {'label':'LM-1 Library · Old','url':'../../private/korg/old.dmw.br'}]))
-            subprocess.run([sys.executable,str(ROOT/'scripts/korg_library.py'),str(lib),'--out',str(out),
-                            '--collections',str(collections),'--url-base','../private/korg/','--quality','1'],
+                                               {'label':'LM-1 Library · Old','url':'../../private/lm1-library/old.dmw.br'}]))
+            subprocess.run([sys.executable,str(ROOT/'scripts/lm1_library.py'),str(lib),'--out',str(out),
+                            '--collections',str(collections),'--url-base','../private/lm1-library/','--quality','1'],
                            cwd=ROOT,check=True,stdout=subprocess.DEVNULL)
             entries=json.loads(collections.read_text())
             self.assertEqual([e['label'] for e in entries],['Supplied LM-1 banks','LM-1 Library · Acoustic Piano','LM-1 Library · String Pad'])
             self.assertEqual(sorted(f.name for f in out.iterdir()),['acoustic-piano.dmw','acoustic-piano.dmw.br','string-pad.dmw','string-pad.dmw.br'])
             entry=entries[1]
-            self.assertEqual(entry['url'],'../private/korg/acoustic-piano.dmw.br')
+            self.assertEqual(entry['url'],'../private/lm1-library/acoustic-piano.dmw.br')
             pack=Pack.read(out/'acoustic-piano.dmw')
             self.assertEqual(entry['size'],(out/'acoustic-piano.dmw').stat().st_size)
             self.assertEqual(entry['compressed'],(out/'acoustic-piano.dmw.br').stat().st_size)

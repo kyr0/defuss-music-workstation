@@ -4,6 +4,7 @@ import math
 import numpy as np
 from pack import Pack, zone
 from banks import encoded
+from libre_programs import PROGRAMS, combinations, drum_kit
 from libre_timbres import LOOP_ROOTS, fill, limit, taper, zones_of
 
 RATE=31250
@@ -84,21 +85,25 @@ def main():
             zs.append(zone(s,root,lo,hi,tune=1200*math.log2(f/(12*RATE/period)),loopStart=0,loopEnd=period))
         bank.sound(k,name,zs)
     fill(bank,RATE,quantize)
-    program_list=[program('Hammer 8ft'),program('House 16ft',octave=-1),program('Velvet EP',1),
+    program_list=[program('Hammer 8ft'),program('House 16ft',octave=-1),program('Velvet EP',1,decay=82,sustain=15,release=36),
                   program('Reed Wheel',5,sustain=99),program('Long Bow',31,attack=43,release=62),
-                  program('CopperBass',16,release=15),program('Air Column',28),program('Afterglow',30,attack=37,second=31),
+                  program('CopperBass',16,release=15),program('Air Column',28,second=54),program('Afterglow',30,attack=37,second=31),
                   program('Twin Saw',91,second=91),program('Sine Bell',99,decay=58,sustain=5)]
     import base64
     drum=bytearray(base64.b64decode(program('Studio Kit')))
     drum[10]=2; program_list.append(encoded(drum))
+    program_list+=PROGRAMS+[drum_kit('Kit 31-60',1),drum_kit('Kit 61-89',2)]
     g=bytearray(861)
-    for i in range(30):g[21+i*7:21+i*7+3]=bytes([i+1,36+i,5])
+    for n in range(89):  # three kits of 30 drum sounds from C2 up
+        o=21+n//30*210+n%30*7;g[o:o+3]=bytes([n+1,36+n%30,5])
     comb=bytearray(124);comb[:10]=b'Keys + Air';comb[10]=1;comb[11:36]=base64.b64decode(program_list[0])[38:63]
     for i in range(8):
         o=36+i*11
         comb[o:o+11]=bytes([0 if i==0 else 4,90 if i==0 else 38,0,0,5,127,0,127,1,15,0 if i<2 else 16])
+    slot={base64.b64decode(p)[:10].decode().strip():i for i,p in enumerate(program_list)}
+    if len(program_list)!=100 or len(slot)!=100:raise ValueError(f'{len(program_list)} programs, {len(slot)} names')
     bank.meta['banks']=[dict(id='studio',model='lm1',label='Libre Studio',programs=program_list,
-                              combis=[encoded(comb)],globalData=encoded(g),sources=['procedural'])]
+                              combis=[encoded(comb)]+combinations(slot),globalData=encoded(g),sources=['procedural'])]
     bank.write(ROOT/'assets/libre.dmw')
 
 if __name__=='__main__':main()

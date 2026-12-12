@@ -52,7 +52,7 @@ const soundKeys = () => Object.keys(pack?.meta.soundNames ?? {});
 
 function names(mode: Mode): string[] {
   const b = bank();
-  if (mode === 'program') return b?.programs.map((s) => nameOf(s) || '(empty)') ?? [];
+  if (mode === 'program') return b?.programs.slice(0, b.listed).map((s) => nameOf(s) || '(empty)') ?? [];
   if (mode === 'combi') return b?.combis.map((s) => nameOf(s) || '(empty)') ?? [];
   if (mode === 'song') return b?.sequence ? Array.from({ length: 10 }, (_, i) => readSong(b, i, 48000).name || 'Song ' + i) : [];
   if (mode === 'sound') return soundKeys().map((k) => pack!.meta.soundNames[k]!);

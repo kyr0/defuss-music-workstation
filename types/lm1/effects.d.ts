@@ -27,6 +27,7 @@ declare class Unit {
     /** The raw delay-line output, before the EQ: the other channel's cross feedback. */
     echo: number;
     phase: number;
+    phase2: number;
     speed: number;
     smooth: number;
     low: number;

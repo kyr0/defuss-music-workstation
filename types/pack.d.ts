@@ -28,6 +28,9 @@ export interface Bank {
     sources: string[];
     globalData?: string;
     sequence?: string;
+    /** How many of the programs a panel offers; the ones after them only sound inside combinations. All when absent.
+     * VERIFIED: a combination resolves its programs in one bank, so a program that repeats another bank's stays here. */
+    listed?: number;
 }
 export interface Manifest {
     version: number;

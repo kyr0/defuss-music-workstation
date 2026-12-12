@@ -1,6 +1,6 @@
 {
   "name": "defuss-music-workstation",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "LM-1 (Libertas Music 1): a sample-based workstation with a C/WebAssembly voice engine, a reader for the original hardware's program format and offline and AudioWorklet transports",
   "type": "module",
   "packageManager": "bun@1.4.3",
@@ -19,6 +19,10 @@
       "types": "./types/transport/live.d.ts",
       "import": "./dist/live.js"
     },
+    "./dap": {
+      "types": "./types/dap.d.ts",
+      "import": "./dist/dap.js"
+    },
     "./engines/*": "./engines/*",
     "./worklet": "./dist/worklet.js",
     "./assets/*": "./assets/*",
@@ -33,15 +37,18 @@
     "native",
     "scripts",
     "docs",
+    "!docs/lm1/assets/rendered",
     "integration",
     "LICENSE",
     "README.md",
     "ARCH.md",
     "THIRD_PARTY.md",
+    "PUBLIC_CARDS.md",
     "tsconfig.json",
     "vendor",
     "HANDOVER.md",
-    "VERIFICATION.md"
+    "VERIFICATION.md",
+    "!**/__pycache__"
   ],
   "scripts": {
     "build": "bun scripts/build.ts && node node_modules/typescript/bin/tsc -p tsconfig.json",
@@ -51,6 +58,7 @@
   },
   "devDependencies": {
     "defuss": "3.4.9",
+    "defuss-audio-processors": "0.2.1",
     "defuss-brotli": "0.4.0",
     "defuss-morph": "0.3.1",
     "defuss-query": "0.2.1",

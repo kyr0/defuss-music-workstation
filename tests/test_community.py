@@ -8,7 +8,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from community import RATE, band_limit, key_of, midi, octave_shift, parse_sfz, pitch, shape  # noqa: E402
+from community import (RATE, band_limit, cut_attack, key_of, key_ranges, loudness, midi, octave_shift, parse_sfz, pitch,  # noqa: E402
+                       shape)
 from community_catalog import SLOTS, SOURCES  # noqa: E402
 
 
@@ -71,11 +72,36 @@ class Signals(unittest.TestCase):
         self.assertEqual(rate, 8000)
         self.assertTrue(0 < params['loopStart'] < params['loopEnd'] <= len(x))
 
+    def test_a_slot_can_require_a_storage_rate(self):
+        # Human request (2026-12-13): the rendered programs heard crackling are stored at 32 kHz whatever their content.
+        x, rate, params = shape(tone(110.0, 2.0), dict(kind='loop', rate=32000), 110.0, 40)
+        self.assertEqual(rate, 32000)
+        self.assertTrue(0 < params['loopStart'] < params['loopEnd'] <= len(x))
+
+
+class Levels(unittest.TestCase):
+    def test_a_full_scale_sine_at_997_hz_measures_minus_3_lufs(self):
+        # ITU-R BS.1770-4: a 0 dBFS, 997 Hz sine in one channel reads -3.01 LKFS.
+        self.assertAlmostEqual(loudness(tone(997.0, 1.0, 1), RATE, {}, 0), -3.01, delta=.05)
+
+    def test_loudness_reads_a_short_loop_as_held(self):
+        x = tone(1000.0, .05)
+        self.assertAlmostEqual(loudness(x, RATE, dict(loopStart=32 * 10, loopEnd=32 * 40), 0), loudness(tone(1000.0, 1.0), RATE, {}, 0), delta=.1)
+
+    def test_a_slow_intro_is_cut(self):
+        x = tone(440.0, 2.0) * np.minimum(np.arange(2 * RATE) / RATE, 1)  # one second of fade-in
+        y = cut_attack(x, RATE)
+        self.assertAlmostEqual((len(x) - len(y)) / RATE, .25, delta=.03)
+
+    def test_a_wide_slot_gives_each_octave_above_its_last_recording_its_own_zone(self):
+        self.assertEqual(key_ranges([39], True), [[(0, 51, 12), (52, 63, 24), (64, 75, 36), (76, 87, 48), (88, 127, 88)]])
+        self.assertEqual(key_ranges([36, 60]), [[(0, 48, 12)], [(49, 72, 12), (73, 127, 67)]])
+
 
 class Catalog(unittest.TestCase):
     def test_every_slot_names_a_known_source_or_is_generated(self):
         keys = [s['id'] for s in SLOTS]
-        self.assertEqual(sorted(str(k) for k in keys), sorted([str(i) for i in range(100)] + [f'drum:{i}' for i in range(1, 45)]))
+        self.assertEqual(sorted(str(k) for k in keys), sorted([str(i) for i in range(146)] + [f'drum:{i}' for i in range(1, 90)]))
         for s in SLOTS:
             if not s.get('gen') and 'alias' not in s: self.assertIn(s['src'], SOURCES, s['id'])
         self.assertTrue(all(src['license'] in ('CC0-1.0', 'MIT') for src in SOURCES.values()))

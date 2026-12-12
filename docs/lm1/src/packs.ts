@@ -52,12 +52,18 @@ export async function collectionPack(c: Collection, progress: (p: Progress) => v
   return { buffer: layerPatches(base.buffer, patches.buffer), cached: base.cached && patches.cached, stored: base.stored && patches.stored };
 }
 
-/** The private collections of a full handoff, then the public ones the build lists, each label once. */
+/**
+ * The collections the build lists, which the published site offers. With `?private` in the page address a full
+ * handoff's private collections come first, each label once. Why not always merge them: the human asked that a local
+ * page offer exactly what the published site offers (2026-12-13), and the private ones replaced its Libre Studio.
+ */
 export async function collectionList(): Promise<Collection[]> {
-  const local = await fetch('../../private/collections.json');
-  if (!local.ok && local.status !== 404) throw Error('Collection directory returned ' + local.status);
   const pub = await fetch('assets/collections.json');
   if (!pub.ok) throw Error('Collection directory returned ' + pub.status);
-  const own: Collection[] = local.ok ? await local.json() : [], shared: Collection[] = await pub.json();
+  const shared: Collection[] = await pub.json();
+  if (!new URLSearchParams(location.search).has('private')) return shared;
+  const local = await fetch('../../private/collections.json');
+  if (!local.ok && local.status !== 404) throw Error('Collection directory returned ' + local.status);
+  const own: Collection[] = local.ok ? await local.json() : [];
   return [...own, ...shared.filter(c => !own.some(o => o.label === c.label))];
 }

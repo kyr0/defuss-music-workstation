@@ -137,7 +137,7 @@ test('native LM-1 single and bank dump bytes round-trip through the seven-bit wi
    assert.deepEqual(Uint8Array.from(raw),bytes((kind==='program'?b.programs:b.combis)[0]));
  }
  const bank={...b,programs:Array(50).fill(b.programs[0])};assert.equal(encodeLM1Dump(bank,'program')[5],2);
- assert.throws(()=>encodeLM1Dump(b,'program'));assert.throws(()=>encodeLM1Dump({...b,model:'i3'},'program',0));
+ assert.throws(()=>encodeLM1Dump({...b,programs:b.programs.slice(0,11)},'program'));assert.throws(()=>encodeLM1Dump({...b,model:'i3'},'program',0));
 });
 test('PCM-free overlay preserves sample bytes and replaces bank IDs',async()=>{
  const {layerPatches}=await import('../dist/index.js');
@@ -243,10 +243,10 @@ const community=(()=>{let cached;return ()=>cached??=(()=>{
   const file=mkdtempSync(process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:os').tmpdir(),'community-'))+'/community.dmw';writeFileSync(file,raw);
   return {entry,raw,file,manifest:JSON.parse(readFileSync(assets+'community/manifest.json','utf8')),
     license:readFileSync(assets+'community/LICENSE.md','utf8')};})();})();
-test('Community samples fill all 100 multisounds and 44 drum sounds, each source named with its license',()=>{
+test('Community samples fill all 146 multisounds and 89 drum sounds, each source named with its license',()=>{
   const {entry,raw,manifest,license}=community(),{createHash}=process.getBuiltinModule('node:crypto');
   assert.equal(createHash('sha256').update(raw).digest('hex'),entry.sha256);assert.equal(raw.length,entry.size);
-  const keys=[...Array.from({length:100},(_,i)=>String(i)),...Array.from({length:44},(_,i)=>'drum:'+(i+1))];
+  const keys=[...Array.from({length:146},(_,i)=>String(i)),...Array.from({length:89},(_,i)=>'drum:'+(i+1))];
   assert.deepEqual(Object.keys(readPack(Uint8Array.from(raw).buffer).meta.sounds).sort(),keys.toSorted());
   assert.deepEqual(manifest.slots.map(s=>String(s.slot)).sort(),keys.toSorted());
   for(const [key,src] of Object.entries(manifest.sources)){
@@ -270,20 +270,137 @@ test('every Community sound plays at keys 36, 60 and 84, and its loops hold noth
   const report=JSON.parse(execFileSync(process.execPath,[new URL('../scripts/alias-check.mjs',import.meta.url).pathname,file,'--limit','-60'],{encoding:'utf8'}));
   assert.equal(report.over,0,JSON.stringify(report.worst));
 });
+test('every Community sound is a preset: one program per multisound in banks of 100, and kits for all 89 drum sounds',()=>{
+  // Human decision (2026-12-13): one preset per sound, so PROG UP and DOWN reach every Community sound.
+  const {file}=community(),d=open(file),banks=d.pack.meta.banks.filter(b=>b.id.startsWith('community-'));
+  const programs=banks.flatMap(b=>b.programs.map((p,slot)=>({bank:b,slot,raw:Buffer.from(p,'base64')})));
+  assert.ok(banks.length&&banks.every(b=>b.programs.length<=100));
+  assert.deepEqual(programs.filter(p=>p.raw[10]!==2).map(p=>p.raw[12]),Array.from({length:146},(_,i)=>i));
+  const drums=programs.filter(p=>p.raw[10]===2).flatMap(p=>{const g=Buffer.from(p.bank.globalData,'base64'),at=21+(p.raw[12]%4)*210;
+    return Array.from({length:30},(_,i)=>g[at+i*7]).filter(Boolean);});
+  assert.deepEqual(drums.toSorted((a,b)=>a-b),Array.from({length:89},(_,i)=>i+1));
+  for(const p of programs){
+    select(d,p.bank.id,'program',p.slot);d.rack.bypass=true;
+    const {left}=renderEvents(d,[{frame:0,data:[144,60,100]},{frame:9600,data:[128,60,0]}],9600);
+    assert.ok(left.some(v=>Math.abs(v)>1e-3),`${p.bank.label} ${p.slot} is silent`);
+  }
+});
+test('the Community sounds reported as twins differ, and the sustained ones play as loud as the rest from C3 to C5',()=>{
+  // Human report (2026-12-14): each of these pairs sounded the same (their outputs correlated at 0.98 to 1.00), and flute
+  // to ocarina and violins to oboe were far too quiet: middle C of the flute lay 13 dB under the median instrument.
+  const {file}=community(),d=open(file),R=d.rate,preset=n=>d.selectProgram(n<100?'community-a':'community-b',n%100);
+  const play=(n,key)=>{preset(n);const a=new Float32Array(R/2),b=a.slice();d.noteOn(key,100);d.render(a,b);return [a,b];};
+  for(const [a,b] of [[15,16],[42,43],[46,47],[48,49],[61,62],[67,68],[41,143],[41,145],[143,145],[139,140],[139,141],[140,141]]){
+    d.setCompensation(false);const [x]=play(a,60),[y]=play(b,60);let xy=0,xx=0,yy=0;
+    for(let i=0;i<x.length;i++){xy+=x[i]*y[i];xx+=x[i]*x[i];yy+=y[i]*y[i];}
+    assert.ok(Math.abs(xy)/Math.sqrt(xx*yy)<.9,`sounds ${a} and ${b} are the same: ${xy/Math.sqrt(xx*yy)}`);
+  }
+  d.setCompensation(true);
+  for(const n of [26,27,28,31,32,33,34,35,36,37,38,114,115])for(const key of [48,60,72]){
+    const lufs=momentaryLoudness(play(n,key),R);assert.ok(lufs>-23,`sound ${n} at key ${key}: ${lufs.toFixed(1)} LUFS`);
+  }
+});
+test('Libre Studio holds 100 differently named programs, three kits for all 89 drum sounds and 25 combinations, all audible',()=>{
+  // Human request (2026-12-14): a big, genuinely new bank in place of 11 programs and one combination.
+  const d=open('assets/libre.dmw'),[b]=d.pack.meta.banks,R=d.rate,name=p=>Buffer.from(p,'base64').subarray(0,10).toString();
+  assert.equal(new Set(b.programs.map(name)).size,100);assert.equal(new Set(b.combis.map(name)).size,25);
+  const g=Buffer.from(b.globalData,'base64'),kits=b.programs.map(p=>Buffer.from(p,'base64')).filter(r=>r[10]===2).map(r=>r[12]);
+  assert.deepEqual(kits.flatMap(k=>Array.from({length:30},(_,i)=>g[21+k*210+i*7])).filter(Boolean),Array.from({length:89},(_,i)=>i+1));
+  d.setCompensation(true);
+  for(const [mode,list] of [['program',b.programs],['combi',b.combis]])for(let i=0;i<list.length;i++){
+    if(mode==='combi')d.selectCombi(b.id,i);else d.selectProgram(b.id,i);
+    const l=new Float32Array(R/2),r=l.slice();for(const k of [52,60,64])d.noteOn(k,100);d.render(l,r);
+    assert.equal(d.lastMissingSound,'');const lufs=momentaryLoudness([l,r],R);assert.ok(lufs>-30&&l.every(Number.isFinite),`${mode} ${i} ${name(list[i])}: ${lufs} LUFS`);
+  }
+});
 test('pitched Community sounds play the key they are struck on',()=>{
   // YIN on the engine's output (de Cheveigne and Kawahara 2002); slots of harmonic instruments, octave folded only for
-  // the organs, whose 16-foot registration sounds below the key by design.
+  // the organs, whose 16-foot registration or full stops sound off the key by design.
   const {file}=community(),d=open(file),R=d.rate;
   const yin=x=>{const maxlag=Math.floor(R/25),W=x.length-maxlag,c=new Float64Array(maxlag);let cum=0;c[0]=1;
     for(let t=1;t<maxlag;t++){let s=0;for(let j=0;j<W;j+=2){const v=x[j]-x[j+t];s+=v*v;}cum+=s;c[t]=s*t/(cum||1);}
     let t=Math.floor(R/4000);while(t<maxlag-1&&c[t]>=.15)t++;if(t>=maxlag-1)return null;
     while(t+1<maxlag-1&&c[t+1]<c[t])t++;const a=c[t-1],b=c[t],e=c[t+1];return R/(t+(a-2*b+e?.5*(a-e)/(a-2*b+e):0));};
-  for(const key of ['0','1','2','4','5','6','8','9','11','12','13','17','26','31','32','33','34','35','36','37','38','69'])
+  for(const key of ['0','1','2','4','5','6','8','9','11','12','13','17','26','31','32','33','34','35','36','37','38','69',
+    '100','102','103','104','108','109','115'])
     for(const note of [48,60,72]){
       select(d,undefined,'sound',key);d.rack.bypass=true;
       const {left}=renderEvents(d,[{frame:0,data:[144,note,100]},{frame:R,data:[128,note,0]}],R);
       const f=yin(left.subarray(Math.round(R*.15),Math.round(R*.15)+Math.floor(R/25)+4096));assert.ok(f,`no pitch in ${key} at ${note}`);
-      let cents=1200*Math.log2(f/(440*2**((note-69)/12)));if(['5','6'].includes(key))cents-=1200*Math.round(cents/1200);
+      let cents=1200*Math.log2(f/(440*2**((note-69)/12)));if(['5','6','102','103'].includes(key))cents-=1200*Math.round(cents/1200);
       assert.ok(Math.abs(cents)<=30,`sound ${key} at ${note}: ${cents.toFixed(0)} cents`);
     }
+});
+
+// The rendered collections (scripts/rendered.py): programs and combinations of the supplied banks, rendered over Libre
+// Studio PCM, published on GitHub Pages, which refuses files over 100 MB and sites over 1 GB.
+test('every published pack stays under GitHub limits, and the rendered collections are listed with a start program',()=>{
+  const {readFileSync,statSync}=process.getBuiltinModule('node:fs'),assets=new URL('../docs/lm1/assets/',import.meta.url).pathname;
+  const listing=JSON.parse(readFileSync(assets+'collections.json','utf8')),rendered=listing.filter(c=>c.url.startsWith('assets/rendered/'));
+  // Human decision (2026-12-14): repeats go, and with them the General MIDI collection, whose sounds were all in others.
+  assert.equal(rendered.length,9);
+  let total=0;
+  for(const c of listing){const size=statSync(assets+c.url.replace(/^assets\//,'')).size;assert.equal(size,c.compressed,c.label);assert.ok(size<100e6,c.label);total+=size;}
+  assert.ok(total<1e9,`${total} bytes`);
+  for(const c of rendered)assert.ok(typeof c.bank==='string'&&c.program===0,c.label);
+  // VERIFIED defect (2026-12-13): a reused pack kept its listing's old title after the collections were renamed.
+  const index=JSON.parse(readFileSync(assets+'rendered/index.json','utf8'));
+  assert.deepEqual(rendered.map(c=>[c.label,c.bank,c.program]),index.map(e=>[e.label,e.bank,e.program]));
+});
+test('every program and combination of a rendered collection plays, and no loop folds back above 24 kHz',()=>{
+  const {readFileSync,writeFileSync,mkdtempSync}=process.getBuiltinModule('node:fs'),{brotliDecompressSync}=process.getBuiltinModule('node:zlib');
+  const assets=new URL('../docs/lm1/assets/',import.meta.url).pathname,listing=JSON.parse(readFileSync(assets+'collections.json','utf8'));
+  // This pack has combinations, some of them on programs the panel does not list.
+  const gm=listing.find(c=>c.label==='Libre Studio GM');
+  const file=mkdtempSync(process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:os').tmpdir(),'rendered-'))+'/pack.dmw';
+  writeFileSync(file,brotliDecompressSync(readFileSync(assets+gm.url.replace(/^assets\//,''))));
+  const d=open(file);
+  for(const bank of d.pack.meta.banks)for(const [mode,records] of [['program',bank.programs],['combi',bank.combis]])
+    for(let slot=0;slot<records.length;slot++){
+      select(d,bank.id,mode,slot);d.rack.bypass=true;d.lastMissingSound='';
+      const {left}=renderEvents(d,[{frame:0,data:[144,60,100]}],4800);
+      let peak=0;for(const v of left){assert.ok(Number.isFinite(v));peak=Math.max(peak,Math.abs(v));}
+      assert.ok(peak>1e-4&&!d.lastMissingSound,`${bank.label} ${mode} ${slot} ${nameOf(records[slot])}`);
+    }
+  const report=JSON.parse(execFileSync(process.execPath,[new URL('../scripts/alias-check.mjs',import.meta.url).pathname,file,'--limit','-60'],{encoding:'utf8'}));
+  assert.equal(report.over,0,JSON.stringify(report.worst));
+});
+
+// VERIFIED defect (human report 2026-12-13): programs with a release of 0 to 2 (A.Bass, Slap Bass, Organ 1 and 23 more
+// across the rendered collections) clicked on every note-off and when playing fast; the engine cut the note in one sample.
+test('a release of 0 still fades a note over a few milliseconds instead of cutting it',()=>{
+  const d=open('assets/libre.dmw'),bank=d.pack.meta.banks[0],R=d.rate;
+  const raw=Buffer.from(bank.programs[3],'base64');raw[98]=0;bank.programs[3]=raw.toString('base64');  // Reed Wheel, sustained
+  select(d,bank.id,'program',3);d.rack.bypass=true;
+  const off=Math.round(R*.5),{left}=renderEvents(d,[{frame:0,data:[144,48,100]},{frame:off,data:[128,48,0]}],R);
+  const rms=(a,b)=>Math.sqrt(left.subarray(a,b).reduce((s,v)=>s+v*v,0)/(b-a)),at=off+d.latency,ms=R/1000;
+  assert.ok(rms(at-ms,at)>.01);
+  assert.ok(rms(at,at+ms)>.3*rms(at-ms,at),`the first millisecond after note-off kept ${(rms(at,at+ms)/rms(at-ms,at)).toFixed(2)}`);
+  assert.ok(rms(at+10*ms,at+11*ms)<.01*rms(at-ms,at),'the note still sounds 10 ms after its release');
+});
+// VERIFIED defect (human report 2026-12-13): switching presets while a sound plays crackled; selection cut the voices
+// and the effects in one sample.
+test('switching programs while a note sounds joins the output without a step',()=>{
+  const d=open('assets/libre.dmw'),bank=d.pack.meta.banks[0],R=d.rate,ev=[{frame:0,data:[144,36,127]}];
+  select(d,bank.id,'program',3);const {left:plain}=renderEvents(d,ev,R);
+  // The output lags the engine by the limiter's look-ahead; the switch is placed where the output is near a peak.
+  const L=d.latency;let at=Math.round(R*.5);for(let i=at;i<at+R/50;i++)if(Math.abs(plain[i+L])>Math.abs(plain[at+L]))at=i;
+  select(d,bank.id,'program',3);const {left}=renderEvents(d,[...ev,{frame:at,data:[192,0,0]}],R);
+  const step=(a,b)=>{let m=0;for(let i=a+1;i<b;i++)m=Math.max(m,Math.abs(left[i]-left[i-1]));return m;};
+  const steady=step(at+L-R/20,at+L-1),joined=step(at+L-1,at+L+R/50);
+  assert.ok(Math.abs(plain[at+L])>.05,'the switch lands near a peak of the waveform');
+  assert.ok(joined<=1.5*steady,`largest step after the switch ${joined.toFixed(4)}, while sounding ${steady.toFixed(4)}`);
+});
+// VERIFIED defect (human report 2026-12-13, Tartarus and other Symphonic ensemble programs crackled "in the middle"): the
+// ensemble's second tap followed 1.61 times a phase that wraps every 1.39 s, so its delay jumped by about 4 ms there.
+test('the Symphonic ensemble modulates its delays without a jump when its LFO wraps',()=>{
+  const R=48000,raw=new Uint8Array(143);raw.set([23,0x21,99,99,0,0,0,0,31],38);
+  const rack=new EffectRack(effects(raw,38),R),buses=[0,1,2,3].map(()=>new Float32Array(256)),out=[];
+  for(let n=0;n<R*3;n+=256){
+    for(let j=0;j<256;j++){const v=.5*Math.sin(2*Math.PI*220*(n+j)/R);buses[0][j]=buses[1][j]=v;buses[2][j]=buses[3][j]=0;}
+    rack.process(buses,256);out.push(...buses[0]);
+  }
+  const step=(a,b)=>{let m=0;for(let i=a+1;i<b;i++)m=Math.max(m,Math.abs(out[i]-out[i-1]));return m;};
+  const steady=step(R*.2,R*1.3),wrap=step(R*1.3,R*1.5);
+  assert.ok(wrap<=1.2*steady,`largest step around the wrap ${wrap.toFixed(4)}, otherwise ${steady.toFixed(4)}`);
 });

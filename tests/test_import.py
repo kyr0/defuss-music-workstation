@@ -3,7 +3,7 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 from pack import Pack
 from banks import decode_message, messages
-from i3 import wave_map
+from classics_waves import wave_map
 from wav_import import wav, import_wavs
 from sources import members
 

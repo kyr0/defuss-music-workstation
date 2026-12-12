@@ -11,11 +11,13 @@ Why roots come from note names checked by measurement rather than from either al
 jumped octaves within one instrument, and VCSL names middle C as C4 for its piano but C3 for its vibraphone.
 Usage: uv run --group community python scripts/community.py
 """
-import argparse, hashlib, io, json, math, re, tarfile, urllib.parse, urllib.request
+import argparse, base64, hashlib, io, json, math, re, tarfile, urllib.parse, urllib.request
 from pathlib import Path
 import numpy as np
 from scipy.signal import lfilter, resample_poly
 from pack import Pack, zone
+from banks import encoded
+from libre_bank import program
 from libre_timbres import LOOP_ROOTS, limit, taper, zones_of
 from community_catalog import SOURCES, SLOTS
 
@@ -183,6 +185,35 @@ def trim(x, sec, rate, fade=.02):
     return x
 
 
+def cut_attack(x, rate):
+    """A bowed or blown take from where it first reaches a quarter of its loudest 10 ms, after a 10 ms fade-in: played two
+    octaves down, a flute that took 340 ms to speak was still silent after a second."""
+    w = int(.01 * rate); n = len(x) // w
+    level = np.sqrt(np.mean(x[:n * w].reshape(n, w) ** 2, axis=1))
+    x = x[max(0, int(np.argmax(level > level.max() / 4)) - 1) * w:].copy()
+    x[:w] *= np.linspace(0, 1, w)
+    return x
+
+
+def loudness(y, rate, params, semitones):
+    """The loudness in LUFS (ITU-R BS.1770, as src/loudness.ts) of a zone's first half second played `semitones` from its
+    root: the loudest 400 ms, which is what the page's gain compensation measures."""
+    fs = rate * 2 ** (semitones / 12); n = int(.5 * fs)
+    if 'loopEnd' in params and len(y) < n + 1:
+        period = y[params['loopStart']:params['loopEnd']]
+        y = np.concatenate([y[:params['loopEnd']], np.tile(period, n // len(period) + 1)])
+    y = y[:n]
+    k, q = math.tan(math.pi * 1681.974450955533 / fs), .7071752369554196
+    vh = 10 ** (3.999843853973347 / 20); vb, a0 = vh ** .4996667741545416, 1 + k / q + k * k
+    y = lfilter([(vh + vb * k / q + k * k) / a0, 2 * (k * k - vh) / a0, (vh - vb * k / q + k * k) / a0],
+                [1, 2 * (k * k - 1) / a0, (1 - k / q + k * k) / a0], y)
+    k, q = math.tan(math.pi * 38.13547087602444 / fs), .5003270373238773; a0 = 1 + k / q + k * k
+    y = lfilter([1, -2, 1], [1, 2 * (k * k - 1) / a0, (1 - k / q + k * k) / a0], y)
+    w = int(.4 * fs)
+    power = np.convolve(y ** 2, np.ones(w) / w, 'valid')[::max(1, int(.1 * fs))] if len(y) >= w else [np.sum(y ** 2) / w]
+    return -.691 + 10 * math.log10(max(float(np.max(power)), 1e-12))
+
+
 def band_limit(x, top):
     """Zero-phase FFT low-pass: unity up to a quarter octave below `top`, a cos² fade to nothing at `top`."""
     n = 1 << int(np.ceil(np.log2(2 * len(x))))
@@ -194,13 +225,14 @@ def band_limit(x, top):
 def shape(x, slot, f0, span):
     """One zone's sample from a take at RATE: band-limited for `span` semitones above its root, stored at the lowest of
     8, 16 and 32 kHz that holds what remains, then trimmed, or looped when the note sustains. Returns (pcm, rate, params)."""
-    top = limit(span, RATE)
-    rate = next(r for r in (8000, 16000, RATE) if .46 * r >= top)
+    top = min(limit(span, RATE), slot.get('top', RATE))  # `top`: the take holds nothing audible above it
+    # `rate`: the lowest storage rate allowed; linear interpolation mirrors content near a low rate's Nyquist into the audible range.
+    rate = next(r for r in (8000, 16000, RATE) if .46 * r >= top and r >= slot.get('rate', 0))
     x = band_limit(x, top)
     if rate < RATE: x = resample_poly(x, 1, RATE // rate)
     if slot['kind'] == 'loop' or slot.get('loop_hit'):
         x = trim(x, 6.0, rate, fade=.005)
-        x, s, e = loop(x, f0 if slot['kind'] == 'loop' else None, rate, at=.45 if slot['kind'] == 'loop' else .6,
+        x, s, e = loop(x, f0 if slot['kind'] == 'loop' else None, rate, at=slot.get('at', .45 if slot['kind'] == 'loop' else .6),
                        length=.5 if slot['kind'] == 'loop' else .8)
         return x, rate, dict(loopStart=s, loopEnd=e)
     return trim(x, slot.get('sec', 2.0), rate), rate, {}
@@ -241,14 +273,17 @@ def cycle_zones(wave, fixed):
     return out
 
 
-def key_ranges(roots):
+def key_ranges(roots, wide=False):
     """Per sorted root, its (lowest key, highest key, semitones above the root) zones: neighbours meet halfway. The top
-    zone reaches one octave up; the keys above it get a second, darker zone, which shape() stores at a lower rate."""
+    zone reaches one octave up; the keys above it get a second, darker zone, which shape() stores at a lower rate. With
+    `wide` the next three octaves get a zone each: VERIFIED: a bass recorded up to D#2 was filtered for key 127 from E3
+    on, which left every bass the same dull tone there, 12 dB under its low notes (human report, 2026-12-14)."""
     out = []
     for j, root in enumerate(roots):
         lo = 0 if j == 0 else (roots[j - 1] + root) // 2 + 1
         hi = 127 if j == len(roots) - 1 else (root + roots[j + 1]) // 2
-        out.append([(lo, root + 12, 12), (root + 13, 127, 127 - root)] if hi - root > 12 else [(lo, hi, hi - root)])
+        tops = [t for t in (root + 12, *((root + 24, root + 36, root + 48) if wide else ())) if t < hi] + [hi]
+        out.append([(a, b, b - root) for a, b in zip([lo] + [t + 1 for t in tops], tops)])
     return out
 
 
@@ -262,6 +297,54 @@ def spread(items, n):
 def pcm(x): return np.round(np.clip(x, -1, 1) * 32767).astype('<i2').tobytes()
 
 
+# Abbreviations for the 10-character program name field, applied to the longest word first until a name fits.
+SHORT = {'electric': 'E.', 'piano': 'Pno', 'guitar': 'Gtr', 'organ': 'Org', 'pizzicato': 'Pizz', 'double': 'Dbl',
+         'percussive': 'Perc', 'bright': 'Brt', 'steel': 'Stl', 'finger': 'Fngr', 'round': 'Rnd', 'vibraphone': 'Vibes',
+         'glockenspiel': 'Glock', 'tubular': 'Tub', 'recorder': 'Rec', 'vocal': 'Vox', 'ensemble': 'Ens', 'violin': 'Vln',
+         'section': 'Sect', 'french': 'Fr.', 'tenor': 'Ten', 'saxophone': 'Sax', 'trumpet': 'Tpt', 'harmon': 'Harm',
+         'rhythm': 'Rhy', 'pulse': 'Pls', 'ratchet': 'Rtch', 'woodblock': 'WoodBlk', 'crank': 'Crnk', 'water': 'Wtr', 'strumstick': 'Strum',
+         'pluck': 'Plk', 'strike': 'Strk', 'distorted': 'Dist', 'slapped': 'Slap', 'psaltery': 'Psalt', 'clavinet': 'Clav',
+         'bit-reduced': 'Bit', 'quarter': 'Qtr', 'narrow': 'Nrw', 'overtone': 'Ovtn', 'blended': 'Blend',
+         'renaissance': 'Ren.', 'driven': 'Drv', 'concert': 'Conc', 'outrigger': 'Outr', 'medium': 'Med',
+         'metallic': 'Metal', 'undamped': 'Open', 'wooden': 'Wood', 'large': 'Lg', 'drum': 'Dr', 'muted': 'Mute',
+         'small': 'Sm', 'fixed': 'Fx', 'harpsichord': 'Harpsi', 'wave': 'Wv', 'vibes': 'Vib', 'bass': 'Bs', 'choir': 'Ch',
+         'voice': 'Voc', 'kalimba': 'Kalmb', 'anvil': 'Anvl', 'soft': 'Sft', 'hard': 'Hrd', 'quiet': 'Qt', 'full': 'Fl',
+         'plain': 'Pln', 'picked': 'Pk', 'high': 'Hi', 'low': 'Lo', 'marimba': 'Marim', 'nylon': 'Nyl', 'pipe': 'Pp'}
+
+
+def short_name(name, width=10):
+    """A sound's name in the program record's 10 ASCII characters; the MULTI page shows the full name."""
+    words = [w[:1].upper() + w[1:] for w in name.replace(' (generated)', '').replace(',', '').split()]
+    while len(' '.join(words)) > width:
+        shorter = [i for i, w in enumerate(words) if SHORT.get(w.lower(), w) != w]
+        if not shorter: break
+        i = max(shorter, key=lambda i: len(words[i])); words[i] = SHORT[words[i].lower()]
+    text = ' '.join(words)
+    return (text if len(text) <= width else ''.join(words))[:width]
+
+
+def sound_banks(names, drums, global_data):
+    """Programs that make every Community sound a preset (human decision 2026-12-13: one per sound). Bank A plays
+    multisounds 0 to 99 as programs 00 to 99, bank B multisounds 100 and up, then one drum kit per 30 drum sounds.
+    Why banks of 100: the panel numbers programs with two digits like the original, so a longer bank would need
+    three-digit entry on the display. Each program is Libre Studio's plain single-oscillator program, hall included."""
+    g = bytearray(base64.b64decode(global_data))
+    kits = []
+    for k in range(math.ceil(drums / 30)):
+        g[21 + k * 210:21 + (k + 1) * 210] = bytes(210)
+        for i, n in enumerate(range(30 * k + 1, min(drums, 30 * k + 30) + 1)):
+            g[21 + k * 210 + i * 7:21 + k * 210 + i * 7 + 3] = bytes([n, 36 + i, 5])
+        kit = bytearray(base64.b64decode(program(f'Kit {30 * k + 1:02d}-{min(drums, 30 * k + 30):02d}', osc=k)))
+        kit[10] = 2
+        kits.append(encoded(kit))
+    melodic = [program(short_name(names[i]), osc=i) for i in range(len(names))]
+    rest = melodic[100:] + kits
+    if len(rest) > 100: raise ValueError(f'{len(rest)} programs do not fit bank B')
+    bank = lambda key, programs: dict(id='community-' + key, model='lm1', label='Community sounds ' + key.upper(),
+                                      programs=programs, combis=[], globalData=encoded(g), sources=['community'])
+    return [bank('a', melodic[:100]), bank('b', rest)]
+
+
 def build():
     libre = Pack.read(ROOT / 'assets/libre.dmw')
     pack = Pack('Community samples', 'CC0 recordings listed in docs/lm1/assets/community/LICENSE.md; generated slots MIT')
@@ -270,19 +353,29 @@ def build():
         s = SOURCES[key]
         if s['kind'] == 'github': return gh.setdefault(key, GitHub(s))
         return archives.setdefault(key, Archive(s))
-    def copy_libre(key, name):
-        zones = []
+    def generated(slot, name):
+        """A Libre Studio sound, retuned by `tune` cents, or a hard-synced saw that runs `sync` times per cycle. Why not
+        plain copies throughout: VERIFIED: Libre Studio's sync waves and its rhythm pulse, and its three vocal hits, lie
+        within 0.5 dB of each other, as near as the pairs the human heard as the same sound (2026-12-14)."""
+        key, zones = slot['id'], []
+        used.setdefault('libre', set()).add(str(key))
+        if slot.get('sync'):
+            for y, root, lo, hi, extra in cycle_zones(2 * (np.arange(2048) / 2048 * slot['sync'] % 1) - 1, False):
+                y = .7 * y / (np.max(np.abs(y)) or 1)
+                zones.append(zone(pack.sample(pcm(y), RATE), root, lo, hi, **extra))
+            pack.sound(key, name, zones)
+            return dict(slot=key, name=name, source='libre', files=[])
         for z in libre.meta['sounds'][str(key)]:
             s = libre.meta['samples'][z['sample']]
             data = bytes(libre.pcm[s['offset'] * 2:(s['offset'] + s['frames'] * s['channels']) * 2])
-            zones.append({**z, 'sample': pack.sample(data, s['rate'], s['channels'])})
+            tune = {'tune': z.get('tune', 0) + slot['tune']} if slot.get('tune') else {}
+            zones.append({**z, **tune, 'sample': pack.sample(data, s['rate'], s['channels'])})
         pack.sound(key, name, zones)
-        used.setdefault('libre', set()).add(str(key))
         return dict(slot=key, name=name, source='libre', files=[])
     for slot in SLOTS:
         key, name = slot['id'], slot.get('name')
         if slot.get('gen'):
-            manifest.append(copy_libre(key, name or libre.meta['soundNames'][str(key)])); continue
+            manifest.append(generated(slot, name or libre.meta['soundNames'][str(key)])); continue
         if 'alias' in slot:
             pack.sound(key, name, pack.meta['sounds'][str(slot['alias'])])
             manifest.append(dict(slot=key, name=name, source='alias', of=slot['alias'], files=[])); continue
@@ -355,28 +448,45 @@ def build():
                 # 30 cents. Bells, kalimbas and noisy attacks measure far off and keep the named note untuned.
                 if cents is not None and abs(cents) <= MAX_TRIM_CENTS: tune = -cents
                 elif pitched: warnings.append(f'{key} {Path(path).name}: measured {"nothing" if cents is None else f"{cents:+.0f} cents"}, kept the named note')
-                if slot.get('soften'):  # a rounder, duller finger bass: one-pole low-pass at 1.8 kHz
-                    a = math.exp(-2 * math.pi * 1800 / RATE); x = lfilter([1 - a], [1, -a], x)
-                takes.append((x, root, tune))
-            fixed = slot['kind'] == 'hit' or bool(slot.get('fixed'))
+                # A round bass: four one-pole low-passes at 600 Hz. VERIFIED: one at 1.8 kHz left it at a correlation of
+                # 0.98 to 1.00 with the bass it was made from, and the human heard no difference (2026-12-14).
+                for _ in range(4 if slot.get('soften') else 0):
+                    a = math.exp(-2 * math.pi * 600 / RATE); x = lfilter([1 - a], [1, -a], x)
+                if slot.get('even'): x = cut_attack(x, RATE)
+                if slot.get('damp'):  # a palm-muted string: `damp` is the added decay's time constant in seconds
+                    on = int(np.argmax(np.abs(x) > .1 * np.max(np.abs(x))))
+                    x = x * np.exp(-np.maximum(np.arange(len(x)) - on, 0) / (slot['damp'] * RATE))
+                if slot.get('drive'):  # an overdriven guitar from a clean take: tanh saturation; shape() band-limits it
+                    x = np.tanh(4 * x / (np.max(np.abs(x)) or 1))
+                takes.append((x, root, tune + slot.get('tune', 0)))  # `tune`: cents that set a twin apart from its neighbour
+            fixed = (slot['kind'] == 'hit' and not slot.get('pitched')) or bool(slot.get('fixed'))
             ranges = [(0, 127, 0)] if fixed else None
             spans = [(x, root, tune, lo, hi, span) for j, (x, root, tune) in enumerate(takes)
-                     for lo, hi, span in (ranges or key_ranges([r for _, r, _ in takes])[j])]
+                     for lo, hi, span in (ranges or key_ranges([r for _, r, _ in takes], slot.get('wide'))[j])]
             shaped = [(shape(x, slot, 440 * 2 ** ((root - tune / 100 - 69) / 12), span), root, tune, lo, hi)
                       for x, root, tune, lo, hi, span in spans]
             peak = max(np.max(np.abs(y)) for (y, _, _), *_ in shaped) or 1
-            for (y, rate, params), root, tune, lo, hi in shaped:
+            # `even`: every zone equally loud at its root (or its nearest key). VERIFIED: the takes' own levels left a flute's
+            # middle C 15 dB, and an alto recorder's 26 dB, under its loudest key; gain compensation matches only that
+            # key, so the human found flutes, brass and strings far too quiet (2026-12-14).
+            even = [10 ** (-loudness(.7 * y / (np.max(np.abs(y)) or 1), rate, params, min(max(root, lo), hi) - root) / 20)
+                    for (y, rate, params), root, tune, lo, hi in shaped] if slot.get('even') else None
+            for j, ((y, rate, params), root, tune, lo, hi) in enumerate(shaped):
                 # Each sample uses the full 16-bit range; the zone gain restores its level within the slot, so a
                 # quiet, darkly filtered top zone keeps its detail above the quantization noise.
                 own = np.max(np.abs(y)) or 1
-                level = {'gain': round(own / peak, 4)} if own < peak else {}
+                gain = even[j] / max(even) if even else own / peak
+                level = {'gain': round(gain, 4)} if gain < 1 else {}
                 zones.append(zone(pack.sample(pcm(.7 * y / own), rate), 60 if slot['kind'] == 'hit' else root, lo, hi,
                                   fixed=fixed, **({'tune': round(tune, 2)} if tune else {}), **level, **params))
             notes = [dict(root=root, tune=round(tune, 1)) for _, root, tune in takes]
         pack.sound(key, name, zones)
         manifest.append(dict(slot=key, name=name, source=slot['src'], files=files, zones=notes or len(zones)))
-    # The Libre Studio programs, which address these slot numbers, play over the recordings.
-    pack.meta['banks'] = [{**b, 'id': 'community', 'label': 'Community'} for b in libre.meta['banks']]
+    # One preset per sound first; then the Libre Studio programs, which address these slot numbers, over the recordings.
+    names = [pack.meta['soundNames'][str(i)] for i in range(sum(k.isdigit() for k in pack.meta['sounds']))]
+    drums = sum(k.startswith('drum:') for k in pack.meta['sounds'])
+    pack.meta['banks'] = sound_banks(names, drums, libre.meta['banks'][0]['globalData']) + [
+        {**b, 'id': 'community', 'label': 'Community studio'} for b in libre.meta['banks']]
     out = ROOT / 'output/community.dmw'; pack.write(out)
     OUT.mkdir(parents=True, exist_ok=True)
     sources = {k: {f: v for f, v in SOURCES[k].items() if f in ('title', 'author', 'license', 'repo', 'url', 'page')} for k in used}
@@ -394,7 +504,8 @@ def write_license(used, aliases):
     lines = ['# Community samples: authors and licenses', '',
              'The "Community samples" collection of the LM-1 page (`community.dmw.br`) is assembled from the recordings below.',
              'Each one was published by its authors under the license named here. The collection edits them: one velocity layer,',
-             'a few root notes, mono at 32 kHz, trimmed, looped where the note sustains, and single-cycle waves rebuilt without',
+             'a few root notes, mono at 32 kHz or less, trimmed, looped where the note sustains, filtered, retuned or damped where a',
+             'slot asks for it, sustained zones brought to equal loudness, and single-cycle waves rebuilt without',
              'aliasing. `manifest.json` lists every source file with its URL and SHA-256.', '',
              'CC0 1.0 places a work in the public domain as far as the law allows; naming the authors is a courtesy, not a condition.',
              'Slot numbers follow the original hardware\'s multisound and drum numbering. Drum sounds '
